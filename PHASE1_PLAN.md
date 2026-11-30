@@ -46,6 +46,3 @@ Every extracted passage chunk strictly conforms to the JSON schema, guaranteeing
 - **Span Fidelity Target:** $\ge 99.0\%$ match between extracted chunk text and raw document strings.
 - **Test Coverage:** Automated unit test suite verifying hashing, schema validation, and heuristic accuracy.
 - **Zero-Hallucination Compliance:** Designed to seamlessly feed downstream retrieval (Track A2) and isolation verification gates (Track C1).
-
----
-*Co-Authored-By: Claude Code <noreply@anthropic.com>*

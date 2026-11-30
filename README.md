@@ -91,6 +91,3 @@ python3 ingestion/parser.py \
 - **Program:** Outreach Education and Skilling (OES) · 36-Credit Capstone Track
 - **Document Baseline:** IITG-OES-CP-2026-V2.0
 - **Integrity Pledge:** Zero-Hallucination Safety Standards
-
----
-*Co-Authored-By: Claude Code <noreply@anthropic.com>*
