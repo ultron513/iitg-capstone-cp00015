@@ -47,10 +47,22 @@
         "is_table": {
           "type": "boolean",
           "default": false
+        },
+        "is_caption": {
+          "type": "boolean",
+          "default": false
+        },
+        "is_footnote": {
+          "type": "boolean",
+          "default": false
+        },
+        "is_header_footer": {
+          "type": "boolean",
+          "default": false
         }
       },
       "required": ["page_number"]
     }
   },
-  "required": ["chunk_id", "doi", "section_title", "text", "char_start", "char_end", "metadata"]
+  "required": ["chunk_id", "doi", "title", "section_title", "text", "char_start", "char_end", "metadata"]
 }

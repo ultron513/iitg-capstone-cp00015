@@ -1,22 +1,46 @@
 [
   {
-    "doi": "10.48550/arXiv.1706.03762",
-    "title": "Attention Is All You Need",
-    "filename": "pilot_paper_1.pdf"
+    "doi": "10.1371/journal.pone.0145539",
+    "pmcid": "4696817",
+    "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
+    "journal": "PLoS ONE",
+    "year": "2015",
+    "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0145539&type=printable",
+    "filename": "pilot_paper_1.pdf",
+    "file_sha256": "c511952837b4c70fad40ff56b3c0ecff403ed11716ddce279d0fdd6befc6ea27",
+    "corpus_class": "Class [A] Open-Access Peer-Reviewed"
   },
   {
-    "doi": "10.48550/arXiv.1409.0473",
-    "title": "Neural Machine Translation by Jointly Learning to Align and Translate",
-    "filename": "pilot_paper_2.pdf"
+    "doi": "10.3390/ijms17040498",
+    "pmcid": "4848954",
+    "title": "Triptolide Modulates TREM-1 Signal Pathway to Inhibit the Inflammatory Response in Rheumatoid Arthritis",
+    "journal": "International Journal of Molecular Sciences",
+    "year": "2016",
+    "source_url": "https://www.mdpi.com/1422-0067/17/4/498/pdf?version=1459585258",
+    "filename": "pilot_paper_2.pdf",
+    "file_sha256": "b596ad815b5f81b4b1976b234b3bc7a1a68cb88afb2aa2b272832d1e4a079891",
+    "corpus_class": "Class [A] Open-Access Peer-Reviewed"
   },
   {
-    "doi": "10.48550/arXiv.1506.02078",
-    "title": "Deep Residual Learning for Image Recognition",
-    "filename": "pilot_paper_3.pdf"
+    "doi": "10.3892/mmr.2014.2070",
+    "pmcid": "",
+    "title": "Anti-inflammatory effect of resveratrol on adjuvant arthritis rats with abnormal immunological function via the reduction of cyclooxygenase-2 and prostaglandin E2",
+    "journal": "Molecular Medicine Reports",
+    "year": "2014",
+    "source_url": "https://www.spandidos-publications.com/mmr/9/6/2592/download",
+    "filename": "pilot_paper_3.pdf",
+    "file_sha256": "0a7a37272c7f4a1c6137c740a34d9edd3c2b53bca49513ab9b7389feb8f5f608",
+    "corpus_class": "Class [A] Open-Access Peer-Reviewed"
   },
   {
-    "doi": "10.48550/arXiv.1705.03122",
-    "title": "Deep Learning for Video Classification and Captioning",
-    "filename": "pilot_paper_4.pdf"
+    "doi": "10.3390/pharmaceutics14030563",
+    "pmcid": "8951435",
+    "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
+    "journal": "Pharmaceutics",
+    "year": "2022",
+    "source_url": "https://www.mdpi.com/1999-4923/14/3/563/pdf?version=1646978325",
+    "filename": "pilot_paper_4.pdf",
+    "file_sha256": "cc48706fce627ecc2900281356055e27b049fcbe610108c6c7b9f4a2dd84162f",
+    "corpus_class": "Class [A] Open-Access Peer-Reviewed (PMC)"
   }
 ]

@@ -1,0 +1,74 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "CP00015 Canonical Extraction Row Schema (v1.0)",
+  "type": "object",
+  "properties": {
+    "row_id": {
+      "type": "string",
+      "description": "Deterministic SHA-256 or UUID identifier for the extracted claim row"
+    },
+    "paper_id": {
+      "type": "string",
+      "description": "DOI or PubMed Central identifier (PMCID) of the source paper"
+    },
+    "compound": {
+      "type": "string",
+      "description": "Phytochemical or therapeutic compound name"
+    },
+    "plant_source": {
+      "type": "string",
+      "description": "Botanical species or extract source (or not_stated)"
+    },
+    "target": {
+      "type": "string",
+      "description": "Molecular target or pathway (e.g., JAK1/STAT3, NF-kB, COX-2, 5-LOX)"
+    },
+    "assay_type": {
+      "type": "string",
+      "description": "Experimental assay type (e.g., ELISA, Western Blot, in vivo CIA)"
+    },
+    "outcome": {
+      "type": "string",
+      "enum": ["inhibited", "activated", "downregulated", "upregulated", "no_effect", "not_stated"],
+      "description": "Normalized biological direction of effect"
+    },
+    "dose_val": {
+      "type": ["number", "string"],
+      "description": "Numeric concentration/dose value or 'not_stated' / 'not_applicable'"
+    },
+    "dose_unit": {
+      "type": "string",
+      "enum": ["nM", "uM", "mM", "mg/kg", "ug/mL", "not_stated", "not_applicable"],
+      "description": "Standardized SI concentration or dosage unit"
+    },
+    "citation_id": {
+      "type": "string",
+      "description": "Chunk or passage citation identifier"
+    },
+    "source_sentence": {
+      "type": "string",
+      "description": "Exact verbatim supporting sentence from the raw source text"
+    },
+    "char_span": {
+      "type": "array",
+      "items": { "type": "integer" },
+      "minItems": 2,
+      "maxItems": 2,
+      "description": "Exact [char_start, char_end] character offsets in the parsed source text"
+    }
+  },
+  "required": [
+    "row_id",
+    "paper_id",
+    "compound",
+    "plant_source",
+    "target",
+    "assay_type",
+    "outcome",
+    "dose_val",
+    "dose_unit",
+    "citation_id",
+    "source_sentence",
+    "char_span"
+  ]
+}

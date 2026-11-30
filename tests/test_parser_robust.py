@@ -1,33 +1,153 @@
-import unittest
+import importlib.util
 import os
 import tempfile
-import fitz
-from ingestion.parser import PDFParser, compute_sha256
+import unittest
+
+import pymupdf as fitz
+
+from ingestion.parser import PDFParser
+
+_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+_SPEC = importlib.util.spec_from_file_location(
+    "cp00015_interfaces_v1", os.path.join(_ROOT, "contracts", "v1.0", "interfaces.py")
+)
+assert _SPEC is not None and _SPEC.loader is not None
+_MOD = importlib.util.module_from_spec(_SPEC)
+import sys
+sys.modules["cp00015_interfaces_v1"] = _MOD
+_SPEC.loader.exec_module(_MOD)
+PassageChunk = _MOD.PassageChunk
+
 
 class TestPDFParserRobust(unittest.TestCase):
     def setUp(self):
-        self.temp_pdf_fd, self.temp_pdf_path = tempfile.mkstemp(suffix=".pdf")
-        os.close(self.temp_pdf_fd)
-
-        doc = fitz.open()
-        page = doc.new_page()
-        page.insert_text((50, 72), "Abstract\nThis is a rigorous test abstract.")
-        doc.save(self.temp_pdf_path)
-        doc.close()
+        self.temp_files = []
 
     def tearDown(self):
-        if os.path.exists(self.temp_pdf_path):
-            os.remove(self.temp_pdf_path)
+        for p in self.temp_files:
+            if os.path.exists(p):
+                os.remove(p)
 
-    def test_section_inference(self):
-        parser = PDFParser(self.temp_pdf_path, "10.1234/test", "Test Paper")
-        self.assertEqual(parser.infer_section("ABSTRACT\nIntroduction text"), "ABSTRACT")
-        self.assertEqual(parser.infer_section("Random body text here."), "Body Section")
+    def _make_pdf(self, build_fn) -> str:
+        fd, path = tempfile.mkstemp(suffix=".pdf")
+        os.close(fd)
+        self.temp_files.append(path)
+        doc = fitz.open()
+        build_fn(doc)
+        doc.save(path)
+        doc.close()
+        return path
 
-    def test_table_detection(self):
-        parser = PDFParser(self.temp_pdf_path, "10.1234/test", "Test Paper")
-        self.assertTrue(parser.detect_table("Table 1: Results breakdown 123456 | + - ="))
-        self.assertFalse(parser.detect_table("This is standard prose with minimal numbers."))
+    def test_section_inference_and_false_positive_rejection(self):
+        path = self._make_pdf(lambda d: d.new_page().insert_text((50, 72), "Abstract\nBody text."))
+        with PDFParser(path, "10.1234/test", "Test Paper") as parser:
+            self.assertEqual(parser.infer_section("ABSTRACT\nIntroduction text"), "ABSTRACT")
+            self.assertEqual(parser.infer_section("1\nIntroduction"), "1 Introduction")
+            self.assertEqual(parser.infer_section("2.1. Experimental Methods"), "2.1. Experimental Methods")
+            self.assertEqual(parser.infer_section("Random body text here."), "Body Section")
+            self.assertEqual(parser.infer_section("<EOS>"), "Body Section")
+            self.assertEqual(parser.infer_section("BLEU"), "Body Section")
+            self.assertEqual(
+                parser.infer_section("Despite being new, this method has shown promising results."),
+                "Body Section",
+            )
+
+    def test_stateful_section_propagation(self):
+        def build(doc):
+            p = doc.new_page()
+            p.insert_text((50, 80), "1. Introduction")
+            p.insert_text((50, 110), "Rheumatoid arthritis is a chronic autoimmune disorder affecting joints.")
+            p.insert_text((50, 150), "2. Results")
+            p.insert_text((50, 180), "Curcumin downregulated NF-kappaB and COX-2 expression at 20 uM.")
+
+        path = self._make_pdf(build)
+        with PDFParser(path, "10.1234/sec", "Section Test") as parser:
+            chunks = parser.parse_chunks()
+
+        intro_chunks = [c for c in chunks if "autoimmune" in c["text"]]
+        results_chunks = [c for c in chunks if "Curcumin" in c["text"]]
+        self.assertEqual(len(intro_chunks), 1)
+        self.assertEqual(intro_chunks[0]["section_title"], "1. Introduction")
+        self.assertEqual(len(results_chunks), 1)
+        self.assertEqual(results_chunks[0]["section_title"], "2. Results")
+
+    def test_table_detection_precision(self):
+        path = self._make_pdf(lambda d: d.new_page().insert_text((50, 72), "Dummy"))
+        with PDFParser(path, "10.1234/tbl", "Table Test") as parser:
+            self.assertTrue(parser.detect_table("Table 1: IC50 results\nCurcumin | 12.5 uM | 85%"))
+            self.assertTrue(parser.detect_table("Compound | Dose | Inhibition\nTriptolide | 10 nM | 92%"))
+            self.assertFalse(parser.detect_table("This is standard prose with minimal numbers."))
+            self.assertFalse(parser.detect_table("arXiv:1706.03762v7 [cs.CL] 2 Aug 2023"))
+            self.assertFalse(parser.detect_table("As noted in Table 1, inhibition rises at 50 mg/kg."))
+            self.assertFalse(parser.detect_table("PE(pos,2i+1) = cos(pos/100002i/dmodel)"))
+
+    def test_two_column_reading_order_captions_and_footnotes(self):
+        """Charter W7-9 stress test: two-column ordering, captions, footnotes, and zero overlaps."""
+        def build(doc):
+            p = doc.new_page(width=600, height=800)
+            p.insert_text((50, 60), "Running Header Title", fontsize=9)
+            p.insert_text((50, 110), "Left column first paragraph on\nsynovial inflammation.", fontsize=10)
+            p.insert_text((320, 110), "Right column first paragraph on\nJAK1/STAT3 blockade.", fontsize=10)
+            p.insert_text((50, 170), "Left column second paragraph on\nCOX-2 assays.", fontsize=10)
+            p.insert_text((320, 170), "Right column second paragraph on\n5-LOX modulation.", fontsize=10)
+            p.insert_text((50, 300), "Figure 1: Dose-response curve across concentrations.", fontsize=9)
+            p.insert_text((50, 720), "* Corresponding author: n.arpan@iitg.ac.in", fontsize=8)
+            p.insert_text((295, 770), "1", fontsize=9)
+
+            p2 = doc.new_page(width=600, height=800)
+            p2.insert_text((50, 60), "Running Header Title", fontsize=9)
+            p2.insert_text((50, 110), "Page two continuation of Methods.", fontsize=10)
+            p2.insert_text((295, 770), "2", fontsize=9)
+
+        path = self._make_pdf(build)
+        with PDFParser(path, "10.1234/twocol", "TwoCol Stress") as parser:
+            full_text = parser.extract_full_text()
+            chunks = parser.parse_chunks()
+
+        # Verify left column precedes right column in output order
+        texts = [c["text"] for c in chunks]
+        joined = "\n".join(texts)
+        self.assertLess(joined.index("Left column second"), joined.index("Right column first"))
+        self.assertNotIn("Running Header Title", joined)
+
+        # Verify caption and footnote metadata tagging
+        cap_chunks = [c for c in chunks if c["metadata"].get("is_caption")]
+        foot_chunks = [c for c in chunks if c["metadata"].get("is_footnote")]
+        self.assertEqual(len(cap_chunks), 1)
+        self.assertIn("Figure 1:", cap_chunks[0]["text"])
+        self.assertEqual(len(foot_chunks), 1)
+        self.assertIn("Corresponding author", foot_chunks[0]["text"])
+
+        # Verify 100% span parity, monotonic non-overlapping offsets, and Week-1 contract compatibility
+        prev_end = -1
+        for c in chunks:
+            self.assertEqual(full_text[c["char_start"] : c["char_end"]], c["text"])
+            self.assertGreaterEqual(c["char_start"], prev_end)
+            prev_end = c["char_end"]
+            pc = PassageChunk.from_parser_dict(c)
+            self.assertEqual(pc.span, (c["char_start"], c["char_end"]))
+
+    def test_duplicate_blocks_no_span_collision(self):
+        def build(doc):
+            p1 = doc.new_page(width=600, height=800)
+            p1.insert_text((50, 120), "Repeated biological assay observation.")
+            p1.insert_text((50, 220), "Figure 1: Intermediate caption separator.")
+            p1.insert_text((50, 320), "Repeated biological assay observation.")
+            p2 = doc.new_page(width=600, height=800)
+            p2.insert_text((50, 120), "Repeated biological assay observation.")
+
+        path = self._make_pdf(build)
+        with PDFParser(path, "10.1234/dup", "Duplicate Text") as parser:
+            full_text = parser.extract_full_text()
+            chunks = parser.parse_chunks()
+
+        self.assertEqual(len(chunks), 4)
+        self.assertEqual(len({c["chunk_id"] for c in chunks}), 4)
+        for i in range(1, len(chunks)):
+            self.assertLess(chunks[i - 1]["char_end"], chunks[i]["char_start"])
+        for c in chunks:
+            self.assertEqual(full_text[c["char_start"] : c["char_end"]], c["text"])
+
 
 if __name__ == "__main__":
     unittest.main()

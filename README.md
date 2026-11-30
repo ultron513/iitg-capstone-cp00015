@@ -32,18 +32,24 @@ Track A1 forms the foundational entry point of the CP00015 pipeline. It ensures 
 
 ```text
 cp00015/
+├── contracts/
+│   └── v1.0/
+│       ├── interfaces.py      # Shared PassageChunk, ExtractedRow, Verdict, EvidenceRecord contracts
+│       └── schema_v1.json     # Canonical 12-field extraction JSON schema (SI units)
 ├── data/
-│   ├── pilot_papers/          # Raw pilot PDF corpus (Attention Is All You Need, etc.)
-│   └── parsed_output/         # Structured JSON chunks with character offsets
+│   ├── pilot_papers/          # Open-access RA phytochemical pilot PDFs (Class [A])
+│   └── parsed_output/         # Structured JSON chunks with character offsets & SHA-256
 ├── ingestion/
 │   └── parser.py              # Core Corpus Ingestion module (Track A1 owner)
 ├── tests/
-│   ├── test_parser.py         # Unit tests for SHA-256 & chunking contract
-│   └── test_parser_robust.py  # Advanced heuristics & section/table detection tests
+│   ├── test_parser.py         # Unit tests for SHA-256, chunking, and corpus span parity
+│   └── test_parser_robust.py  # Two-column, caption/footnote, table, and duplicate-span tests
 ├── scripts/
-│   └── validate_chunks.py     # Rigorous validation suite for parsed outputs
-├── doi_manifest.json          # Official DOI registry and metadata mapping
-├── schema_v1.json             # Official PassageChunk data contract schema
+│   └── validate_chunks.py     # Rigorous schema, SHA-256, and live span parity validator
+├── doi_manifest.json          # Official DOI/PMCID registry, SHA-256 hashes, and metadata
+├── pyproject.toml             # Pytest path configuration
+├── requirements.txt           # Python dependencies (PyMuPDF, Pydantic v2, Pytest)
+├── schema_v1.json             # PassageChunk JSON schema
 ├── PHASE1_PLAN.md             # 20-day accelerated execution playbook
 └── README.md                  # Project documentation
 ```
@@ -54,23 +60,23 @@ cp00015/
 
 ### 1. Environment Setup
 ```bash
-python3 -m venv .venv
-source .venv/bin/activate
-pip install PyMuPDF
+python -m venv .venv
+source .venv/bin/activate  # or .venv\Scripts\activate on Windows
+pip install -r requirements.txt
 ```
 
-### 2. Running Unit Tests
+### 2. Running Unit Tests & Validation
 ```bash
-python3 -m unittest discover tests
+pytest -v
+python scripts/validate_chunks.py
 ```
 
-### 3. Running the Parser on a PDF
+### 3. Running the Parser on a PDF or Manifest
 ```bash
-python3 ingestion/parser.py \
-    --pdf data/pilot_papers/pilot_paper_1.pdf \
-    --doi "10.48550/arXiv.1706.03762" \
-    --title "Attention Is All You Need" \
-    --output data/parsed_output/pilot_paper_1_chunks.json
+python ingestion/parser.py \
+    --manifest doi_manifest.json \
+    --pdf-dir data/pilot_papers \
+    --output-dir data/parsed_output
 ```
 
 ---
