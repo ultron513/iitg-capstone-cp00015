@@ -33,22 +33,28 @@ class PDFParser:
 
     def parse_chunks(self) -> List[Dict[str, Any]]:
         chunks = []
-        doc_sha = compute_sha256(self.pdf_path)
-        global_char_offset = 0
+
+        # Pre-extract full text to ensure stable absolute offsets
+        full_doc_text = self.extract_full_text()
 
         for page_num, page in enumerate(self.doc):
-            page_text = page.get_text()
             blocks = page.get_text("blocks")  # (x0, y0, x1, y1, text, block_no, block_type)
 
-            # Simple heuristic: treat text blocks as sections/paragraphs
             for block in blocks:
-                # block_type 0 is text, 1 is image
-                if block[6] == 0:
+                if block[6] == 0:  # Text block
                     text_content = block[4].strip()
                     if not text_content:
                         continue
 
-                    char_start = global_char_offset
+                    # Locate this block text in the full document text for absolute accuracy
+                    # We search starting from the end of the last chunk to avoid duplication issues
+                    last_end = chunks[-1]["char_end"] if chunks else 0
+                    char_start = full_doc_text.find(text_content, last_end)
+
+                    if char_start == -1:
+                        # Fallback for search failure
+                        char_start = last_end
+
                     char_end = char_start + len(text_content)
 
                     # Generate deterministic chunk_id
@@ -59,20 +65,36 @@ class PDFParser:
                         "chunk_id": chunk_id,
                         "doi": self.doi,
                         "title": self.title,
-                        "section_title": "Body Section", # Can be refined with regex heuristics
+                        "section_title": self.infer_section(text_content),
                         "text": text_content,
                         "char_start": char_start,
                         "char_end": char_end,
                         "metadata": {
                             "page_number": page_num + 1,
                             "bbox": [block[0], block[1], block[2], block[3]],
-                            "is_table": False
+                            "is_table": self.detect_table(text_content)
                         }
                     }
                     chunks.append(chunk)
-                    global_char_offset = char_end + 1
 
         return chunks
+
+    def infer_section(self, text: str) -> str:
+        # Heuristic: If first line is short and looks like a heading
+        first_line = text.split('\n')[0].strip()
+        keywords = ['abstract', 'introduction', 'methods', 'results', 'discussion', 'reference', 'conclusion', 'background']
+        if len(first_line) < 100 and (first_line.isupper() or any(h in first_line.lower() for h in keywords)):
+            return first_line
+        return "Body Section"
+
+    def detect_table(self, text: str) -> bool:
+        # Heuristic: high density of digits/special chars or specific keywords
+        digit_count = sum(c.isdigit() or c in '|+-=' for c in text)
+        if len(text) > 20 and (digit_count / len(text)) > 0.25:
+            return True
+        if any(kw in text.lower() for kw in ['table 1', 'table 2', 'table i', 'table ii']):
+            return True
+        return False
 
 def main():
     parser = argparse.ArgumentParser(description="Corpus Lead Parser for CP00015 Track A1")
