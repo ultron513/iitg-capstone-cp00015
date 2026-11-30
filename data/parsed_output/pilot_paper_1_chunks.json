@@ -2,7 +2,7 @@
   "doi": "10.1371/journal.pone.0145539",
   "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
   "file_sha256": "c511952837b4c70fad40ff56b3c0ecff403ed11716ddce279d0fdd6befc6ea27",
-  "total_chunks": 254,
+  "total_chunks": 91,
   "chunks": [
     {
       "chunk_id": "f7c8172ad47cf82cd2b7cb961478a88e9738d9e7dbf0ac4f0f0535169ff68db6",
@@ -26,12 +26,33 @@
       }
     },
     {
-      "chunk_id": "5a7b3810936c9203cc8d682568a51a6421ca3bbd6c264148b0c230764070a140",
+      "chunk_id": "77b5b3578e95e81d7593f32b2016cc8de3a127989a94914b297f39bdfe423510",
       "doi": "10.1371/journal.pone.0145539",
       "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
       "section_title": "Body Section",
-      "text": "Rheumatoid arthritis (RA) is a chronic systemic inflammatory disease characterized by\nsynovial inflammation and joint disability. Curcumin is known to be effective in ameliorating\njoint inflammation in RA. To obtain new insights into the effect of curcumin on primary fibro-\nblast-like synoviocytes (FLS, N = 3), which are key effector cells in RA, we employed gas\nchromatography/time-of-flight mass spectrometry (GC/TOF-MS)-based metabolomics.\nMetabolomic profiling of tumor necrosis factor (TNF)-α-stimulated and curcumin-treated\nFLS was performed using GC/TOF-MS in conjunction with univariate and multivariate statis-\ntical analyses. A total of 119 metabolites were identified. Metabolomic analysis revealed\nthat metabolite profiles were clearly distinct between TNF-α-stimulated vs. the control group\n(not stimulated by TNF-α or curcumin). Treatment of FLS with curcumin showed that the\nmetabolic perturbation by TNF-α could be reversed to that of the control group to a consider-\nable extent. Curcumin-treated FLS had higher restoration of amino acid and fatty acid\nmetabolism, as indicated by the prominent metabolic restoration of intermediates of amino\nacid and fatty acid metabolism, compared with that observed in TNF-α-stimulated FLS. In\nparticular, the abundance of glycine, citrulline, arachidonic acid, and saturated fatty acids in\nTNF-α-stimulated FLS was restored to the control level after treatment with curcumin, sug-\ngesting that the effect of curcumin on preventing joint inflammation may be elucidated with\nthe levels of these metabolites. Our results suggest that GC/TOF-MS-based metabolomic\ninvestigation using FLS has the potential for discovering the mechanism of action of curcu-\nmin and new targets for therapeutic drugs in RA.",
+      "text": "Rheumatoid arthritis (RA) is a chronic systemic inflammatory disease characterized by\nsynovial inflammation and joint disability. Curcumin is known to be effective in ameliorating\njoint inflammation in RA. To obtain new insights into the effect of curcumin on primary fibro-\nblast-like synoviocytes (FLS, N = 3), which are key effector cells in RA, we employed gas\nchromatography/time-of-flight mass spectrometry (GC/TOF-MS)-based metabolomics.\nMetabolomic profiling of tumor necrosis factor (TNF)-α-stimulated and curcumin-treated\nFLS was performed using GC/TOF-MS in conjunction with univariate and multivariate statis-\ntical analyses. A total of 119 metabolites were identified. Metabolomic analysis revealed\nthat metabolite profiles were clearly distinct between TNF-α-stimulated vs. the control group\n(not stimulated by TNF-α or curcumin). Treatment of FLS with curcumin showed that the\nmetabolic perturbation by TNF-α could be reversed to that of the control group to a consider-\nable extent. Curcumin-treated FLS had higher restoration of amino acid and fatty acid\nmetabolism, as indicated by the prominent metabolic restoration of intermediates of amino",
       "char_start": 996,
+      "char_end": 2157,
+      "metadata": {
+        "page_number": 1,
+        "bbox": [
+          200.01,
+          377.11,
+          575.95,
+          652.61
+        ],
+        "is_table": false,
+        "is_caption": false,
+        "is_footnote": false
+      }
+    },
+    {
+      "chunk_id": "3946a3ab1bf76d9c2446661ba5401df594135d7e0e300e0c508bd0fbd49e77b6",
+      "doi": "10.1371/journal.pone.0145539",
+      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
+      "section_title": "Body Section",
+      "text": "acid and fatty acid metabolism, compared with that observed in TNF-α-stimulated FLS. In\nparticular, the abundance of glycine, citrulline, arachidonic acid, and saturated fatty acids in\nTNF-α-stimulated FLS was restored to the control level after treatment with curcumin, sug-\ngesting that the effect of curcumin on preventing joint inflammation may be elucidated with\nthe levels of these metabolites. Our results suggest that GC/TOF-MS-based metabolomic\ninvestigation using FLS has the potential for discovering the mechanism of action of curcu-\nmin and new targets for therapeutic drugs in RA.",
+      "char_start": 2158,
       "char_end": 2752,
       "metadata": {
         "page_number": 1,
@@ -103,27 +124,6 @@
           592.83,
           187.66,
           710.81
-        ],
-        "is_table": false,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "7f97d6fb07631e8bc6a49228980b87c93b4da7fc211dade568dd83de1130473c",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Abstract",
-      "text": "1 / 17",
-      "char_start": 4160,
-      "char_end": 4166,
-      "metadata": {
-        "page_number": 1,
-        "bbox": [
-          557.12,
-          749.88,
-          576.04,
-          757.88
         ],
         "is_table": false,
         "is_caption": false,
@@ -278,20 +278,20 @@
       }
     },
     {
-      "chunk_id": "55660f83e8a138cdb6f8f63d2ff99583d15049466c7901bf11cc2b2ad60846c3",
+      "chunk_id": "9f0c922727e58b3c8cd6338d0a5953715962da27706cb7b47d590f9de82faf9a",
       "doi": "10.1371/journal.pone.0145539",
       "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
       "section_title": "Introduction",
-      "text": "2 / 17",
-      "char_start": 8398,
-      "char_end": 8404,
+      "text": "Patients with RA were diagnosed according to the standard criteria reported by the Ameri-\ncan College of Rheumatology [21]. Synovial tissue was minced, and digested overnight with\n5 mg/mL type IV collagenase (Sigma, Poole, UK) and 150 μg/mL type I DNase (Sigma, Poole,\nUK), and separated from undigested tissue using unit gravity sedimentation. After collecting\nthe suspended cells into fresh tubes, the cells were harvested by centrifugation at 500 g (relative\ncentrifuge force) for 10 min. The pellet was washed twice with Dulbecco’s Modified Eagle’s\nMedia (DMEM; Life Technologies, Grand Island, NY, USA) containing 10% fetal bovine\nserum (FBS). The resuspended cells were plated at a concentration of 2 x 106/mL in a total vol-\nume of 1 mL/200 mm2 into T-25 culture flasks. After overnight incubation, the non-adherent\ncells were removed by replacing the medium with fresh culture medium. The attached cells\nwere cultured in DMEM with 10% FBS and 50 units/mL penicillin, 50 mg/mL streptomycin,\nand 0.025 mg/mL amphotericin B, until 90% confluent growth was achieved. Primary cultured\ncells were passaged three to five times over several weeks for subsequent experiments. Between",
+      "char_start": 8405,
+      "char_end": 9587,
       "metadata": {
-        "page_number": 2,
+        "page_number": 3,
         "bbox": [
-          557.12,
-          749.88,
-          576.04,
-          757.88
+          200.01,
+          77.24,
+          574.11,
+          256.24
         ],
         "is_table": false,
         "is_caption": false,
@@ -299,12 +299,12 @@
       }
     },
     {
-      "chunk_id": "021dc83834f8f95f4211645392e6af9ef63557cd294b57688ed9f1053bcbf971",
+      "chunk_id": "41b8d53157c8320199a5208714d8c5137df85e55862b901385944f2cf7ad7d2b",
       "doi": "10.1371/journal.pone.0145539",
       "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
       "section_title": "Introduction",
-      "text": "Patients with RA were diagnosed according to the standard criteria reported by the Ameri-\ncan College of Rheumatology [21]. Synovial tissue was minced, and digested overnight with\n5 mg/mL type IV collagenase (Sigma, Poole, UK) and 150 μg/mL type I DNase (Sigma, Poole,\nUK), and separated from undigested tissue using unit gravity sedimentation. After collecting\nthe suspended cells into fresh tubes, the cells were harvested by centrifugation at 500 g (relative\ncentrifuge force) for 10 min. The pellet was washed twice with Dulbecco’s Modified Eagle’s\nMedia (DMEM; Life Technologies, Grand Island, NY, USA) containing 10% fetal bovine\nserum (FBS). The resuspended cells were plated at a concentration of 2 x 106/mL in a total vol-\nume of 1 mL/200 mm2 into T-25 culture flasks. After overnight incubation, the non-adherent\ncells were removed by replacing the medium with fresh culture medium. The attached cells\nwere cultured in DMEM with 10% FBS and 50 units/mL penicillin, 50 mg/mL streptomycin,\nand 0.025 mg/mL amphotericin B, until 90% confluent growth was achieved. Primary cultured\ncells were passaged three to five times over several weeks for subsequent experiments. Between\nthe third and fourth passages, cultures were a homogeneous population of fibroblastic cells.",
-      "char_start": 8405,
+      "text": "the third and fourth passages, cultures were a homogeneous population of fibroblastic cells.",
+      "char_start": 9588,
       "char_end": 9680,
       "metadata": {
         "page_number": 3,
@@ -320,40 +320,19 @@
       }
     },
     {
-      "chunk_id": "4357f98edff87f5ff255871ef08ea91fe6ba3359372356a109891c86839770d0",
+      "chunk_id": "1db251b9c13af258c1d5ed30bdb134d844cd09711673fd3f4399b46dad4c559f",
       "doi": "10.1371/journal.pone.0145539",
       "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
       "section_title": "Introduction",
-      "text": "To investigate the metabolic perturbation and anti-inflammatory effects of curcumin on RA\nFLS, FLS were divided into three groups as follows: 1) RA FLS pretreated with curcumin\n(40 μM) for 1hr before stimulation with TNF-α (100 ng/ml) for 24 hour; 2) RA FLS only stimu-\nlated with TNF-α (100 ng/ml) for 24 hours; 3) control RA FLS not treated with curcumin or\nTNF-α at all.",
+      "text": "To investigate the metabolic perturbation and anti-inflammatory effects of curcumin on RA\nFLS, FLS were divided into three groups as follows: 1) RA FLS pretreated with curcumin\n(40 μM) for 1hr before stimulation with TNF-α (100 ng/ml) for 24 hour; 2) RA FLS only stimu-\nlated with TNF-α (100 ng/ml) for 24 hours; 3) control RA FLS not treated with curcumin or\nTNF-α at all.\nTreatment of RA FLS with curcumin and TNF-α\nTo study the effects of curcumin on IL-6, IL-8, and matrix metalloproteinase (MMP) produc-\ntion, RA FLS (N = 3) were incubated with DMSO-containing vehicle or curcumin (40 μM) for\n1 h, followed by stimulation with TNF-α (100 ng/mL) for 24 h. Then, the culture supernatant\nwas collected and centrifuged at 10,000 g for 5 min at 4°C to remove particulate matter, and\nwas stored at -20°C in fresh tubes. Using commercially available enzyme immunoassay kits\n(ELISA; R&D Systems, Minneapolis, MN, USA), the culture supernatants were used to deter-\nmine the quantities of IL-6, IL-8, MMP-1, and MMP-3.",
       "char_start": 9681,
-      "char_end": 10054,
+      "char_end": 10694,
       "metadata": {
         "page_number": 3,
         "bbox": [
           200.01,
           259.28,
           576.01,
-          321.27
-        ],
-        "is_table": false,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "6fa23a2dba9fe349b5bc4a986f06f7d88c81bad8aabef0165b56b6f5f2d6e6ad",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Treatment of RA FLS with curcumin and TNF-α",
-      "text": "Treatment of RA FLS with curcumin and TNF-α\nTo study the effects of curcumin on IL-6, IL-8, and matrix metalloproteinase (MMP) produc-\ntion, RA FLS (N = 3) were incubated with DMSO-containing vehicle or curcumin (40 μM) for\n1 h, followed by stimulation with TNF-α (100 ng/mL) for 24 h. Then, the culture supernatant\nwas collected and centrifuged at 10,000 g for 5 min at 4°C to remove particulate matter, and\nwas stored at -20°C in fresh tubes. Using commercially available enzyme immunoassay kits\n(ELISA; R&D Systems, Minneapolis, MN, USA), the culture supernatants were used to deter-\nmine the quantities of IL-6, IL-8, MMP-1, and MMP-3.",
-      "char_start": 10055,
-      "char_end": 10694,
-      "metadata": {
-        "page_number": 3,
-        "bbox": [
-          200.01,
-          335.15,
-          571.22,
           442.36
         ],
         "is_table": false,
@@ -383,12 +362,33 @@
       }
     },
     {
-      "chunk_id": "7a3210fa7fb9bcda4634923ab30a5716316f6545942050cad7d25aae0683dc21",
+      "chunk_id": "1b02c886b501c547b2688a1408f6ea62365eaa0f4f28b540f022edfdb92f13ed",
       "doi": "10.1371/journal.pone.0145539",
       "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
       "section_title": "Sample preparation for metabolomics",
-      "text": "To obtain the metabolome sample from RA FLS (N = 3), we used fast filtration methods with a\nslight modification of the methods used in previous studies [22]. Briefly, RA FLS were detached\nin PBS buffer using a rubber-tipped cell scraper. The 2 mL of FLS were vacuum-filtered using a\nnylon membrane filter (0.45-μm pore size, 30 mm diameter; Whatman, Piscataway, NJ, USA)\nand washed with 2 mL PBS buffer. The cells with membrane filter were mixed with a water:2-\npropanol:methanol mixture (5:2:2, v/v/v) at -20°C, and then, the extraction mixture was directly\nimmersed in liquid nitrogen. The extraction mixture was thawed on ice and vortexed for 3 min.\nAfter centrifugation at 13,000 g for 5 min at 4°C, the supernatant was collected and completely\nvacuum-dried using a vacuum concentrator (Labconco, Kansas City, MO, USA). The dried sam-\nples were derivatized with 5 μL of methoxyamine hydrochloride in pyridine (40 mg/mL; Sigma-\nAldrich, St. Louis, MO, USA) at 30°C for 90 min and 45 μL of N-methyl-N-(trimethylsilyl) tri-\nfluoroacetamide (Fluka; Buchs, Switzerland) at 37°C for 30 min. A mixture of fatty acid methyl\nesters (C08-C30) as retention index markers was added to the derivatized extract.",
+      "text": "To obtain the metabolome sample from RA FLS (N = 3), we used fast filtration methods with a\nslight modification of the methods used in previous studies [22]. Briefly, RA FLS were detached\nin PBS buffer using a rubber-tipped cell scraper. The 2 mL of FLS were vacuum-filtered using a\nnylon membrane filter (0.45-μm pore size, 30 mm diameter; Whatman, Piscataway, NJ, USA)\nand washed with 2 mL PBS buffer. The cells with membrane filter were mixed with a water:2-\npropanol:methanol mixture (5:2:2, v/v/v) at -20°C, and then, the extraction mixture was directly\nimmersed in liquid nitrogen. The extraction mixture was thawed on ice and vortexed for 3 min.\nAfter centrifugation at 13,000 g for 5 min at 4°C, the supernatant was collected and completely\nvacuum-dried using a vacuum concentrator (Labconco, Kansas City, MO, USA). The dried sam-\nples were derivatized with 5 μL of methoxyamine hydrochloride in pyridine (40 mg/mL; Sigma-\nAldrich, St. Louis, MO, USA) at 30°C for 90 min and 45 μL of N-methyl-N-(trimethylsilyl) tri-\nfluoroacetamide (Fluka; Buchs, Switzerland) at 37°C for 30 min. A mixture of fatty acid methyl",
       "char_start": 10731,
+      "char_end": 11850,
+      "metadata": {
+        "page_number": 3,
+        "bbox": [
+          200.01,
+          475.51,
+          573.93,
+          641.53
+        ],
+        "is_table": false,
+        "is_caption": false,
+        "is_footnote": false
+      }
+    },
+    {
+      "chunk_id": "1e952491ac5f981f99184defd6a08d2f618bbf287926ed4815fb200de0713b6b",
+      "doi": "10.1371/journal.pone.0145539",
+      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
+      "section_title": "Sample preparation for metabolomics",
+      "text": "esters (C08-C30) as retention index markers was added to the derivatized extract.",
+      "char_start": 11851,
       "char_end": 11932,
       "metadata": {
         "page_number": 3,
@@ -407,7 +407,7 @@
       "chunk_id": "e244bda3ae9f3b63da528964003462746c30ee62acb10a35d33857fb1a6099d1",
       "doi": "10.1371/journal.pone.0145539",
       "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Metabolite analysis using gas chromatography with time-of-flight mass",
+      "section_title": "Sample preparation for metabolomics",
       "text": "Metabolite analysis using gas chromatography with time-of-flight mass\nspectrometry (GC/TOF-MS)\nWe used an Agilent 7890B GC (Agilent Technologies, Wilmington, DE, USA) equipped with\nPegasus HT TOF-MS (LECO, St. Joseph, MI, USA) for sample analysis. A 1 μL sample was",
       "char_start": 11933,
       "char_end": 12198,
@@ -425,31 +425,10 @@
       }
     },
     {
-      "chunk_id": "3efa58f01c15b3d84cca401746ecd35ea1ca52c864ee85612dd2877643586bb8",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Metabolite analysis using gas chromatography with time-of-flight mass",
-      "text": "3 / 17",
-      "char_start": 12315,
-      "char_end": 12321,
-      "metadata": {
-        "page_number": 3,
-        "bbox": [
-          557.12,
-          749.88,
-          576.04,
-          757.88
-        ],
-        "is_table": false,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
       "chunk_id": "146fcc2be6d3557f7539369d61c0780ae094a3d87db257a845910a77f4514319",
       "doi": "10.1371/journal.pone.0145539",
       "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Metabolite analysis using gas chromatography with time-of-flight mass",
+      "section_title": "Sample preparation for metabolomics",
       "text": "injected into an RTX-5Sil MS column (30 m × 0.25 mm, 0.25-μm film thickness; Restek, Belle-\nfonte, PA, USA) and an integrated guard column (10 m × 0.25 mm, 0.25-μm film thickness;\nRestek, Bellefonte, PA, USA) on splitless mode for separation of metabolome in samples. The\noven temperature was set for 5 min at 50°C, and was then increased to 330°C at the rate of\n20°C/min, where it was then held for 5 min. The mass spectra were collected at the mass range\nof 85 to 500 m/z at an acquisition rate of 17 spectra/s. The temperatures of ion source and\ntransfer line were 250°C and 280°C, respectively, and the impact of electron ionization was at\n70 eV.",
       "char_start": 12322,
       "char_end": 12972,
@@ -467,12 +446,33 @@
       }
     },
     {
-      "chunk_id": "39539aba7be5abbb9beeb43cf4ebd13980adbf188ea6bf643e5c33aff1aada5d",
+      "chunk_id": "d9fd794edeb5098a227dadb89513a191f7c9d1006d890b8c749324f82823db63",
       "doi": "10.1371/journal.pone.0145539",
       "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Metabolite analysis using gas chromatography with time-of-flight mass",
-      "text": "The data obtained from GC/TOF-MS was preprocessed by using Chroma TOF software (v.\n4.50; LECO, St. Joseph, MI, USA). After that, we used BinBase, an in-house database for further\nprocessing of the preprocessed data [23]. The processed data were then normalized by abun-\ndance of the sum of identified metabolites. The median of coefficient of variation of the identi-\nfied metabolites in control group, TNF-α-stimulated, and curcumin-treated RA FLS were 0.21,\n0.10, and 0.09, respectively. Therefore, all identified metabolites were used for statistical analy-\nses in this study. We conducted univariate and multivariate statistical analyses of normalized\ndata using Statistica (v. 7.1; StatSoft, Tulsa, OK, USA) [24]. After transforming the data with\nunit variance scaling, hierarchical clustering analysis (HCA) based on the Euclidean distance\ncoefficient and average linkage method was performed using MultiExperiment Viewer (MeV;\nDana-Farber Cancer Institute, Boston, MA, USA) to cluster both conditions and the identified\nmetabolites [25]. The pathway analysis was conducted using the web-based MetaboAnalyst\n(http://www.metaboanalyst.ca) [26]. The measured levels of IL-6, IL-8, and MMP were\nexpressed as mean ± standard deviation for the number of experiments. Statistical significance\nwas determined by comparisons among each group using the Mann-Whitney test or the Krus-\nkal-Wallis test. Values with a P < 0.05 were considered significant.",
+      "section_title": "Sample preparation for metabolomics",
+      "text": "The data obtained from GC/TOF-MS was preprocessed by using Chroma TOF software (v.\n4.50; LECO, St. Joseph, MI, USA). After that, we used BinBase, an in-house database for further\nprocessing of the preprocessed data [23]. The processed data were then normalized by abun-\ndance of the sum of identified metabolites. The median of coefficient of variation of the identi-\nfied metabolites in control group, TNF-α-stimulated, and curcumin-treated RA FLS were 0.21,\n0.10, and 0.09, respectively. Therefore, all identified metabolites were used for statistical analy-\nses in this study. We conducted univariate and multivariate statistical analyses of normalized\ndata using Statistica (v. 7.1; StatSoft, Tulsa, OK, USA) [24]. After transforming the data with\nunit variance scaling, hierarchical clustering analysis (HCA) based on the Euclidean distance\ncoefficient and average linkage method was performed using MultiExperiment Viewer (MeV;\nDana-Farber Cancer Institute, Boston, MA, USA) to cluster both conditions and the identified\nmetabolites [25]. The pathway analysis was conducted using the web-based MetaboAnalyst\n(http://www.metaboanalyst.ca) [26]. The measured levels of IL-6, IL-8, and MMP were",
       "char_start": 12973,
+      "char_end": 14170,
+      "metadata": {
+        "page_number": 4,
+        "bbox": [
+          200.01,
+          213.7,
+          575.94,
+          418.72
+        ],
+        "is_table": false,
+        "is_caption": false,
+        "is_footnote": false
+      }
+    },
+    {
+      "chunk_id": "d0b12c7a80f98b319f7c1f12c791782528387b410a2e80aeb0bc3b01cfd68300",
+      "doi": "10.1371/journal.pone.0145539",
+      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
+      "section_title": "Sample preparation for metabolomics",
+      "text": "expressed as mean ± standard deviation for the number of experiments. Statistical significance\nwas determined by comparisons among each group using the Mann-Whitney test or the Krus-\nkal-Wallis test. Values with a P < 0.05 were considered significant.",
+      "char_start": 14171,
       "char_end": 14422,
       "metadata": {
         "page_number": 4,
@@ -488,40 +488,19 @@
       }
     },
     {
-      "chunk_id": "24bad1fc52ef043a1cdb1264aeba404b7d51d0c37708b0bdf4384246b3873453",
+      "chunk_id": "42c4fe36a4fce87b080eb4ec5d68773853ef092cfd3ec224bfcd26e18edbb2d8",
       "doi": "10.1371/journal.pone.0145539",
       "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Overview of metabolite profiles among untreated, TNF-α-stimulated, and",
-      "text": "Overview of metabolite profiles among untreated, TNF-α-stimulated, and\ncurcumin-treated RA FLS",
+      "section_title": "Sample preparation for metabolomics",
+      "text": "Overview of metabolite profiles among untreated, TNF-α-stimulated, and\ncurcumin-treated RA FLS\nThe metabolites obtained from the control group, TNF-α-stimulated, and curcumin-treated\nRA FLS were analyzed using GC/TOF–MS, and over 1,000 unique m/z values with retention\ntime were detected. After deconvolution and alignment using ChromaTOF software and Bin-\nBase, a total of 119 metabolites were identified (Table 1). These metabolites are classified into\nvarious chemical classes, including amino acids (19.3% of identified metabolites), organic acids\n(19.3%), sugars and sugar alcohols (18.5%), fatty acids (17.6%), and amines (12.6%). These\nmetabolites are major intermediates of metabolic pathways, such as glycolysis, amino acid and\nfatty acid metabolisms, as well as those of the urea and tricarboxylic acid cycles.\nPrincipal component analysis (PCA) and hierarchical cluster analysis\n(HCA) of metabolomic data",
       "char_start": 14423,
-      "char_end": 14517,
+      "char_end": 15338,
       "metadata": {
         "page_number": 4,
         "bbox": [
           200.01,
           452.96,
           575.41,
-          479.38
-        ],
-        "is_table": false,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "a5abb5c8fa29644c8bf0ef9e8d191f1267c5721646309a9219dd48cc4872e3b7",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "The metabolites obtained from the control group, TNF-α-stimulated, and curcumin-treated",
-      "text": "The metabolites obtained from the control group, TNF-α-stimulated, and curcumin-treated\nRA FLS were analyzed using GC/TOF–MS, and over 1,000 unique m/z values with retention\ntime were detected. After deconvolution and alignment using ChromaTOF software and Bin-\nBase, a total of 119 metabolites were identified (Table 1). These metabolites are classified into\nvarious chemical classes, including amino acids (19.3% of identified metabolites), organic acids\n(19.3%), sugars and sugar alcohols (18.5%), fatty acids (17.6%), and amines (12.6%). These\nmetabolites are major intermediates of metabolic pathways, such as glycolysis, amino acid and\nfatty acid metabolisms, as well as those of the urea and tricarboxylic acid cycles.\nPrincipal component analysis (PCA) and hierarchical cluster analysis\n(HCA) of metabolomic data",
-      "char_start": 14518,
-      "char_end": 15338,
-      "metadata": {
-        "page_number": 4,
-        "bbox": [
-          200.01,
-          485.51,
-          574.89,
           629.84
         ],
         "is_table": false,
@@ -533,7 +512,7 @@
       "chunk_id": "7be6f0649fc0b0e4f65916ba1f17f44d4f4fa803c1bcc2d03314a9a9e736e845",
       "doi": "10.1371/journal.pone.0145539",
       "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "The metabolites obtained from the control group, TNF-α-stimulated, and curcumin-treated",
+      "section_title": "Sample preparation for metabolomics",
       "text": "After the normalization by the sum of peak intensity of identified metabolites, multivariate sta-\ntistical modeling using PCA was performed on mass spectral data. The PCA model showed a\nvariation value (R2X) of 0.73 and predictive capability (Q2) of 0.81, indicating the excellence of\nthe PCA model. From the PCA score plots, the metabolite profiles were clearly separated\nbetween the three groups (i.e., control, TNF-α-stimulated, and curcumin-treated FLS) (Fig\n1A). The principal component (PC) 1 had the largest possible variation (55.6%) between these",
       "char_start": 15339,
       "char_end": 15894,
@@ -593,27 +572,6 @@
       }
     },
     {
-      "chunk_id": "fff03d16d984ec65db67679fc364d50c26639a0b9ad01fb13a9c21138e8d2c6d",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "4 / 17",
-      "char_start": 16040,
-      "char_end": 16046,
-      "metadata": {
-        "page_number": 4,
-        "bbox": [
-          557.12,
-          749.88,
-          576.04,
-          757.88
-        ],
-        "is_table": false,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
       "chunk_id": "acc87b76394c8b01c881c4ded55b7df3f431ccab0f0de31a2c6f32b69a1a67fc",
       "doi": "10.1371/journal.pone.0145539",
       "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
@@ -635,481 +593,19 @@
       }
     },
     {
-      "chunk_id": "29570ab8fcd4420f57baee4f367ef9ad9f9d2c3abe36d09cd984b5083a6f8f38",
+      "chunk_id": "a88e63462609c37be8b479d682feb21b0c66c0b46fd90e69f5105b4747d3eef6",
       "doi": "10.1371/journal.pone.0145539",
       "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
       "section_title": "Results",
-      "text": "50-deoxy-50-methylthioadenosine\n1 ± 0.228\n0.345 ± 0.042*\n0.973 ± 0.340",
+      "text": "50-deoxy-50-methylthioadenosine\n1 ± 0.228\n0.345 ± 0.042*\n0.973 ± 0.340\nadenosine\n1 ± 0.283\n0.433 ± 0.053#\n1.227 ± 0.239*\nguanine\n1 ± 0.059\n0.492 ± 0.165*\n0.909 ± 0.107#\ninosine\n1 ± 0.499\n0.516 ± 0.316\n1.004 ± 0.097\nmethylamine NISTa\n1 ± 0.513\n0.333 ± 0.102\n0.683 ± 0.162#\nO-phosphorylethanolamine\n1 ± 0.172\n0.736 ± 0.029\n1.171 ± 0.210#\nspermidine\n1 ± 0.319*\n0.788 ± 0.559\n2.321 ± 0.165#\nthymine\n1 ± 0.367\n0.662 ± 0.493\n0.579 ± 0.155\nuracil\n1 ± 0.239\n0.999 ± 0.107\n0.814 ± 0.091\nxanthine\n1 ± 0.013\n0.745 ± 0.037*\n0.682 ± 0.234\ncitrulline\n1 ± 0.384\n3.365 ± 0.263*\n0.883 ± 0.085*\ncysteine\n1 ± 0.200*\n1.020 ± 0.210\n2.333 ± 0.082*\nhypoxanthine\n1 ± 0.691\n1.917 ± 0.167\n1.260 ± 0.097*\nnicotinamide\n1 ± 0.111\n1.513 ± 0.014#\n1.076 ± 0.151#\nputrescine\n1 ± 0.219\n1.644 ± 0.119#\n0.996 ± 0.093*\nasparagine\n1 ± 0.148\n0.604 ± 0.317\n0.978 ± 0.127\nasparagine dehydrated\n1 ± 0.275\n0.597 ± 0.136\n0.750 ± 0.717\naspartate\n1 ± 0.400#\n0.427 ± 0.044\n2.715 ± 0.031*\nβ-alanine\n1 ± 0.166\n0.649 ± 0.141#\n1.140 ± 0.178#\nalanine\n1 ± 0.312\n1.185 ± 0.329\n1.046 ± 0.218\nglutamate\n1 ± 0.054*\n1.003 ± 0.024\n2.381 ± 0.032*\nglutamine\n1 ± 0.177\n1.630 ± 0.099*\n1.183 ± 0.018#\nglycine\n1 ± 0.162\n1.354 ± 0.003#\n1.038 ± 0.051*",
       "char_start": 16203,
-      "char_end": 16273,
-      "metadata": {
-        "page_number": 5,
-        "bbox": [
-          44.96,
-          129.2,
-          549.28,
-          138.51
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "f6a6aacc976bf7535652f1fc9f841e171ba770672785b9585c66c9b5eef17f92",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "adenosine\n1 ± 0.283\n0.433 ± 0.053#\n1.227 ± 0.239*",
-      "char_start": 16274,
-      "char_end": 16323,
-      "metadata": {
-        "page_number": 5,
-        "bbox": [
-          44.96,
-          142.7,
-          551.45,
-          150.98
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "f93fb1af9d5e79f83e2f2a8452fe718a9367e65324c2a1bb67ca3933830cfdd0",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "guanine\n1 ± 0.059\n0.492 ± 0.165*\n0.909 ± 0.107#",
-      "char_start": 16324,
-      "char_end": 16371,
-      "metadata": {
-        "page_number": 5,
-        "bbox": [
-          44.96,
-          155.23,
-          551.54,
-          163.51
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "d9d7f2e8c16d5e83edeb7d0c6cf4f35fcd2f2d984aef560d909112e874fa25ae",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "inosine\n1 ± 0.499\n0.516 ± 0.316\n1.004 ± 0.097",
-      "char_start": 16372,
-      "char_end": 16417,
-      "metadata": {
-        "page_number": 5,
-        "bbox": [
-          44.96,
-          167.7,
-          549.28,
-          175.98
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "6f09a1c80a4a3bdaf8cabeaf6cc45f3737a91104533f90036f2325f9844ea802",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "methylamine NISTa\n1 ± 0.513\n0.333 ± 0.102\n0.683 ± 0.162#",
-      "char_start": 16418,
-      "char_end": 16474,
-      "metadata": {
-        "page_number": 5,
-        "bbox": [
-          44.96,
-          178.73,
-          551.54,
-          188.51
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "0cb28f2e47568568da602f9f62d01d062e01983b5bed8b416634919f0fbda210",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "O-phosphorylethanolamine\n1 ± 0.172\n0.736 ± 0.029\n1.171 ± 0.210#",
-      "char_start": 16475,
-      "char_end": 16538,
-      "metadata": {
-        "page_number": 5,
-        "bbox": [
-          44.96,
-          192.71,
-          551.54,
-          200.98
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "b4b7b77128dfedc7b56e20224e2b98c346d811e34669bc15b7faa883db8b1737",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "spermidine\n1 ± 0.319*\n0.788 ± 0.559\n2.321 ± 0.165#",
-      "char_start": 16539,
-      "char_end": 16589,
-      "metadata": {
-        "page_number": 5,
-        "bbox": [
-          44.96,
-          205.24,
-          551.54,
-          213.51
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "716d361f964be4bef9014e671be9975de2d7c836e2076d76ad3406906bc9ea4e",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "thymine\n1 ± 0.367\n0.662 ± 0.493\n0.579 ± 0.155",
-      "char_start": 16590,
-      "char_end": 16635,
-      "metadata": {
-        "page_number": 5,
-        "bbox": [
-          44.96,
-          217.71,
-          549.28,
-          225.98
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "41cbffdf26cf284483321e8e789c62fc6f01fb3985c66c61acfb50548e5b6721",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "uracil\n1 ± 0.239\n0.999 ± 0.107\n0.814 ± 0.091",
-      "char_start": 16636,
-      "char_end": 16680,
-      "metadata": {
-        "page_number": 5,
-        "bbox": [
-          44.96,
-          230.24,
-          549.28,
-          238.51
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "6392610c29f9ffe43e2a591c5e705f65533b1a149b5375676d4e2ffc7996792e",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "xanthine\n1 ± 0.013\n0.745 ± 0.037*\n0.682 ± 0.234",
-      "char_start": 16681,
-      "char_end": 16728,
-      "metadata": {
-        "page_number": 5,
-        "bbox": [
-          44.96,
-          242.71,
-          549.28,
-          250.99
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "d30d6e9816acda997c33b843d215e4c176e1a94576efbe44240e864ab6565a22",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "citrulline\n1 ± 0.384\n3.365 ± 0.263*\n0.883 ± 0.085*",
-      "char_start": 16729,
-      "char_end": 16779,
-      "metadata": {
-        "page_number": 5,
-        "bbox": [
-          44.96,
-          255.24,
-          551.45,
-          263.51
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "ddb8c16ddb599a2f52c7f7a730651d42eedf2235e327265437d1e541e0c52d04",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "cysteine\n1 ± 0.200*\n1.020 ± 0.210\n2.333 ± 0.082*",
-      "char_start": 16780,
-      "char_end": 16828,
-      "metadata": {
-        "page_number": 5,
-        "bbox": [
-          44.96,
-          267.71,
-          551.45,
-          275.99
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "b0baa98e4298b1ce89c9f7304b7e9e5cab69fb922ffc07f2159aae876ef778af",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "hypoxanthine\n1 ± 0.691\n1.917 ± 0.167\n1.260 ± 0.097*",
-      "char_start": 16829,
-      "char_end": 16880,
-      "metadata": {
-        "page_number": 5,
-        "bbox": [
-          44.96,
-          280.18,
-          551.45,
-          288.46
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "a0fc256477591bde9753a9ac532088703091fb2782c9858d7f8dfb7b98483300",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "nicotinamide\n1 ± 0.111\n1.513 ± 0.014#\n1.076 ± 0.151#",
-      "char_start": 16881,
-      "char_end": 16933,
-      "metadata": {
-        "page_number": 5,
-        "bbox": [
-          44.96,
-          292.71,
-          551.55,
-          300.99
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "9c1adaa2bc540f7f44f6e0cc61b1ae442344153813bb065c6c2993841610140e",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "putrescine\n1 ± 0.219\n1.644 ± 0.119#\n0.996 ± 0.093*",
-      "char_start": 16934,
-      "char_end": 16984,
-      "metadata": {
-        "page_number": 5,
-        "bbox": [
-          44.96,
-          305.19,
-          551.45,
-          313.46
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "7484f425680eecd795b37949d42ac2eaf095204827afed541981c90971d49dc6",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "asparagine\n1 ± 0.148\n0.604 ± 0.317\n0.978 ± 0.127",
-      "char_start": 16985,
-      "char_end": 17033,
-      "metadata": {
-        "page_number": 5,
-        "bbox": [
-          44.97,
-          330.19,
-          549.29,
-          338.46
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "d39c964af2b52efb6c6b5dff86bbaf92417026626e9fc04a83b5dc28d021aa88",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "asparagine dehydrated\n1 ± 0.275\n0.597 ± 0.136\n0.750 ± 0.717",
-      "char_start": 17034,
-      "char_end": 17093,
-      "metadata": {
-        "page_number": 5,
-        "bbox": [
-          44.97,
-          342.72,
-          549.28,
-          350.99
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "de8a88945dc09935deb1f657b7be418f48b332e2309e1493f757562435b22f06",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "aspartate\n1 ± 0.400#\n0.427 ± 0.044\n2.715 ± 0.031*",
-      "char_start": 17094,
-      "char_end": 17143,
-      "metadata": {
-        "page_number": 5,
-        "bbox": [
-          44.96,
-          355.19,
-          551.45,
-          363.46
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "7a0e5a4123e958c29bd4bb22d534bec2b6bf4d88a1c90ecaa9e5cbd32c4166cd",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "β-alanine\n1 ± 0.166\n0.649 ± 0.141#\n1.140 ± 0.178#",
-      "char_start": 17144,
-      "char_end": 17193,
-      "metadata": {
-        "page_number": 5,
-        "bbox": [
-          44.96,
-          367.72,
-          551.54,
-          375.99
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "1391646a7acf0540420209380f9294c03ef7f2010f1416d0139e9f570bc45b55",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "alanine\n1 ± 0.312\n1.185 ± 0.329\n1.046 ± 0.218",
-      "char_start": 17194,
-      "char_end": 17239,
-      "metadata": {
-        "page_number": 5,
-        "bbox": [
-          44.96,
-          380.19,
-          549.28,
-          388.47
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "c36adb3737e11d691070eb6999a4812fc006b8fc4b9e0d59e8824ddc2dbe0b8e",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "glutamate\n1 ± 0.054*\n1.003 ± 0.024\n2.381 ± 0.032*",
-      "char_start": 17240,
-      "char_end": 17289,
-      "metadata": {
-        "page_number": 5,
-        "bbox": [
-          44.96,
-          392.72,
-          551.45,
-          401.0
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "054d85bd02cc239f5867333776b333feb0f60e445e86edc418c7b2c5e8c74cee",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "glutamine\n1 ± 0.177\n1.630 ± 0.099*\n1.183 ± 0.018#",
-      "char_start": 17290,
-      "char_end": 17339,
-      "metadata": {
-        "page_number": 5,
-        "bbox": [
-          44.96,
-          405.19,
-          551.54,
-          413.47
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "a485008a12628c3691ee14129990def4bce35cfe8392c7c830aabf4e9d15ee7f",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "glycine\n1 ± 0.162\n1.354 ± 0.003#\n1.038 ± 0.051*",
-      "char_start": 17340,
       "char_end": 17387,
       "metadata": {
         "page_number": 5,
         "bbox": [
           44.96,
-          417.72,
-          551.45,
+          129.2,
+          551.55,
           426.0
         ],
         "is_table": true,
@@ -1118,418 +614,19 @@
       }
     },
     {
-      "chunk_id": "6455d6809e38bb60543244d00b6286b6640619c5d4ee40a88ab16e1e92f535ab",
+      "chunk_id": "683e4d00c922f4cc1af1a06b888ebfefc1355eb12d5b6f6305df6e6db7c78a67",
       "doi": "10.1371/journal.pone.0145539",
       "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
       "section_title": "Results",
-      "text": "histidine\n1 ± 0.440\n15.36 ± 2.694*\n3.308 ± 2.543*",
+      "text": "histidine\n1 ± 0.440\n15.36 ± 2.694*\n3.308 ± 2.543*\nisoleucine\n1 ± 0.178\n2.155 ± 0.040*\n1.285 ± 0.016*\nleucine\n1 ± 0.258\n2.420 ± 0.177*\n1.526 ± 0.059*\nlysine\n1 ± 0.147\n1.814 ± 0.101*\n0.940 ± 0.027*\nmethionine\n1 ± 0.262\n1.617 ± 0.351\n0.798 ± 0.169#\nN-methylalanine\n1 ± 0.206\n1.212 ± 0.235\n1.025 ± 0.269\nornithine\n1 ± 0.309\n1.928 ± 0.016#\n1.034 ± 0.100*\noxoproline\n1 ± 0.030\n1.607 ± 0.005*\n1.046 ± 0.011*\nphenylalanine\n1 ± 0.012*\n1.612 ± 0.078*\n0.942 ± 0.011*\nproline\n1 ± 0.391#\n1.397 ± 0.140\n1.997 ± 0.129*\nserine\n1 ± 0.044*\n1.523 ± 0.018*\n1.125 ± 0.010*\nthreonine\n1 ± 0.031*\n1.691 ± 0.038*\n1.147 ± 0.018*\ntryptophan\n1 ± 0.097\n1.862 ± 0.057*\n1.049 ± 0.004*\ntyrosine\n1 ± 0.064\n2.096 ± 0.032*\n1.030 ± 0.017*\nvaline\n1 ± 0.146#\n2.201 ± 0.092*\n1.349 ± 0.066*\n1-monopalmitin\n1 ± 0.340\n0.193 ± 0.018#\n1.206 ± 0.041*\n2-ketoisocaproic acid\n1 ± 0.439\n0.841 ± 0.195\n0.801 ± 0.156\narachidic acid\n1 ± 0.181\n0.457 ± 0.076*\n0.847 ± 0.101*\narachidonic acid\n1 ± 0.190#\n0.347 ± 0.109*\n0.644 ± 0.057#\nbehenic acid\n1 ± 0.744\n0.525 ± 0.051\n0.386 ± 0.414",
       "char_start": 17388,
-      "char_end": 17437,
-      "metadata": {
-        "page_number": 5,
-        "bbox": [
-          44.96,
-          430.19,
-          551.45,
-          438.47
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "b6cb1e59b114070f948cdb6164dad8e72b400724f96d60544de0365e70a53576",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "isoleucine\n1 ± 0.178\n2.155 ± 0.040*\n1.285 ± 0.016*",
-      "char_start": 17438,
-      "char_end": 17488,
-      "metadata": {
-        "page_number": 5,
-        "bbox": [
-          44.96,
-          442.72,
-          551.45,
-          451.0
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "e61932aa319d656842c72a6748f699d55b0cffd988eafdaa2de6baa44547da56",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "leucine\n1 ± 0.258\n2.420 ± 0.177*\n1.526 ± 0.059*",
-      "char_start": 17489,
-      "char_end": 17536,
-      "metadata": {
-        "page_number": 5,
-        "bbox": [
-          44.96,
-          455.2,
-          551.45,
-          463.47
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "235f0364c60af6ae453b6edcf53eb5afa2cb1bade43ce23871968047879d853d",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "lysine\n1 ± 0.147\n1.814 ± 0.101*\n0.940 ± 0.027*",
-      "char_start": 17537,
-      "char_end": 17583,
-      "metadata": {
-        "page_number": 5,
-        "bbox": [
-          44.97,
-          467.73,
-          551.45,
-          476.0
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "74c43f7ad1d6e5b6846dbb5b760c7fc855c13a2990787f2ebc7f16d59333207e",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "methionine\n1 ± 0.262\n1.617 ± 0.351\n0.798 ± 0.169#",
-      "char_start": 17584,
-      "char_end": 17633,
-      "metadata": {
-        "page_number": 5,
-        "bbox": [
-          44.97,
-          480.2,
-          551.55,
-          488.47
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "0a344c4db70811cb40947fef021a18c4d3fb1f28a0e6ebbbcae31d0ce1780359",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "N-methylalanine\n1 ± 0.206\n1.212 ± 0.235\n1.025 ± 0.269",
-      "char_start": 17634,
-      "char_end": 17687,
-      "metadata": {
-        "page_number": 5,
-        "bbox": [
-          44.97,
-          492.72,
-          549.28,
-          501.0
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "7375b39c7f23d09f42b0852ec9dd5993cfac3c2715f9ea8d911b9e2f250cdc6e",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "ornithine\n1 ± 0.309\n1.928 ± 0.016#\n1.034 ± 0.100*",
-      "char_start": 17688,
-      "char_end": 17737,
-      "metadata": {
-        "page_number": 5,
-        "bbox": [
-          44.96,
-          505.2,
-          551.45,
-          513.47
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "dffee435efb0a229940ad87c0a077fbb73553941a835dd81a4f88229171aff15",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "oxoproline\n1 ± 0.030\n1.607 ± 0.005*\n1.046 ± 0.011*",
-      "char_start": 17738,
-      "char_end": 17788,
-      "metadata": {
-        "page_number": 5,
-        "bbox": [
-          44.96,
-          517.73,
-          551.45,
-          526.0
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "22d8fc29cbb5e5fa926e5adcab8e7f85a41799fb2640eaf97ba712ae5f599ecf",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "phenylalanine\n1 ± 0.012*\n1.612 ± 0.078*\n0.942 ± 0.011*",
-      "char_start": 17789,
-      "char_end": 17843,
-      "metadata": {
-        "page_number": 5,
-        "bbox": [
-          44.96,
-          530.2,
-          551.45,
-          538.48
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "8a81126525110d08d320aaed80e903677332fa4730d03d6375169cb1699acc38",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "proline\n1 ± 0.391#\n1.397 ± 0.140\n1.997 ± 0.129*",
-      "char_start": 17844,
-      "char_end": 17891,
-      "metadata": {
-        "page_number": 5,
-        "bbox": [
-          44.96,
-          542.73,
-          551.45,
-          551.01
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "50c73fc4e5da838ea1f8416df806cebf762e0f0fcfd602361eba961db7d17bd2",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "serine\n1 ± 0.044*\n1.523 ± 0.018*\n1.125 ± 0.010*",
-      "char_start": 17892,
-      "char_end": 17939,
-      "metadata": {
-        "page_number": 5,
-        "bbox": [
-          44.96,
-          555.2,
-          551.45,
-          563.48
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "917ada37b34f3c46ab806cc25e39713dcce0f4f5f7c4f923d63a7c5240490b94",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "threonine\n1 ± 0.031*\n1.691 ± 0.038*\n1.147 ± 0.018*",
-      "char_start": 17940,
-      "char_end": 17990,
-      "metadata": {
-        "page_number": 5,
-        "bbox": [
-          44.96,
-          567.73,
-          551.45,
-          576.01
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "acca64bb8eeb31b05394fc911132216d46b4afdf4a5adf2f4e0a871c1a7fd987",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "tryptophan\n1 ± 0.097\n1.862 ± 0.057*\n1.049 ± 0.004*",
-      "char_start": 17991,
-      "char_end": 18041,
-      "metadata": {
-        "page_number": 5,
-        "bbox": [
-          44.96,
-          580.2,
-          551.45,
-          588.48
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "e44c33c1dc17a0382ea618c637c6ccc89cd7c7b7443f3bfe7fbbcbbf969f615a",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "tyrosine\n1 ± 0.064\n2.096 ± 0.032*\n1.030 ± 0.017*",
-      "char_start": 18042,
-      "char_end": 18090,
-      "metadata": {
-        "page_number": 5,
-        "bbox": [
-          44.96,
-          592.73,
-          551.45,
-          601.01
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "18b3dc59c2692afe94ddca302580e11e08d56640ec8b439e05f22dd642ce4c90",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "valine\n1 ± 0.146#\n2.201 ± 0.092*\n1.349 ± 0.066*",
-      "char_start": 18091,
-      "char_end": 18138,
-      "metadata": {
-        "page_number": 5,
-        "bbox": [
-          44.96,
-          605.21,
-          551.45,
-          613.48
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "061f28ecd2aefc8c32b9b41611dabecd519d8c656b70d14dbf5aabe528ed2fdb",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "1-monopalmitin\n1 ± 0.340\n0.193 ± 0.018#\n1.206 ± 0.041*",
-      "char_start": 18139,
-      "char_end": 18193,
-      "metadata": {
-        "page_number": 5,
-        "bbox": [
-          44.96,
-          630.2,
-          551.45,
-          638.48
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "47cc4ae7c254fa71d0684ea06e45248cb93f269204429c83f99f15b5e2699691",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "2-ketoisocaproic acid\n1 ± 0.439\n0.841 ± 0.195\n0.801 ± 0.156",
-      "char_start": 18194,
-      "char_end": 18253,
-      "metadata": {
-        "page_number": 5,
-        "bbox": [
-          44.96,
-          642.73,
-          549.28,
-          651.01
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "ec1ef461077bb60749663c65f36a466c1288599374b9a999d8115b3548a5bae1",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "arachidic acid\n1 ± 0.181\n0.457 ± 0.076*\n0.847 ± 0.101*",
-      "char_start": 18254,
-      "char_end": 18308,
-      "metadata": {
-        "page_number": 5,
-        "bbox": [
-          44.96,
-          655.21,
-          551.45,
-          663.48
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "a7651f46b8c33f635d97d7e3872a4d8404b1d4c764b9f109fb9aad1aeb2b3d66",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "arachidonic acid\n1 ± 0.190#\n0.347 ± 0.109*\n0.644 ± 0.057#",
-      "char_start": 18309,
-      "char_end": 18366,
-      "metadata": {
-        "page_number": 5,
-        "bbox": [
-          44.96,
-          667.74,
-          551.54,
-          676.01
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "2e8c2b11302a82df3d34eddbc2e643edcb195c5a691169f68de0487415e36b67",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "behenic acid\n1 ± 0.744\n0.525 ± 0.051\n0.386 ± 0.414",
-      "char_start": 18367,
       "char_end": 18417,
       "metadata": {
         "page_number": 5,
         "bbox": [
           44.96,
-          680.21,
-          549.28,
+          430.19,
+          551.55,
           688.48
         ],
         "is_table": true,
@@ -1559,61 +656,19 @@
       }
     },
     {
-      "chunk_id": "00e6ec0b0f0e12bf37243691e3a8285f9322203e0bd26e056d0a7b78daf4bae1",
+      "chunk_id": "d9ec26ff28a8d03821f0a7e9c1879963277baab292818ce6095d265d5c2c427a",
       "doi": "10.1371/journal.pone.0145539",
       "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
       "section_title": "Results",
-      "text": "Amine",
+      "text": "Amine\nAmino acid\nFatty acid",
       "char_start": 18437,
-      "char_end": 18442,
+      "char_end": 18464,
       "metadata": {
         "page_number": 5,
         "bbox": [
           36.0,
           117.96,
-          60.23,
-          125.96
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "96d181fea59720f5aefc53440ebd9ce22ef7fd1207cb4703ac18fcbb00545172",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "Amino acid",
-      "char_start": 18443,
-      "char_end": 18453,
-      "metadata": {
-        "page_number": 5,
-        "bbox": [
-          44.97,
-          317.97,
           87.6,
-          325.97
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "2ffde469d70439b673a2f97ff3523437a62b488362cadbce9ab132786b4c9e90",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "Fatty acid",
-      "char_start": 18454,
-      "char_end": 18464,
-      "metadata": {
-        "page_number": 5,
-        "bbox": [
-          36.01,
-          617.99,
-          72.86,
           625.99
         ],
         "is_table": true,
@@ -1622,20 +677,20 @@
       }
     },
     {
-      "chunk_id": "059f61abd6fc5eaafda9b11fe2b1dcc4a299fd7ac894e41bac434a6aed1d0aa9",
+      "chunk_id": "12a0d7de30529342f2138930200bf9d3c84421a2eebf195defd3e4b45b17889c",
       "doi": "10.1371/journal.pone.0145539",
       "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
       "section_title": "Results",
-      "text": "TNF-α-stimulated\nCurcumin + TNF-α-stimulated\n(Continued)\n5 / 17",
+      "text": "TNF-α-stimulated\nCurcumin + TNF-α-stimulated\n(Continued)",
       "char_start": 18581,
-      "char_end": 18644,
+      "char_end": 18637,
       "metadata": {
         "page_number": 5,
         "bbox": [
           335.45,
           102.73,
-          576.04,
-          757.88
+          576.03,
+          703.0
         ],
         "is_table": false,
         "is_caption": false,
@@ -1643,460 +698,19 @@
       }
     },
     {
-      "chunk_id": "89fe6534b9096eaf1efbb60bef9cb30a12721612e7b96c6a6c827372957af289",
+      "chunk_id": "f23eb33ddc7a96976c74ff9214936fe1ff75d61a6f39e9e6b1df6bcedf94ce25",
       "doi": "10.1371/journal.pone.0145539",
       "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
       "section_title": "Results",
-      "text": "capric acid\n1 ± 0.083*\n0.783 ± 0.386\n1.277 ± 0.043",
+      "text": "capric acid\n1 ± 0.083*\n0.783 ± 0.386\n1.277 ± 0.043\nfructose-6-phosphate\n1 ± 0.211\n0.483 ±0.083#\n1.984 ±0.826#\nheptadecanoic acid\n1 ± 0.258\n0.466 ± 0.028\n1.052 ± 0.088*\nlauric acid\n1 ± 0.176\n0.614 ± 0.027\n0.760 ± 0.013*\nlignoceric acid\n1 ± 0.232#\n0.478 ± 0.103#\n0.605 ± 0.033\nlinoleic acid\n1 ± 0.273\n0.629 ± 0.054\n0.488 ± 0.039#\nlinolenic acid\n1 ± 0.402\n0.476 ± 0.059\n0.746 ± 0.067*\nmyristic acid\n1 ± 0.141\n0.657 ± 0.011\n1.058 ± 0.022*\noctadecanol\n1 ± 0.035\n0.523 ± 0.116*\n1.153 ± 0.152*\noleic acid\n1 ± 0.224\n0.410 ± 0.037#\n1.023 ± 0.119*\npalmitic acid\n1 ± 0.076\n0.534 ± 0.045*\n0.949 ± 0.113*\npalmitoleic acid\n1 ± 0.212\n0.531 ± 0.302\n0.839 ± 0.190\npelargonic acid\n1 ± 0.150\n0.595 ± 0.144#\n1.121 ± 0.152#\npentadecanoic acid\n1 ± 0.739\n3.336 ± 0.242*\n1.703 ± 0.753#\nstearic acid\n1 ± 0.085\n0.533 ± 0.034*\n0.922 ± 0.100*\n2-hydroxyvalerate\n1 ± 0.252\n0.577 ± 0.221\n0.917 ± 0.112\n2-ketoadipate\n1 ± 0.456\n0.322 ± 0.152\n0.619 ± 0.148\n3-phenyllactate\n1 ± 0.178\n0.357 ± 0.032*\n0.693 ± 0.169#\nadipate\n1 ± 0.357\n0.319 ± 0.055\n0.870 ± 0.174*\nbenzoate\n1 ± 0.380\n0.404 ± 0.246\n0.762 ± 0.010\nβ-hydroxybutyrate\n1 ± 0.264\n0.935 ± 0.169\n1.177 ± 0.486\nfumarate\n1 ± 0.371*\n0.962 ± 0.028\n2.254 ± 0.132*",
       "char_start": 18645,
-      "char_end": 18695,
+      "char_end": 19822,
       "metadata": {
         "page_number": 6,
         "bbox": [
           44.96,
           111.12,
-          549.28,
-          119.4
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "1b1e7fbb8cd17a860e22b4ea4907e62a134394e6081932d3f07e89e28f076e23",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "fructose-6-phosphate\n1 ± 0.211\n0.483 ±0.083#\n1.984 ±0.826#",
-      "char_start": 18696,
-      "char_end": 18754,
-      "metadata": {
-        "page_number": 6,
-        "bbox": [
-          44.96,
-          123.6,
-          550.4,
-          131.87
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "f91c51be678563b3e4f05e6aa0e8874862b5860e52f80067e796061313542add",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "heptadecanoic acid\n1 ± 0.258\n0.466 ± 0.028\n1.052 ± 0.088*",
-      "char_start": 18755,
-      "char_end": 18812,
-      "metadata": {
-        "page_number": 6,
-        "bbox": [
-          44.96,
-          136.13,
-          551.45,
-          144.4
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "b86d4daac0b8162d2460e19e404c60a6defbb0328c43104cb4ddd19e94869c1b",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "lauric acid\n1 ± 0.176\n0.614 ± 0.027\n0.760 ± 0.013*",
-      "char_start": 18813,
-      "char_end": 18863,
-      "metadata": {
-        "page_number": 6,
-        "bbox": [
-          44.96,
-          148.6,
-          551.45,
-          156.88
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "1e6a2de41263c6d46095d14032cb324e662dcc490f0e077878042494ced01d70",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "lignoceric acid\n1 ± 0.232#\n0.478 ± 0.103#\n0.605 ± 0.033",
-      "char_start": 18864,
-      "char_end": 18919,
-      "metadata": {
-        "page_number": 6,
-        "bbox": [
-          44.96,
-          161.13,
-          549.28,
-          169.4
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "42a781e5095a01c7beda391b68cceaeeede9ae8245f5d0d695599896f3f11621",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "linoleic acid\n1 ± 0.273\n0.629 ± 0.054\n0.488 ± 0.039#",
-      "char_start": 18920,
-      "char_end": 18972,
-      "metadata": {
-        "page_number": 6,
-        "bbox": [
-          44.96,
-          173.6,
-          551.54,
-          181.88
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "74c7439de77eae3f1c7b89cdba3631f52a39c1f0f0b73b96e16727088b7f2962",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "linolenic acid\n1 ± 0.402\n0.476 ± 0.059\n0.746 ± 0.067*",
-      "char_start": 18973,
-      "char_end": 19026,
-      "metadata": {
-        "page_number": 6,
-        "bbox": [
-          44.96,
-          186.07,
-          551.45,
-          194.35
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "3d4fe516ca7adad2e37c2b7e5e1fcf1be21f8f1c98399999ba1d25465449bc67",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "myristic acid\n1 ± 0.141\n0.657 ± 0.011\n1.058 ± 0.022*",
-      "char_start": 19027,
-      "char_end": 19079,
-      "metadata": {
-        "page_number": 6,
-        "bbox": [
-          44.96,
-          198.6,
-          551.45,
-          206.88
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "f711868ebaf7934baaa87cae7420f6c02842db2f7e2eb494a53fae905554466d",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "octadecanol\n1 ± 0.035\n0.523 ± 0.116*\n1.153 ± 0.152*",
-      "char_start": 19080,
-      "char_end": 19131,
-      "metadata": {
-        "page_number": 6,
-        "bbox": [
-          44.96,
-          211.08,
-          551.45,
-          219.35
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "910f59d664982ecb6c48f8951fd2dab9514994e95c729a5aa613f6438a7e561c",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "oleic acid\n1 ± 0.224\n0.410 ± 0.037#\n1.023 ± 0.119*",
-      "char_start": 19132,
-      "char_end": 19182,
-      "metadata": {
-        "page_number": 6,
-        "bbox": [
-          44.96,
-          223.6,
-          551.45,
-          231.88
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "22173d0dbdf6f2df9e9eebb0846113fca1ef3652b3e9ed32886805a94db9c817",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "palmitic acid\n1 ± 0.076\n0.534 ± 0.045*\n0.949 ± 0.113*",
-      "char_start": 19183,
-      "char_end": 19236,
-      "metadata": {
-        "page_number": 6,
-        "bbox": [
-          44.96,
-          236.08,
-          551.45,
-          244.35
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "94d8ec45008707af021ff22c40dad2e05a03c25d0484f41fb1e982270530e5f7",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "palmitoleic acid\n1 ± 0.212\n0.531 ± 0.302\n0.839 ± 0.190",
-      "char_start": 19237,
-      "char_end": 19291,
-      "metadata": {
-        "page_number": 6,
-        "bbox": [
-          44.97,
-          248.6,
-          549.28,
-          256.88
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "1874e32bac50f68656f37bfb0a77fa747261f6d418caec0e1d2e0424b358c896",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "pelargonic acid\n1 ± 0.150\n0.595 ± 0.144#\n1.121 ± 0.152#",
-      "char_start": 19292,
-      "char_end": 19347,
-      "metadata": {
-        "page_number": 6,
-        "bbox": [
-          44.96,
-          261.08,
-          551.54,
-          269.35
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "9cdbd5e4fc065d3573dcb5fe98f90d92a72c61079dd277497fd8b849d2ce49ef",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "pentadecanoic acid\n1 ± 0.739\n3.336 ± 0.242*\n1.703 ± 0.753#",
-      "char_start": 19348,
-      "char_end": 19406,
-      "metadata": {
-        "page_number": 6,
-        "bbox": [
-          44.96,
-          273.61,
-          551.54,
-          281.88
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "67f37eff203a35910451b69c535f1352a3f81254933c05f69b122cd22f084ee6",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "stearic acid\n1 ± 0.085\n0.533 ± 0.034*\n0.922 ± 0.100*",
-      "char_start": 19407,
-      "char_end": 19459,
-      "metadata": {
-        "page_number": 6,
-        "bbox": [
-          44.96,
-          286.08,
-          551.45,
-          294.36
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "ab931276f98c1780c3b0ad5d1fd7261f4bbc70641d487e098d6c5b2dd51ef3df",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "2-hydroxyvalerate\n1 ± 0.252\n0.577 ± 0.221\n0.917 ± 0.112",
-      "char_start": 19460,
-      "char_end": 19515,
-      "metadata": {
-        "page_number": 6,
-        "bbox": [
-          44.96,
-          311.08,
-          549.28,
-          319.36
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "4d9faeac9429bec1c23aeb3a3d3d46d700206b1af27b97fada7d163ef912b7bf",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "2-ketoadipate\n1 ± 0.456\n0.322 ± 0.152\n0.619 ± 0.148",
-      "char_start": 19516,
-      "char_end": 19567,
-      "metadata": {
-        "page_number": 6,
-        "bbox": [
-          44.96,
-          323.61,
-          549.28,
-          331.89
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "70f86ca247f98b8fe1b79ea0bbc1c2fec962da9dc3e729e80ee24351d624e5d5",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "3-phenyllactate\n1 ± 0.178\n0.357 ± 0.032*\n0.693 ± 0.169#",
-      "char_start": 19568,
-      "char_end": 19623,
-      "metadata": {
-        "page_number": 6,
-        "bbox": [
-          44.96,
-          336.08,
           551.55,
-          344.36
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "1f55841aa411c875efb56b21bd1a297a837904257bf58e7f96d8c599df9769ad",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "adipate\n1 ± 0.357\n0.319 ± 0.055\n0.870 ± 0.174*",
-      "char_start": 19624,
-      "char_end": 19670,
-      "metadata": {
-        "page_number": 6,
-        "bbox": [
-          44.96,
-          348.61,
-          551.45,
-          356.89
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "f8a85d29ae473294076f0de4542b6070b4fdf391b3afd11a5ade3364bf4e6ba1",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "benzoate\n1 ± 0.380\n0.404 ± 0.246\n0.762 ± 0.010",
-      "char_start": 19671,
-      "char_end": 19717,
-      "metadata": {
-        "page_number": 6,
-        "bbox": [
-          44.97,
-          361.09,
-          549.29,
-          369.36
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "685181b072cd068a3e978406e3a4ff5649a8e6576f8d588568ac0ef9c8a19453",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "β-hydroxybutyrate\n1 ± 0.264\n0.935 ± 0.169\n1.177 ± 0.486",
-      "char_start": 19718,
-      "char_end": 19773,
-      "metadata": {
-        "page_number": 6,
-        "bbox": [
-          44.97,
-          373.62,
-          549.29,
-          381.89
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "b006f9458ceb8c7e3ad9e8073a303f4ace1cbb5c7069811b98f9c346fbecf0b6",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "fumarate\n1 ± 0.371*\n0.962 ± 0.028\n2.254 ± 0.132*",
-      "char_start": 19774,
-      "char_end": 19822,
-      "metadata": {
-        "page_number": 6,
-        "bbox": [
-          44.97,
-          386.09,
-          551.45,
           394.36
         ],
         "is_table": true,
@@ -2105,460 +719,19 @@
       }
     },
     {
-      "chunk_id": "7a48142f683eabf0e258df5ca4bec4981469a0da857942f915c5c11ce5639549",
+      "chunk_id": "1ef1f2c8049b422b05a8d96b0bcffc6d76dcf25cf49b58658c041225c43ce795",
       "doi": "10.1371/journal.pone.0145539",
       "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
       "section_title": "Results",
-      "text": "galactonate\n1 ± 0.099#\n0.951 ± 0.637\n1.483 ± 0.214*",
+      "text": "galactonate\n1 ± 0.099#\n0.951 ± 0.637\n1.483 ± 0.214*\ngluconate\n1 ± 0.095*\n0.238 ± 0.400\n0.016 ± 0.001\nglycerate\n1 ± 0.067\n0.815 ± 0.142\n0.900 ± 0.068\nindole-3-lactate\n1 ± 0.068#\n0.572 ± 0.052*\n0.746 ± 0.111\nlactate\n1 ± 0.048\n0.884 ± 0.052#\n0.924 ± 0.023\nmalate\n1 ± 0.282#\n0.656 ± 0.102\n1.511 ± 0.111*\nmalonate\n1±0.027\n0.473 ± 0.051*\n1.135 ± 0.119*\noxalate\n1 ± 0.211\n0.512 ± 0.044\n0.929 ± 0.007*\nphenylacetate\n1 ± 0.367\n0.612 ± 0.196*\n0.939 ± 0.081\nphosphogluconate\n1 ± 0.392\n0.699 ± 0.122\n1.815 ± 0.251*\npyrrole-2-carboxylate\n1 ± 0.177\n0.630 ± 0.110#\n1.171 ± 0.154*\npyruvate\n1 ± 0.181\n0.496 ± 0.045*\n0.639 ± 0.137\nterephthalate\n1 ± 0.343\n0.894 ± 0.011\n1.070 ± 0.044*\naminomalonate\n1 ± 0.219#\n1.159 ± 0.048\n1.947 ± 0.012*\ncitramalate\n1 ± 0.255\n1.116 ± 0.044\n0.801 ± 0.049*\nsuccinate\n1 ± 0.181\n1.453 ± 0.002#\n1.061 ± 0.009*\nadenosine-5-monophosphate\n1 ± 0.287\n0.256 ± 0.055#\n1.052 ± 0.030*\nβ-glycerolphosphate\n1 ± 0.342\n0.970 ± 0.049\n1.018 ± 0.363\nmannose-6-phosphate NISTa\n1 ± 0.272\n0.621 ± 0.261\n0.906 ± 0.355\nphosphate\n1 ± 0.015*\n0.624 ± 0.014*\n0.941 ± 0.009*\npyrophosphate\n1 ± 0.344*\n0.292 ± 0.022\n3.546 ± 0.213*\nglucose-6-phosphate\n1 ± 0.127\n1.290 ± 0.916\n1.334 ± 0.228",
       "char_start": 19823,
-      "char_end": 19874,
-      "metadata": {
-        "page_number": 6,
-        "bbox": [
-          44.97,
-          398.62,
-          551.45,
-          406.89
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "5795dfa4e6ab1ce6bc43ec906f9c399772607de1ead94d46aabc9eaf60ebe69d",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "gluconate\n1 ± 0.095*\n0.238 ± 0.400\n0.016 ± 0.001",
-      "char_start": 19875,
-      "char_end": 19923,
-      "metadata": {
-        "page_number": 6,
-        "bbox": [
-          44.97,
-          411.09,
-          549.28,
-          419.37
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "223e80f2b030501427158a5176c393c24be6afbd6fd8abeb887b775768814119",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "glycerate\n1 ± 0.067\n0.815 ± 0.142\n0.900 ± 0.068",
-      "char_start": 19924,
-      "char_end": 19971,
-      "metadata": {
-        "page_number": 6,
-        "bbox": [
-          44.96,
-          423.62,
-          549.28,
-          431.89
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "bf001d666e2616c558b8b1247e248780befca0d2f0a5dbb703588e279bd3c05a",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "indole-3-lactate\n1 ± 0.068#\n0.572 ± 0.052*\n0.746 ± 0.111",
-      "char_start": 19972,
-      "char_end": 20028,
-      "metadata": {
-        "page_number": 6,
-        "bbox": [
-          44.96,
-          436.09,
-          549.28,
-          444.37
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "5c4cc4f2dceb7ae9b6b34c980cbdb70d5b822b6d92caf380eb4de08a495d367c",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "lactate\n1 ± 0.048\n0.884 ± 0.052#\n0.924 ± 0.023",
-      "char_start": 20029,
-      "char_end": 20075,
-      "metadata": {
-        "page_number": 6,
-        "bbox": [
-          44.96,
-          448.62,
-          549.28,
-          456.89
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "badcd9951cbdcb3c26b97f4ff32e1d85d07d3c55e62b6454e7376b4a3643ec6f",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "malate\n1 ± 0.282#\n0.656 ± 0.102\n1.511 ± 0.111*",
-      "char_start": 20076,
-      "char_end": 20122,
-      "metadata": {
-        "page_number": 6,
-        "bbox": [
-          44.96,
-          461.09,
-          551.45,
-          469.37
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "c47f8d72ac0525b47ef83b1eae535491c67f3f5dbb4d008a9fdf5c6838ca4af3",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "malonate\n1±0.027\n0.473 ± 0.051*\n1.135 ± 0.119*",
-      "char_start": 20123,
-      "char_end": 20169,
-      "metadata": {
-        "page_number": 6,
-        "bbox": [
-          44.96,
-          473.62,
-          551.45,
-          481.9
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "87a5583a41fd8b04cd7ae51f5df211c46881e5e77c8e313da58224c43db5a1ca",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "oxalate\n1 ± 0.211\n0.512 ± 0.044\n0.929 ± 0.007*",
-      "char_start": 20170,
-      "char_end": 20216,
-      "metadata": {
-        "page_number": 6,
-        "bbox": [
-          44.96,
-          486.09,
-          551.45,
-          494.37
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "507fe6a079eee39f8b6522671ba605c14d3c820c877e98c3a25332ddd4542130",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "phenylacetate\n1 ± 0.367\n0.612 ± 0.196*\n0.939 ± 0.081",
-      "char_start": 20217,
-      "char_end": 20269,
-      "metadata": {
-        "page_number": 6,
-        "bbox": [
-          44.96,
-          498.62,
-          549.28,
-          506.9
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "e361a8a6dfa670a5d22b83563532aff27a71f0132366b7dc7397a150ff939a8d",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "phosphogluconate\n1 ± 0.392\n0.699 ± 0.122\n1.815 ± 0.251*",
-      "char_start": 20270,
-      "char_end": 20325,
-      "metadata": {
-        "page_number": 6,
-        "bbox": [
-          44.96,
-          511.1,
-          551.45,
-          519.37
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "e830671e1802a9f799d40cb1dbc38d97aa5f00050065d95d8892ac93c84871a9",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "pyrrole-2-carboxylate\n1 ± 0.177\n0.630 ± 0.110#\n1.171 ± 0.154*",
-      "char_start": 20326,
-      "char_end": 20387,
-      "metadata": {
-        "page_number": 6,
-        "bbox": [
-          44.97,
-          523.62,
-          551.45,
-          531.9
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "37dc0180702e72c93cff27e8edb4a0ec714bec80cf90d73ab5432d6cc5958793",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "pyruvate\n1 ± 0.181\n0.496 ± 0.045*\n0.639 ± 0.137",
-      "char_start": 20388,
-      "char_end": 20435,
-      "metadata": {
-        "page_number": 6,
-        "bbox": [
-          44.97,
-          536.1,
-          549.29,
-          544.37
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "9712d3bf495f88e86c477205d9a3db391e0e9e20e2f003b743d7f0bc664d04ed",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "terephthalate\n1 ± 0.343\n0.894 ± 0.011\n1.070 ± 0.044*",
-      "char_start": 20436,
-      "char_end": 20488,
-      "metadata": {
-        "page_number": 6,
-        "bbox": [
-          44.97,
-          548.63,
-          551.45,
-          556.9
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "e8772c34f9f0cd25b1f19bd9f65b5dd20bcb3e76970e26bac4bf501dc864e2ec",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "aminomalonate\n1 ± 0.219#\n1.159 ± 0.048\n1.947 ± 0.012*",
-      "char_start": 20489,
-      "char_end": 20542,
-      "metadata": {
-        "page_number": 6,
-        "bbox": [
-          44.97,
-          561.1,
-          551.45,
-          569.38
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "5f06bd52b22fd4cb706a45a7628e74e858d19480394522c750cc9df121973f65",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "citramalate\n1 ± 0.255\n1.116 ± 0.044\n0.801 ± 0.049*",
-      "char_start": 20543,
-      "char_end": 20593,
-      "metadata": {
-        "page_number": 6,
-        "bbox": [
-          44.96,
-          573.63,
-          551.45,
-          581.9
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "96ba55e2b27d689ae6cfefb767e43e65af92a09f51fff37392fc6a41a0da6f5b",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "succinate\n1 ± 0.181\n1.453 ± 0.002#\n1.061 ± 0.009*",
-      "char_start": 20594,
-      "char_end": 20643,
-      "metadata": {
-        "page_number": 6,
-        "bbox": [
-          44.96,
-          586.1,
-          551.45,
-          594.37
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "453cb2fe61a7e7f690f679fb2afa31b14963a600e141aff3345324133bf0f118",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "adenosine-5-monophosphate\n1 ± 0.287\n0.256 ± 0.055#\n1.052 ± 0.030*",
-      "char_start": 20644,
-      "char_end": 20709,
-      "metadata": {
-        "page_number": 6,
-        "bbox": [
-          44.96,
-          611.1,
-          551.45,
-          619.38
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "082768d1a1be95105a6fbad1b5a40f58cecc73df908cfb4414e8064245cadc18",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "β-glycerolphosphate\n1 ± 0.342\n0.970 ± 0.049\n1.018 ± 0.363",
-      "char_start": 20710,
-      "char_end": 20767,
-      "metadata": {
-        "page_number": 6,
-        "bbox": [
-          44.96,
-          623.57,
-          549.28,
-          631.85
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "09628ec055ce932e2684a33baab434d076a221946d3e9308c37730837dc87258",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "mannose-6-phosphate NISTa\n1 ± 0.272\n0.621 ± 0.261\n0.906 ± 0.355",
-      "char_start": 20768,
-      "char_end": 20831,
-      "metadata": {
-        "page_number": 6,
-        "bbox": [
-          44.96,
-          634.6,
-          549.28,
-          644.38
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "5a0bbfe589b88967d23188f1f880478bd4b5f2b6e7c8048c61493cbc1ffd9159",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "phosphate\n1 ± 0.015*\n0.624 ± 0.014*\n0.941 ± 0.009*",
-      "char_start": 20832,
-      "char_end": 20882,
-      "metadata": {
-        "page_number": 6,
-        "bbox": [
-          44.96,
-          648.57,
-          551.45,
-          656.85
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "b7c66795017a250514571e223f2a7caa704e30b76918e4da3da274de0cd1a428",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "pyrophosphate\n1 ± 0.344*\n0.292 ± 0.022\n3.546 ± 0.213*",
-      "char_start": 20883,
-      "char_end": 20936,
-      "metadata": {
-        "page_number": 6,
-        "bbox": [
-          44.96,
-          661.1,
-          551.45,
-          669.38
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "2fa28fdc7a1782f4fb8032aa2c8ab20ad9631b9f188570fff08cba3e9efc7b08",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "glucose-6-phosphate\n1 ± 0.127\n1.290 ± 0.916\n1.334 ± 0.228",
-      "char_start": 20937,
       "char_end": 20994,
       "metadata": {
         "page_number": 6,
         "bbox": [
           44.96,
-          673.58,
-          549.28,
+          398.62,
+          551.45,
           681.85
         ],
         "is_table": true,
@@ -2609,60 +782,18 @@
       }
     },
     {
-      "chunk_id": "13499b70ee8a69a582baf21ecf6d16365b52caffc7adb2dfb1750e51dba01c47",
+      "chunk_id": "088559e909e9cc34bfdf6aa3d35c0274e1f8747d13df88e9bfd645ea8d176c19",
       "doi": "10.1371/journal.pone.0145539",
       "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
       "section_title": "Results",
-      "text": "Organic acid",
+      "text": "Organic acid\nPhosphate\nSugar and sugar alcohols",
       "char_start": 21035,
-      "char_end": 21047,
-      "metadata": {
-        "page_number": 6,
-        "bbox": [
-          36.0,
-          298.87,
-          83.92,
-          306.87
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "990026e1093f2f4a03dacc8f3c3159d11dfb50592d8844cf3f8f057d926cd4f9",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "Phosphate",
-      "char_start": 21048,
-      "char_end": 21057,
-      "metadata": {
-        "page_number": 6,
-        "bbox": [
-          44.96,
-          598.83,
-          85.44,
-          606.83
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "3665b1b2981bec8c43902b4a2da31398a2f2f2fa386386101cd084c32ad2822b",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "Sugar and sugar alcohols",
-      "char_start": 21058,
       "char_end": 21082,
       "metadata": {
         "page_number": 6,
         "bbox": [
           36.0,
-          686.36,
+          298.87,
           132.75,
           694.36
         ],
@@ -2672,20 +803,20 @@
       }
     },
     {
-      "chunk_id": "3a7b8769eb971514aac7b97c47b582ebc93c6376bf4cfa0ab0b9b96db4eb73f9",
+      "chunk_id": "b5d29b43206c55bdd0e4390ec0e2353e97e5522c19c5ea2935f6d660010082a0",
       "doi": "10.1371/journal.pone.0145539",
       "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
       "section_title": "Results",
-      "text": "TNF-α-stimulated\nCurcumin + TNF-α-stimulated\n(Continued)\n6 / 17",
+      "text": "TNF-α-stimulated\nCurcumin + TNF-α-stimulated\n(Continued)",
       "char_start": 21199,
-      "char_end": 21262,
+      "char_end": 21255,
       "metadata": {
         "page_number": 6,
         "bbox": [
           335.45,
           96.1,
-          576.04,
-          757.88
+          576.02,
+          708.89
         ],
         "is_table": false,
         "is_caption": false,
@@ -2693,502 +824,19 @@
       }
     },
     {
-      "chunk_id": "c65662db2f65b8ce3076411dd75d2a9fd6f05e70c52f58d726a117e576ada0cf",
+      "chunk_id": "68e9ae63af689e7bfb442660763e4d5eb289b006ae26f2328abbd05e08c43338",
       "doi": "10.1371/journal.pone.0145539",
       "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
       "section_title": "Results",
-      "text": "3,6-anhydro-D-galactose\n1 ± 0.065\n0.327 ± 0.022*\n0.944 ± 0.247#",
+      "text": "3,6-anhydro-D-galactose\n1 ± 0.065\n0.327 ± 0.022*\n0.944 ± 0.247#\ncellobiose\n1 ± 0.625\n0.540 ± 0.121\n1.419 ± 0.054*\ncitrate\n1 ± 0.182*\n0.940 ± 0.027\n1.747 ± 0.029*\nglycerol\n1 ± 0.521\n0.659 ± 0.108\n1.235 ± 0.101*\nglycolate\n1 ± 0.073#\n0.714 ± 0.147#\n1.183 ± 0.017#\nlactulose\n1 ± 0.142#\n0.579 ± 0.303\n0.467 ± 0.190\nmaltotriose\n1 ± 0.461\n0.397 ± 0.072\n0.828 ± 0.171#\nmannose\n1 ± 0.089\n0.654 ± 0.007*\n0.965 ± 0.020*\npalatinitol\n1 ± 0.286\n0.443 ± 0.148#\n0.958 ± 0.089*\nphytol\n1 ± 0.271\n0.449 ± 0.051#\n0.835 ± 0.071*\nthreose\n1 ± 0.260\n0.593 ± 0.050*\n2.274 ± 0.142*\nxylose\n1 ± 0.098#\n0.786 ± 0.846\n1.448 ± 0.141\nlyxose\n1 ± 0.752\n1.465 ± 1.221\n0.893 ± 0.690\nmannitol\n1 ± 0.488\n1.406 ± 0.087\n0.475 ± 0.005*\nmelibiose\n1 ± 0.361\n1.105 ± 0.189\n1.147 ± 0.240\nmyo-inositol\n1 ± 0.126*\n1.099 ± 0.018\n1.839 ± 0.021*\narabitol\n1 ± 0.237\n1.067 ± 0.191\n0.942 ± 0.073\nfructose\n1 ± 0.064#\n1.740 ± 0.033*\n1.137 ±0.040*\ngalactose\n1 ± 0.123\n1.892 ± 0.073*\n1.063 ± 0.019\nglucose\n1 ± 0.113\n1.672 ± 0.043*\n1.036 ± 0.056*\ntagatose\n1 ± 0.126\n1.835 ± 0.044*\n1.127 ± 0.029*\nthreitol\n1 ± 0.013\n1.501 ± 0.011*\n0.991 ± 0.017*\ntyrosol\n1 ± 0.091\n0.462 ± 0.082*\n1.080 ± 0.149*\nbenzamide\n1 ± 0.177\n0.413 ± 0.286#\n0.942 ± 0.051",
       "char_start": 21263,
-      "char_end": 21326,
+      "char_end": 22446,
       "metadata": {
         "page_number": 7,
         "bbox": [
           44.96,
           111.12,
           551.54,
-          119.4
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "1fa8c3aefcffec39e63e2e905a38c6cbcbdb97224c79cbdcaf85723eb58b3c42",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "cellobiose\n1 ± 0.625\n0.540 ± 0.121\n1.419 ± 0.054*",
-      "char_start": 21327,
-      "char_end": 21376,
-      "metadata": {
-        "page_number": 7,
-        "bbox": [
-          44.96,
-          123.6,
-          551.44,
-          131.87
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "b36ac07ced106c61442907a42caec3cbbcbcbe3ebcd614622b61c4b5db0dde87",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "citrate\n1 ± 0.182*\n0.940 ± 0.027\n1.747 ± 0.029*",
-      "char_start": 21377,
-      "char_end": 21424,
-      "metadata": {
-        "page_number": 7,
-        "bbox": [
-          44.96,
-          136.13,
-          551.44,
-          144.4
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "46a56e9df3a4a6e00f17dec062473570c9591c6442631516d3f99632aa9e49b6",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "glycerol\n1 ± 0.521\n0.659 ± 0.108\n1.235 ± 0.101*",
-      "char_start": 21425,
-      "char_end": 21472,
-      "metadata": {
-        "page_number": 7,
-        "bbox": [
-          44.96,
-          148.6,
-          551.45,
-          156.88
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "a14cc797c11ca90fbcf06b644a508882aa1bd6689d4aa522a19bcb6c33dc55a7",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "glycolate\n1 ± 0.073#\n0.714 ± 0.147#\n1.183 ± 0.017#",
-      "char_start": 21473,
-      "char_end": 21523,
-      "metadata": {
-        "page_number": 7,
-        "bbox": [
-          44.96,
-          161.13,
-          551.54,
-          169.4
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "4f77661775c36ab64fffa9c10de3b1cd2234af0de5b476fa3ae5d24d20c4d008",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "lactulose\n1 ± 0.142#\n0.579 ± 0.303\n0.467 ± 0.190",
-      "char_start": 21524,
-      "char_end": 21572,
-      "metadata": {
-        "page_number": 7,
-        "bbox": [
-          44.96,
-          173.6,
-          549.28,
-          181.88
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "44fa9974204553d6ac6a051216c24cc508f6d4d010ac54211497842ace92ef21",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "maltotriose\n1 ± 0.461\n0.397 ± 0.072\n0.828 ± 0.171#",
-      "char_start": 21573,
-      "char_end": 21623,
-      "metadata": {
-        "page_number": 7,
-        "bbox": [
-          44.96,
-          186.07,
-          551.54,
-          194.35
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "e0243c2ea51892c26a4e95c20da6aa95ee09aab7f9f3df20b409eec995cb3c79",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "mannose\n1 ± 0.089\n0.654 ± 0.007*\n0.965 ± 0.020*",
-      "char_start": 21624,
-      "char_end": 21671,
-      "metadata": {
-        "page_number": 7,
-        "bbox": [
-          44.96,
-          198.6,
-          551.45,
-          206.88
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "b879ae12c1f15f4c7e129e0c4e5a8ff71f28045a49e54caf65bebae2858bc15f",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "palatinitol\n1 ± 0.286\n0.443 ± 0.148#\n0.958 ± 0.089*",
-      "char_start": 21672,
-      "char_end": 21723,
-      "metadata": {
-        "page_number": 7,
-        "bbox": [
-          44.96,
-          211.08,
-          551.45,
-          219.35
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "2971d523f46789d039d83baafe4f6c1d54aa8df1e01c98dbf30107aae3870ea3",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "phytol\n1 ± 0.271\n0.449 ± 0.051#\n0.835 ± 0.071*",
-      "char_start": 21724,
-      "char_end": 21770,
-      "metadata": {
-        "page_number": 7,
-        "bbox": [
-          44.96,
-          223.6,
-          551.45,
-          231.88
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "58727d152945cd3323c31aeb0a05895d180a9473d556a6dae858b547b3ae07fb",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "threose\n1 ± 0.260\n0.593 ± 0.050*\n2.274 ± 0.142*",
-      "char_start": 21771,
-      "char_end": 21818,
-      "metadata": {
-        "page_number": 7,
-        "bbox": [
-          44.96,
-          236.08,
-          551.45,
-          244.35
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "da4ac1b818d8c0399b2932c5ace794466e55c303dc835908820805c2632fcdce",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "xylose\n1 ± 0.098#\n0.786 ± 0.846\n1.448 ± 0.141",
-      "char_start": 21819,
-      "char_end": 21864,
-      "metadata": {
-        "page_number": 7,
-        "bbox": [
-          44.96,
-          248.6,
-          549.28,
-          256.88
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "c4077e4fe47081105c08d44abe8f84d1ffdba35f99259ee10263fb319e6fc8c7",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "lyxose\n1 ± 0.752\n1.465 ± 1.221\n0.893 ± 0.690",
-      "char_start": 21865,
-      "char_end": 21909,
-      "metadata": {
-        "page_number": 7,
-        "bbox": [
-          44.96,
-          261.08,
-          549.28,
-          269.35
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "6b4a53a6808fd7035948e6fa1eddd70c643698355a5ec97b9e6ab9e39279c9e2",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "mannitol\n1 ± 0.488\n1.406 ± 0.087\n0.475 ± 0.005*",
-      "char_start": 21910,
-      "char_end": 21957,
-      "metadata": {
-        "page_number": 7,
-        "bbox": [
-          44.96,
-          273.61,
-          551.45,
-          281.88
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "6d65f2e88f70551d3c677c6c73972d9175b401fc510938ce5919cdc48eaf06c5",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "melibiose\n1 ± 0.361\n1.105 ± 0.189\n1.147 ± 0.240",
-      "char_start": 21958,
-      "char_end": 22005,
-      "metadata": {
-        "page_number": 7,
-        "bbox": [
-          44.96,
-          286.08,
-          549.28,
-          294.36
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "869e7a60e8405f5e131f893789457808cde2e61e79b3b6f8fa48661c8e8078e9",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "myo-inositol\n1 ± 0.126*\n1.099 ± 0.018\n1.839 ± 0.021*",
-      "char_start": 22006,
-      "char_end": 22058,
-      "metadata": {
-        "page_number": 7,
-        "bbox": [
-          44.96,
-          298.61,
-          551.45,
-          306.89
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "ada980940531dc5a26a312c0d87cf56fb62c4d632677823818e0392ce3d6bf70",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "arabitol\n1 ± 0.237\n1.067 ± 0.191\n0.942 ± 0.073",
-      "char_start": 22059,
-      "char_end": 22105,
-      "metadata": {
-        "page_number": 7,
-        "bbox": [
-          44.96,
-          311.08,
-          549.28,
-          319.36
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "29a9c1a17c2adbc8dc1f0de957cce076a6e6ff7c198b5e2af560b9c39c4ec25d",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "fructose\n1 ± 0.064#\n1.740 ± 0.033*\n1.137 ±0.040*",
-      "char_start": 22106,
-      "char_end": 22154,
-      "metadata": {
-        "page_number": 7,
-        "bbox": [
-          44.96,
-          323.61,
-          550.32,
-          331.89
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "8fa276a5d093e11be1461dead27d357567c0d69a751ed3a991865555706dac93",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "galactose\n1 ± 0.123\n1.892 ± 0.073*\n1.063 ± 0.019",
-      "char_start": 22155,
-      "char_end": 22203,
-      "metadata": {
-        "page_number": 7,
-        "bbox": [
-          44.96,
-          336.08,
-          549.28,
-          344.36
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "b29fa4e2a70c1e0684c097c2371c3b7d0c2fd2750ed57dae9a9a3931efa69354",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "glucose\n1 ± 0.113\n1.672 ± 0.043*\n1.036 ± 0.056*",
-      "char_start": 22204,
-      "char_end": 22251,
-      "metadata": {
-        "page_number": 7,
-        "bbox": [
-          44.96,
-          348.61,
-          551.45,
-          356.89
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "573483c3b85285371d842f0810bee7383c791766542e67d65c4dbca24f16b0f4",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "tagatose\n1 ± 0.126\n1.835 ± 0.044*\n1.127 ± 0.029*",
-      "char_start": 22252,
-      "char_end": 22300,
-      "metadata": {
-        "page_number": 7,
-        "bbox": [
-          44.96,
-          361.09,
-          551.45,
-          369.36
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "9538d6ac2ab6c72f5684d6d5907e2962aa2bb65bd95db3595d5bdddd15a1941a",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "threitol\n1 ± 0.013\n1.501 ± 0.011*\n0.991 ± 0.017*",
-      "char_start": 22301,
-      "char_end": 22349,
-      "metadata": {
-        "page_number": 7,
-        "bbox": [
-          44.97,
-          373.62,
-          551.45,
-          381.89
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "51c49baafb1a3cb6b05ba61a21c0a87bd8c6fe6e3402c7ef4499594fbed137ed",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "tyrosol\n1 ± 0.091\n0.462 ± 0.082*\n1.080 ± 0.149*",
-      "char_start": 22350,
-      "char_end": 22397,
-      "metadata": {
-        "page_number": 7,
-        "bbox": [
-          44.97,
-          398.61,
-          551.45,
-          406.89
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "66f9806f7ff2ed9853ef1542bac2348391bbd76f6fa148429d2fe2903751b59d",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "benzamide\n1 ± 0.177\n0.413 ± 0.286#\n0.942 ± 0.051",
-      "char_start": 22398,
-      "char_end": 22446,
-      "metadata": {
-        "page_number": 7,
-        "bbox": [
-          44.96,
-          411.09,
-          549.28,
           419.36
         ],
         "is_table": true,
@@ -3197,145 +845,19 @@
       }
     },
     {
-      "chunk_id": "95024964b0f5b48c77f66953755e0d6a40e118460238f2cee88eceddaf7369a4",
+      "chunk_id": "199a54de91d10346aa0de8d2d7a9c1983c587ae9b76f3fc67f84fe5cb0001a3e",
       "doi": "10.1371/journal.pone.0145539",
       "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
       "section_title": "Results",
-      "text": "2,3-butanediol NISTa\n1 ± 0.256\n0.538 ± 0.076#\n0.784 ± 0.069#",
+      "text": "2,3-butanediol NISTa\n1 ± 0.256\n0.538 ± 0.076#\n0.784 ± 0.069#\ncarnitine\n1 ± 0.204\n0.511 ± 0.491\n1.104 ± 0.179\ndihydroxyacetone\n1 ± 0.322\n0.317 ± 0.017#\n0.886 ± 0.078*\nsalicylaldehyde\n1 ± 0.455\n0.329 ± 0.086\n0.589 ± 0.023#\nsqualene\n1 ± 0.028\n0.405 ± 0.038*\n0.834 ± 0.216#\ntaurine\n1 ± 0.293\n0.649 ± 0.106\n1.899 ± 0.697#\nurea\n1 ± 0.243*\n0.001 ± 0.000*\n0.002 ± 0.000*",
       "char_start": 22447,
-      "char_end": 22507,
+      "char_end": 22809,
       "metadata": {
         "page_number": 7,
         "bbox": [
           44.96,
           422.11,
           551.54,
-          431.89
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "af46b89a1512bdf0b13ca682f5cfd958d696cc7977bf309f410026244c40c612",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "carnitine\n1 ± 0.204\n0.511 ± 0.491\n1.104 ± 0.179",
-      "char_start": 22508,
-      "char_end": 22555,
-      "metadata": {
-        "page_number": 7,
-        "bbox": [
-          44.96,
-          436.09,
-          549.28,
-          444.36
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "8e6b768ef5d103e1d2835c5cd46372dc8d5bd8ae11d747a6521b5a3825e35570",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "dihydroxyacetone\n1 ± 0.322\n0.317 ± 0.017#\n0.886 ± 0.078*",
-      "char_start": 22556,
-      "char_end": 22612,
-      "metadata": {
-        "page_number": 7,
-        "bbox": [
-          44.96,
-          448.62,
-          551.45,
-          456.89
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "7eb946b604b1862b3c5e6664ec85c40aca27d7c8e8ceed7805dbb2e09acd2bdd",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "salicylaldehyde\n1 ± 0.455\n0.329 ± 0.086\n0.589 ± 0.023#",
-      "char_start": 22613,
-      "char_end": 22667,
-      "metadata": {
-        "page_number": 7,
-        "bbox": [
-          44.96,
-          461.09,
-          551.54,
-          469.37
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "8ac3689004c2455f6e4224de1d6ab2dec743e338df64a79ec521c1f72f67dbbb",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "squalene\n1 ± 0.028\n0.405 ± 0.038*\n0.834 ± 0.216#",
-      "char_start": 22668,
-      "char_end": 22716,
-      "metadata": {
-        "page_number": 7,
-        "bbox": [
-          44.96,
-          473.62,
-          551.54,
-          481.9
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "e31d943dc348b1e888b688c888869088cb32c13457fe343f2933750b9d5c08e9",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "taurine\n1 ± 0.293\n0.649 ± 0.106\n1.899 ± 0.697#",
-      "char_start": 22717,
-      "char_end": 22763,
-      "metadata": {
-        "page_number": 7,
-        "bbox": [
-          44.96,
-          486.09,
-          551.54,
-          494.37
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "4390fd001a4f04db5dfd453ea9fc0e329867c2dfc50211432fdc5006f8938d57",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "urea\n1 ± 0.243*\n0.001 ± 0.000*\n0.002 ± 0.000*",
-      "char_start": 22764,
-      "char_end": 22809,
-      "metadata": {
-        "page_number": 7,
-        "bbox": [
-          44.96,
-          498.62,
-          551.45,
           506.9
         ],
         "is_table": true,
@@ -3449,41 +971,20 @@
       }
     },
     {
-      "chunk_id": "5b656e9c6811b3fb57bf73c625764af2f229706f61d1cfd6ba42b0ae93213fc5",
+      "chunk_id": "575bb3570bb83f78f86bb838e31ba71383e07f5fb338534e079e3d677c8cbf29",
       "doi": "10.1371/journal.pone.0145539",
       "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
       "section_title": "Results",
-      "text": "TNF-α-stimulated\nCurcumin + TNF-α-stimulated\n7 / 17",
+      "text": "TNF-α-stimulated\nCurcumin + TNF-α-stimulated",
       "char_start": 24104,
-      "char_end": 24155,
+      "char_end": 24148,
       "metadata": {
         "page_number": 7,
         "bbox": [
           335.45,
           96.1,
-          576.04,
-          757.88
-        ],
-        "is_table": false,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "6f57d080baa3c323daed4277dc8f150e581097bc134e3b963ef06ac765a65c58",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Results",
-      "text": "8 / 17",
-      "char_start": 24272,
-      "char_end": 24278,
-      "metadata": {
-        "page_number": 8,
-        "bbox": [
-          557.12,
-          749.88,
-          576.04,
-          757.88
+          576.0,
+          104.36
         ],
         "is_table": false,
         "is_caption": false,
@@ -3512,20 +1013,20 @@
       }
     },
     {
-      "chunk_id": "e599ab18c8d819d64cd41547dfc99d472b04a7cbe715db9a59cff567c1ffca60",
+      "chunk_id": "6fcb56809d30d957152cc549e2d6f45705d45f9b2ea61cc13ab695dd6b443a84",
       "doi": "10.1371/journal.pone.0145539",
       "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
       "section_title": "Results",
-      "text": "A total of 119 identified metabolites were clustered and visualized by the HCA using the\nEuclidean distance and average linkage method to determine possible variations in the metabo-\nlite profiling of the three groups (Fig 2). The clustering of the metabolites led to good separa-\ntion among the three groups. Similar metabolic patterns were shown between the control and\ncurcumin-treated group. On the other hand, a clear separation of the metabolic profile of the\nTNF-α-stimulated group from the control and curcumin-treated groups was shown. This indi-\ncated that the metabolic pattern of the TNF-α-stimulated group was completely different from\nthose of the control and curcumin-treated groups, similar to the PCA result.",
+      "text": "A total of 119 identified metabolites were clustered and visualized by the HCA using the\nEuclidean distance and average linkage method to determine possible variations in the metabo-\nlite profiling of the three groups (Fig 2). The clustering of the metabolites led to good separa-\ntion among the three groups. Similar metabolic patterns were shown between the control and\ncurcumin-treated group. On the other hand, a clear separation of the metabolic profile of the\nTNF-α-stimulated group from the control and curcumin-treated groups was shown. This indi-\ncated that the metabolic pattern of the TNF-α-stimulated group was completely different from\nthose of the control and curcumin-treated groups, similar to the PCA result.\nSignificant metabolites for elucidating the effects of TNF-α and curcumin",
       "char_start": 25363,
-      "char_end": 26088,
+      "char_end": 26162,
       "metadata": {
         "page_number": 9,
         "bbox": [
           200.01,
           216.42,
           575.94,
-          317.41
+          344.96
         ],
         "is_table": false,
         "is_caption": false,
@@ -3533,20 +1034,20 @@
       }
     },
     {
-      "chunk_id": "8bf5b6db5751dee2fedaba26aadee2bcfb97b00d830252a6b22388990bf2f5cd",
+      "chunk_id": "5650905c27b803002ce1ff4d915d0da7e27f85c632e5ebae829d5e573d0b00a8",
       "doi": "10.1371/journal.pone.0145539",
       "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Significant metabolites for elucidating the effects of TNF-α and curcumin",
-      "text": "Significant metabolites for elucidating the effects of TNF-α and curcumin\nThe metabolomic analysis revealed that many metabolites were severely perturbed when RA\nFLS were exposed to TNF-α. To compare changes in metabolites between the control group\nand TNF-α-stimulated FLS, a Student’s t-test at the 5% significance level was conducted. The\nlevels of 41 metabolites, including xanthine, palmitic acid, stearic acid, pyruvate, and myristic\nacid were lower in the TNF-α-stimulated group than those in the control group. Twenty four\nmetabolites, such as oxoproline, tyrosine, threonine, serine, phenylalanine, tryptophan, and\nvaline were higher in the TNF-α-stimulated group than in the control group. Subsequently, the\nmetabolic pattern of the curcumin-treated RA FLS before TNF-α stimulation became similar\nto that in the control group. Among 65 metabolites altered by TNF-α, the levels of 54 metabo-\nlites reached levels similar to those in the control group after curcumin treatment (Table 1).",
-      "char_start": 26089,
-      "char_end": 27084,
+      "section_title": "Results",
+      "text": "The metabolomic analysis revealed that many metabolites were severely perturbed when RA\nFLS were exposed to TNF-α. To compare changes in metabolites between the control group\nand TNF-α-stimulated FLS, a Student’s t-test at the 5% significance level was conducted. The\nlevels of 41 metabolites, including xanthine, palmitic acid, stearic acid, pyruvate, and myristic\nacid were lower in the TNF-α-stimulated group than those in the control group. Twenty four\nmetabolites, such as oxoproline, tyrosine, threonine, serine, phenylalanine, tryptophan, and\nvaline were higher in the TNF-α-stimulated group than in the control group. Subsequently, the\nmetabolic pattern of the curcumin-treated RA FLS before TNF-α stimulation became similar\nto that in the control group. Among 65 metabolites altered by TNF-α, the levels of 54 metabo-\nlites reached levels similar to those in the control group after curcumin treatment (Table 1).\nEffects of curcumin on TNF-α-induced IL-6, IL-8, MMP-1, and MMP-3\nproduction in RA FLS",
+      "char_start": 26163,
+      "char_end": 27171,
       "metadata": {
         "page_number": 9,
         "bbox": [
           200.01,
-          332.54,
+          351.8,
           575.18,
-          478.82
+          520.42
         ],
         "is_table": false,
         "is_caption": false,
@@ -3554,18 +1055,18 @@
       }
     },
     {
-      "chunk_id": "6def4d9d59ebd0cbb1dbdcfc6220ac352713d09986cb23bf00f66747ee816694",
+      "chunk_id": "ece5a5ca28c181a1504067cf96ba8639658db2379c5c808acb90ef7ca2f2a4cf",
       "doi": "10.1371/journal.pone.0145539",
       "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Effects of curcumin on TNF-α-induced IL-6, IL-8, MMP-1, and MMP-3",
-      "text": "Effects of curcumin on TNF-α-induced IL-6, IL-8, MMP-1, and MMP-3\nproduction in RA FLS\nStimulation of RA FLS with TNF-α (100 ng/mL) for 24 h resulted in a 2.5-, 2-, 2.3-, and\n1.8-fold induction of IL-6, IL-8, MMP-1, and MMP-3 production, respectively, compared to\nthat in the control group, when measured in culture media using ELISA (Fig 3A–3D). Treat-\nment with curcumin significantly inhibited TNF-α-induced IL-6, IL-8, MMP-1, and MMP-3\nproduction. Interestingly, curcumin resulted in almost 94% inhibition in IL-6 and IL-8 produc-\ntion, and blocked MMP-1 and MMP-3 production by 96%, compared to that in the TNF-α-\nstimulated FLS.\nOur metabolomic analysis using RA FLS reaffirmed that curcumin has a protective effect\nagainst the inflammatory response of TNF-α. Exposure to TNF-α caused prominent changes\nin the intracellular metabolites of RA FLS that was reversed by curcumin treatment. In addi-\ntion, TNF-α stimulation and curcumin treatment led to perturb metabolite profiling of amino\nacids and fatty acids. It is suggested that curcumin could weaken obvious metabolic effects of",
-      "char_start": 27085,
+      "section_title": "Results",
+      "text": "Stimulation of RA FLS with TNF-α (100 ng/mL) for 24 h resulted in a 2.5-, 2-, 2.3-, and\n1.8-fold induction of IL-6, IL-8, MMP-1, and MMP-3 production, respectively, compared to\nthat in the control group, when measured in culture media using ELISA (Fig 3A–3D). Treat-\nment with curcumin significantly inhibited TNF-α-induced IL-6, IL-8, MMP-1, and MMP-3\nproduction. Interestingly, curcumin resulted in almost 94% inhibition in IL-6 and IL-8 produc-\ntion, and blocked MMP-1 and MMP-3 production by 96%, compared to that in the TNF-α-\nstimulated FLS.\nOur metabolomic analysis using RA FLS reaffirmed that curcumin has a protective effect\nagainst the inflammatory response of TNF-α. Exposure to TNF-α caused prominent changes\nin the intracellular metabolites of RA FLS that was reversed by curcumin treatment. In addi-\ntion, TNF-α stimulation and curcumin treatment led to perturb metabolite profiling of amino\nacids and fatty acids. It is suggested that curcumin could weaken obvious metabolic effects of",
+      "char_start": 27172,
       "char_end": 28173,
       "metadata": {
         "page_number": 9,
         "bbox": [
           200.01,
-          494.0,
+          526.56,
           575.92,
           711.65
         ],
@@ -3578,7 +1079,7 @@
       "chunk_id": "9fd11729dce4662eb67a57c080fcadb233df2f9593b7fc7b887ac6e07868a37d",
       "doi": "10.1371/journal.pone.0145539",
       "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Effects of curcumin on TNF-α-induced IL-6, IL-8, MMP-1, and MMP-3",
+      "section_title": "Results",
       "text": "doi:10.1371/journal.pone.0145539.g001",
       "char_start": 28174,
       "char_end": 28211,
@@ -3610,48 +1111,6 @@
           630.79,
           263.35,
           642.79
-        ],
-        "is_table": false,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "7be62e847c3ebbec8a6c4e69cde6fae3cb0c5bc1bada1994e3f5df56906cd6c1",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Discussion",
-      "text": "9 / 17",
-      "char_start": 28339,
-      "char_end": 28345,
-      "metadata": {
-        "page_number": 9,
-        "bbox": [
-          557.12,
-          749.88,
-          576.04,
-          757.88
-        ],
-        "is_table": false,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "eaf45ac3083d4137818b18943e4ebe51970fbf14a80dc2de214198e6f1fa0b92",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Discussion",
-      "text": "10 / 17",
-      "char_start": 28462,
-      "char_end": 28469,
-      "metadata": {
-        "page_number": 10,
-        "bbox": [
-          552.7,
-          749.88,
-          576.04,
-          757.88
         ],
         "is_table": false,
         "is_caption": false,
@@ -3722,20 +1181,20 @@
       }
     },
     {
-      "chunk_id": "7e6d98bf5332a66a3d3656eb554b1612ffd409d50a92986e07c9764f4a85c1f8",
+      "chunk_id": "02cf5532e4acef2487f1a8975bc745bac681cac70d165bd12e8a4f1cd5bb466a",
       "doi": "10.1371/journal.pone.0145539",
       "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
       "section_title": "Discussion",
-      "text": "11 / 17",
-      "char_start": 30062,
-      "char_end": 30069,
+      "text": "demonstrated clear differentiation of the metabolic patterns of TNF-α-stimulated FLS from\nthose of the control or curcumin-treated FLS. One of the most important findings is that these\ndifferences were identified using an unsupervised analysis, with no information about the sam-\nples. Since all three samples were cultured under the same conditions, the observed discrimina-\ntion demonstrates that the changes in metabolic profile strongly reflect the effects of TNF-α\nand curcumin. From the PCA plots, TNF-α-stimulated FLS moved from the left to the right\nafter treatment with curcumin, suggesting that metabolic perturbation by TNF-α, which has a\nrole in the pathogenesis of RA, was restored to the metabolic profile of the control group after\ncurcumin treatment. Also, little differences were shown in metabolic profiles between the con-\ntrol and curcumin-pretreated groups by PC2. From the clinical view points, clinicians fre-\nquently have experienced that patients with RA does not make a full recovery but have\nrecovered considerably by treating RA with disease modifying drugs. We think that these find-",
+      "char_start": 30070,
+      "char_end": 31182,
       "metadata": {
-        "page_number": 11,
+        "page_number": 12,
         "bbox": [
-          552.7,
-          749.88,
-          576.04,
-          757.88
+          200.01,
+          76.59,
+          575.48,
+          295.25
         ],
         "is_table": false,
         "is_caption": false,
@@ -3743,12 +1202,12 @@
       }
     },
     {
-      "chunk_id": "69ee872b5c543f46148e79872019d6954b2ae01e23d74b61904a61a588edcc58",
+      "chunk_id": "fcc6e4f095742f4d1ba903333d348a8285922e6f9f1cffd609a3f1f81820daa7",
       "doi": "10.1371/journal.pone.0145539",
       "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
       "section_title": "Discussion",
-      "text": "demonstrated clear differentiation of the metabolic patterns of TNF-α-stimulated FLS from\nthose of the control or curcumin-treated FLS. One of the most important findings is that these\ndifferences were identified using an unsupervised analysis, with no information about the sam-\nples. Since all three samples were cultured under the same conditions, the observed discrimina-\ntion demonstrates that the changes in metabolic profile strongly reflect the effects of TNF-α\nand curcumin. From the PCA plots, TNF-α-stimulated FLS moved from the left to the right\nafter treatment with curcumin, suggesting that metabolic perturbation by TNF-α, which has a\nrole in the pathogenesis of RA, was restored to the metabolic profile of the control group after\ncurcumin treatment. Also, little differences were shown in metabolic profiles between the con-\ntrol and curcumin-pretreated groups by PC2. From the clinical view points, clinicians fre-\nquently have experienced that patients with RA does not make a full recovery but have\nrecovered considerably by treating RA with disease modifying drugs. We think that these find-\nings in clinical practice are consistent with making a difference between control group and cur-\ncumin-pretreated group by PC2. On the other hand, in Fig 2 and Table 1, there are some\nmetabolites showing significant differences between the control and crucumin-pretreated\ngroups. Further study is required to determine the exact role of each metabolite including anti-\ninflammatory effects.",
-      "char_start": 30070,
+      "text": "ings in clinical practice are consistent with making a difference between control group and cur-\ncumin-pretreated group by PC2. On the other hand, in Fig 2 and Table 1, there are some\nmetabolites showing significant differences between the control and crucumin-pretreated\ngroups. Further study is required to determine the exact role of each metabolite including anti-\ninflammatory effects.",
+      "char_start": 31183,
       "char_end": 31573,
       "metadata": {
         "page_number": 12,
@@ -3806,439 +1265,19 @@
       }
     },
     {
-      "chunk_id": "15ef1dbda5324b30ce31f467e38dceb405a1378dae995db39d59c4ba2a0646e4",
+      "chunk_id": "900aee8220a16170d29c8cbe6007ee3b8c532bafbfb5b9bf2e712f0ec0f9cf22",
       "doi": "10.1371/journal.pone.0145539",
       "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
       "section_title": "Discussion",
-      "text": "Pathway\n-log (P)a\nImpactb",
+      "text": "Pathway\n-log (P)a\nImpactb\nPurine metabolism\n12.544\n0.075\nHistidine metabolism\n11.959\n0.140\nPyrimidine metabolism\n11.868\n0.114\nPhenylalanine, tyrosine and tryptophan biosynthesis\n10.836\n0.008\nNitrogen metabolism\n10.302\n0.008\nUbiquinone and other terpenoid-quinone biosynthesis\n10.053\n<0.001\nArginine and proline metabolism\n9.776\n0.359\nSulfur metabolism\n9.304\n0.000\nPhenylalanine metabolism\n9.188\n0.173\nβ-Alanine metabolism\n9.184\n0.334\nAminoacyl-tRNA biosynthesis\n9.023\n0.169\nGlycine, serine and threonine metabolism\n8.906\n0.421\nMethane metabolism\n8.858\n0.034\nGlycolysis or Gluconeogenesis\n8.797\n0.095\nGlyoxylate and dicarboxylate metabolism\n8.238\n0.172\nGlycerolipid metabolism\n7.824\n0.230\nAlanine, aspartate and glutamate metabolism\n7.786\n0.520\nPropanoate metabolism\n7.681\n0.086\nCaffeine metabolism\n7.420\n0.031\nFatty acid metabolism\n7.223\n0.030",
       "char_start": 32125,
-      "char_end": 32150,
-      "metadata": {
-        "page_number": 12,
-        "bbox": [
-          277.68,
-          411.33,
-          576.0,
-          421.1
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "9856fb3f5cbb6b14ddfd2cfa1b949718ad65e72835ffb09a26c6e333cd75901d",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Discussion",
-      "text": "Purine metabolism\n12.544\n0.075",
-      "char_start": 32151,
-      "char_end": 32181,
-      "metadata": {
-        "page_number": 12,
-        "bbox": [
-          200.01,
-          428.14,
-          571.39,
-          436.14
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "6f1d22cd7ebb620f4384144f88c8e7b9a0dca65fed5c63e77eede2cc8b1cd024",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Discussion",
-      "text": "Histidine metabolism\n11.959\n0.140",
-      "char_start": 32182,
-      "char_end": 32215,
-      "metadata": {
-        "page_number": 12,
-        "bbox": [
-          200.01,
-          440.62,
-          571.39,
-          448.62
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "f6d2a6aee14f0429a82884439285334cd5af2d66d1f2880da96407a16fe9bc28",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Discussion",
-      "text": "Pyrimidine metabolism\n11.868\n0.114",
-      "char_start": 32216,
-      "char_end": 32250,
-      "metadata": {
-        "page_number": 12,
-        "bbox": [
-          200.01,
-          453.15,
-          571.39,
-          461.15
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "f0516f6aee044ebbe994479cc5615c74f6e3bbfc87d465cefb575a0109d4500c",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Discussion",
-      "text": "Phenylalanine, tyrosine and tryptophan biosynthesis\n10.836\n0.008",
-      "char_start": 32251,
-      "char_end": 32315,
-      "metadata": {
-        "page_number": 12,
-        "bbox": [
-          200.01,
-          465.62,
-          571.39,
-          473.62
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "14ce38ac513e720f2abf49bd129e4a83ff5188838a5e96cfa5ff0941f584cb66",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Discussion",
-      "text": "Nitrogen metabolism\n10.302\n0.008",
-      "char_start": 32316,
-      "char_end": 32348,
-      "metadata": {
-        "page_number": 12,
-        "bbox": [
-          200.01,
-          478.15,
-          571.39,
-          486.15
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "d3b4d83be2930f4b2ed42024bd49d8115517e8865d689ffd5a25ca3e7685fddb",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Discussion",
-      "text": "Ubiquinone and other terpenoid-quinone biosynthesis\n10.053\n<0.001",
-      "char_start": 32349,
-      "char_end": 32414,
-      "metadata": {
-        "page_number": 12,
-        "bbox": [
-          200.01,
-          490.34,
-          573.77,
-          498.62
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "59e587247f139a4a1b75a44dd7a64da249d3dd012d3ccc5c8d5da0b190da7c1a",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Discussion",
-      "text": "Arginine and proline metabolism\n9.776\n0.359",
-      "char_start": 32415,
-      "char_end": 32458,
-      "metadata": {
-        "page_number": 12,
-        "bbox": [
-          200.01,
-          503.15,
-          571.39,
-          511.15
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "504583e217aa5a43edcb43389e5718d4a635e5a1e19cbc577de0b2267779ad5b",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Discussion",
-      "text": "Sulfur metabolism\n9.304\n0.000",
-      "char_start": 32459,
-      "char_end": 32488,
-      "metadata": {
-        "page_number": 12,
-        "bbox": [
-          200.01,
-          515.62,
-          571.39,
-          523.62
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "8c452331b67f71538d1db75f80e6f78255d85c7960ed48e2fc2cdd02229812d7",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Discussion",
-      "text": "Phenylalanine metabolism\n9.188\n0.173",
-      "char_start": 32489,
-      "char_end": 32525,
-      "metadata": {
-        "page_number": 12,
-        "bbox": [
-          200.01,
-          528.15,
-          571.39,
-          536.15
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "8539e01de7a2429239c3c7724560585a880b999c8bb881a4cc49692b615e7620",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Discussion",
-      "text": "β-Alanine metabolism\n9.184\n0.334",
-      "char_start": 32526,
-      "char_end": 32558,
-      "metadata": {
-        "page_number": 12,
-        "bbox": [
-          200.01,
-          540.35,
-          571.39,
-          548.63
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "1c2f87fb00ae99f628f1b3c8d1dc9e330e5d794a2bda43593d99a435f4b20cfe",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Discussion",
-      "text": "Aminoacyl-tRNA biosynthesis\n9.023\n0.169",
-      "char_start": 32559,
-      "char_end": 32598,
-      "metadata": {
-        "page_number": 12,
-        "bbox": [
-          200.01,
-          553.15,
-          571.39,
-          561.15
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "af4cb64bb21bdc0dbc2cca9764ce233343cf82199fb0bdb4f8493da8a1d8f7ef",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Discussion",
-      "text": "Glycine, serine and threonine metabolism\n8.906\n0.421",
-      "char_start": 32599,
-      "char_end": 32651,
-      "metadata": {
-        "page_number": 12,
-        "bbox": [
-          200.01,
-          565.63,
-          571.39,
-          573.63
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "630c4e531b2d2a7be187966bca02061277c0df1c63823863fa874f2e416b8a68",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Discussion",
-      "text": "Methane metabolism\n8.858\n0.034",
-      "char_start": 32652,
-      "char_end": 32682,
-      "metadata": {
-        "page_number": 12,
-        "bbox": [
-          200.01,
-          578.1,
-          571.39,
-          586.1
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "79b25cde4783d75e6ea9a2b7dceec27be4d4c747cffe13289292377ab651ec4b",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Discussion",
-      "text": "Glycolysis or Gluconeogenesis\n8.797\n0.095",
-      "char_start": 32683,
-      "char_end": 32724,
-      "metadata": {
-        "page_number": 12,
-        "bbox": [
-          200.01,
-          590.63,
-          571.39,
-          598.63
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "ca7c1259055a8ab69e5fe68116764bdf713bdd8f916ee5205da2b08a22e0929b",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Discussion",
-      "text": "Glyoxylate and dicarboxylate metabolism\n8.238\n0.172",
-      "char_start": 32725,
-      "char_end": 32776,
-      "metadata": {
-        "page_number": 12,
-        "bbox": [
-          200.01,
-          603.1,
-          571.39,
-          611.1
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "134bc6e114fee19268009f20ec7f7d49a26246f948e6937a7e934ded936cf492",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Discussion",
-      "text": "Glycerolipid metabolism\n7.824\n0.230",
-      "char_start": 32777,
-      "char_end": 32812,
-      "metadata": {
-        "page_number": 12,
-        "bbox": [
-          200.01,
-          615.63,
-          571.39,
-          623.63
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "902a55673cb7d64bd20a38a0471617b17b7f285601c2c02b1a58107957bf68b9",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Discussion",
-      "text": "Alanine, aspartate and glutamate metabolism\n7.786\n0.520",
-      "char_start": 32813,
-      "char_end": 32868,
-      "metadata": {
-        "page_number": 12,
-        "bbox": [
-          200.01,
-          628.1,
-          571.39,
-          636.1
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "ee5d4929bdd55131479af239d786b25d9dc8ce00acaee0de4430e4572d21cbca",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Discussion",
-      "text": "Propanoate metabolism\n7.681\n0.086",
-      "char_start": 32869,
-      "char_end": 32902,
-      "metadata": {
-        "page_number": 12,
-        "bbox": [
-          200.01,
-          640.63,
-          571.39,
-          648.63
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "db1231a893e05b2fbead672c099a02f24145ba298d35864e5e18090c45cb6528",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Discussion",
-      "text": "Caffeine metabolism\n7.420\n0.031",
-      "char_start": 32903,
-      "char_end": 32934,
-      "metadata": {
-        "page_number": 12,
-        "bbox": [
-          200.01,
-          653.11,
-          571.39,
-          661.11
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "3d30144400c22f932f4af2c6d67e819809e0c713fdb78a203e54804604bd7368",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Discussion",
-      "text": "Fatty acid metabolism\n7.223\n0.030",
-      "char_start": 32935,
       "char_end": 32968,
       "metadata": {
         "page_number": 12,
         "bbox": [
           200.01,
-          665.63,
-          571.39,
+          411.33,
+          576.0,
           673.63
         ],
         "is_table": true,
@@ -4289,27 +1328,6 @@
       }
     },
     {
-      "chunk_id": "c12d02edf8b957724cbf49aa94cbe5816bb18ffe60ae90672fc5bc0ac53d5de8",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Discussion",
-      "text": "12 / 17",
-      "char_start": 33207,
-      "char_end": 33214,
-      "metadata": {
-        "page_number": 12,
-        "bbox": [
-          552.7,
-          749.88,
-          576.04,
-          757.88
-        ],
-        "is_table": false,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
       "chunk_id": "f06c3ceb280e66bc56c6910765fcc3bcec382f280c21c90123121e1faf860455",
       "doi": "10.1371/journal.pone.0145539",
       "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
@@ -4331,418 +1349,19 @@
       }
     },
     {
-      "chunk_id": "646dcf5d5a54210e2459e1ec4ef53fc9a973641949bab6f79270def167587ee3",
+      "chunk_id": "3a4559fe245da1573aba0514216678799a1cbb340109b1863c0584627d02d488",
       "doi": "10.1371/journal.pone.0145539",
       "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
       "section_title": "Discussion",
-      "text": "Valine, leucine and isoleucine biosynthesis\n4.213\n0.074",
+      "text": "Valine, leucine and isoleucine biosynthesis\n4.213\n0.074\nGlycerolipid metabolism\n4.049\n0.230\nAminoacyl-tRNA biosynthesis\n4.014\n0.169\nNitrogen metabolism\n3.974\n0.008\nPurine metabolism\n3.949\n0.075\nButanoate metabolism\n3.926\n0.125\nGalactose metabolism\n3.915\n0.109\nβ-Alanine metabolism\n3.861\n0.334\nPantothenate and CoA biosynthesis\n3.846\n0.073\nPropanoate metabolism\n3.836\n0.086\nGlycine, serine and threonine metabolism\n3.824\n0.421\nCyanoamino acid metabolism\n3.819\n<0.001\nArginine and proline metabolism\n3.799\n0.359\nGlyoxylate and dicarboxylate metabolism\n3.791\n0.172\nLysine biosynthesis\n3.788\n0.159\nFatty acid biosynthesis\n3.777\n<0.001\nAlanine, aspartate and glutamate metabolism\n3.763\n0.520\nNicotinate and nicotinamide metabolism\n3.739\n0.038\nCitrate cycle (TCA cycle)\n3.738\n0.185\nPhenylalanine metabolism\n3.716\n0.173",
       "char_start": 33327,
-      "char_end": 33382,
-      "metadata": {
-        "page_number": 13,
-        "bbox": [
-          200.01,
-          117.98,
-          571.39,
-          125.98
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "292fc609ae28e35807447e7dee1ae73e872a0e3ebedf22e67153fed06a92edfe",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Discussion",
-      "text": "Glycerolipid metabolism\n4.049\n0.230",
-      "char_start": 33383,
-      "char_end": 33418,
-      "metadata": {
-        "page_number": 13,
-        "bbox": [
-          200.01,
-          130.51,
-          571.39,
-          138.51
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "5808e3a4043813fd5ab0efc498566c07560809ed7f7b2205cf7e0385cd8dd1f5",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Discussion",
-      "text": "Aminoacyl-tRNA biosynthesis\n4.014\n0.169",
-      "char_start": 33419,
-      "char_end": 33458,
-      "metadata": {
-        "page_number": 13,
-        "bbox": [
-          200.01,
-          142.98,
-          571.39,
-          150.98
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "c5b21dc3b4fe5927e447fdde4d7ea899243e74968cc083cd5d44bb7ac1a96a35",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Discussion",
-      "text": "Nitrogen metabolism\n3.974\n0.008",
-      "char_start": 33459,
-      "char_end": 33490,
-      "metadata": {
-        "page_number": 13,
-        "bbox": [
-          200.01,
-          155.51,
-          571.39,
-          163.51
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "02e417dd6375df4e98d7f6b4e77436a28a014397dd02eb4158dbbf440f87a810",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Discussion",
-      "text": "Purine metabolism\n3.949\n0.075",
-      "char_start": 33491,
-      "char_end": 33520,
-      "metadata": {
-        "page_number": 13,
-        "bbox": [
-          200.01,
-          167.98,
-          571.39,
-          175.98
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "327f13151e8a4ac4875ca6855cac2975a14d1ef2c5d838cf7fe3a8a6d2a7a2f7",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Discussion",
-      "text": "Butanoate metabolism\n3.926\n0.125",
-      "char_start": 33521,
-      "char_end": 33553,
-      "metadata": {
-        "page_number": 13,
-        "bbox": [
-          200.01,
-          180.51,
-          571.39,
-          188.51
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "8a4ba1713dafa23211830cbf7d465acdd059ba0d68fcef2107a34352c76926f4",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Discussion",
-      "text": "Galactose metabolism\n3.915\n0.109",
-      "char_start": 33554,
-      "char_end": 33586,
-      "metadata": {
-        "page_number": 13,
-        "bbox": [
-          200.01,
-          192.98,
-          571.39,
-          200.98
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "361f797b570fa77a622bd7f1ed4fe2b1b1f93b3beb0e6fa11979d102ad7c6bc1",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Discussion",
-      "text": "β-Alanine metabolism\n3.861\n0.334",
-      "char_start": 33587,
-      "char_end": 33619,
-      "metadata": {
-        "page_number": 13,
-        "bbox": [
-          200.01,
-          205.24,
-          571.39,
-          213.51
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "b7666846fa841b4b0a79d622c2e689de29bed880d965eda19a85448f66e51340",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Discussion",
-      "text": "Pantothenate and CoA biosynthesis\n3.846\n0.073",
-      "char_start": 33620,
-      "char_end": 33665,
-      "metadata": {
-        "page_number": 13,
-        "bbox": [
-          200.01,
-          217.98,
-          571.39,
-          225.98
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "edc1530eb6a08eface142d87f6ff0f1c3f9084b2e83ad08dfe52e520e4493f85",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Discussion",
-      "text": "Propanoate metabolism\n3.836\n0.086",
-      "char_start": 33666,
-      "char_end": 33699,
-      "metadata": {
-        "page_number": 13,
-        "bbox": [
-          200.01,
-          230.51,
-          571.39,
-          238.51
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "c3715144525c3d002d5842047649ea705048e0118e50d50d92f9ff1c2c78107a",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Discussion",
-      "text": "Glycine, serine and threonine metabolism\n3.824\n0.421",
-      "char_start": 33700,
-      "char_end": 33752,
-      "metadata": {
-        "page_number": 13,
-        "bbox": [
-          200.01,
-          242.99,
-          571.39,
-          250.99
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "6a0906350d6162a9e89a053b316df26f853d5df94bc3a90de963ef8f1fca98a1",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Discussion",
-      "text": "Cyanoamino acid metabolism\n3.819\n<0.001",
-      "char_start": 33753,
-      "char_end": 33792,
-      "metadata": {
-        "page_number": 13,
-        "bbox": [
-          200.01,
-          255.24,
-          573.77,
-          263.52
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "b3f79b3677bdc6252d2bfe634febe8427f80e3ea28c781dce9f9e110664612ac",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Discussion",
-      "text": "Arginine and proline metabolism\n3.799\n0.359",
-      "char_start": 33793,
-      "char_end": 33836,
-      "metadata": {
-        "page_number": 13,
-        "bbox": [
-          200.01,
-          267.99,
-          571.39,
-          275.99
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "3ea505368c3b27ad5e36f6e86188965b857c15525812120cbb7a2ee75f4fc74d",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Discussion",
-      "text": "Glyoxylate and dicarboxylate metabolism\n3.791\n0.172",
-      "char_start": 33837,
-      "char_end": 33888,
-      "metadata": {
-        "page_number": 13,
-        "bbox": [
-          200.01,
-          280.46,
-          571.39,
-          288.46
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "7475615b7e886c70e533e63ff90b2e3805759d39029987f707409238df952ba6",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Discussion",
-      "text": "Lysine biosynthesis\n3.788\n0.159",
-      "char_start": 33889,
-      "char_end": 33920,
-      "metadata": {
-        "page_number": 13,
-        "bbox": [
-          200.01,
-          292.99,
-          571.39,
-          300.99
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "0a58dfffe4b04dab4f90f81f2b7f554a973b598c210971c94af22c653b015b98",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Discussion",
-      "text": "Fatty acid biosynthesis\n3.777\n<0.001",
-      "char_start": 33921,
-      "char_end": 33957,
-      "metadata": {
-        "page_number": 13,
-        "bbox": [
-          200.01,
-          305.19,
-          573.77,
-          313.46
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "74749b34811bdc342f2609e95ccfc5e12de73c92278a63985fe220272d8af668",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Discussion",
-      "text": "Alanine, aspartate and glutamate metabolism\n3.763\n0.520",
-      "char_start": 33958,
-      "char_end": 34013,
-      "metadata": {
-        "page_number": 13,
-        "bbox": [
-          200.01,
-          317.99,
-          571.39,
-          325.99
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "ac013cd33bfe7262951ac6cf72805e33b550773aea3ef35686abc4c7368fc955",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Discussion",
-      "text": "Nicotinate and nicotinamide metabolism\n3.739\n0.038",
-      "char_start": 34014,
-      "char_end": 34064,
-      "metadata": {
-        "page_number": 13,
-        "bbox": [
-          200.01,
-          330.47,
-          571.39,
-          338.47
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "094b6b902691971c3c6a2cfe07eff0370faf6fddd0f6527345f2239d5094373e",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Discussion",
-      "text": "Citrate cycle (TCA cycle)\n3.738\n0.185",
-      "char_start": 34065,
-      "char_end": 34102,
-      "metadata": {
-        "page_number": 13,
-        "bbox": [
-          200.01,
-          342.99,
-          571.39,
-          350.99
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "cd39f6896ede456f694e626c8cfd7791d8bbc899d971265c99a30654cf6a9b25",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Discussion",
-      "text": "Phenylalanine metabolism\n3.716\n0.173",
-      "char_start": 34103,
       "char_end": 34139,
       "metadata": {
         "page_number": 13,
         "bbox": [
           200.01,
-          355.47,
-          571.39,
+          117.98,
+          573.77,
           363.47
         ],
         "is_table": true,
@@ -4772,12 +1391,33 @@
       }
     },
     {
-      "chunk_id": "4765f9843d049c04a0f0510767eaf38f3988243e5b37c29ab062f9f0e1ae3983",
+      "chunk_id": "1181b1cb4cb0a7fa1d9db17d7f5c9e656f98434a28cfdd6a25c2a73aab90aa40",
       "doi": "10.1371/journal.pone.0145539",
       "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
       "section_title": "Discussion",
-      "text": "most of the glucogenic and ketogenic amino acids levels increased more in the TNF-α-stimu-\nlated FLS group than the control group (Fig 4A). The metabolic profiling of RA FLS after TNF-\nα stimulation was in accordance with a previous study in which RA synovial fluid was used\n[23]. Treatment with curcumin reversed these TNF-α-induced perturbations of amino acids\nmetabolites to normal. The level of glycine in FLS increased after TNF-α treatment and\ndecreased after curcumin treatment. Glycine has been reported to stimulate prostaglandin E2\nand COX-2 in IL-1β-stimulated human gingival fibroblasts [30]. In addition, the levels of cit-\nrulline were significantly higher in the TNF-α-stimulated group than in the control group\n(3.6-fold increase). Similarly, synovial tissue and FLS from RA patients had higher levels of\ncitrullinated protein than those from osteoarthritis patients [31]. Citrulline is an essential con-\nstituent of antigenic determinants recognized by RA-specific autoantibodies. Citrullinated pro-\nteins may be detected as antigens by the immune system, thereby generating an immune\nresponse. http://en.wikipedia.org/wiki/Anti%E2%80%93citrullinated_protein_antibody-cite_\nnote-pmid17558653-3 The high levels of citrulline in TNF-α-stimulated FLS reduced to the\nlevel of the control group after curcumin treatment. Collectively, this suggested that the effect\nof curcumin on preventing joint inflammation may be associated with the restoration of amino\nacid metabolite levels, such as citrulline or glycine. In addition to the known mechanism of\naction of curcumin, our metabolomic study revealed the new mechanism of action of curcumin\nfor reducing synovial inflammation.",
+      "text": "most of the glucogenic and ketogenic amino acids levels increased more in the TNF-α-stimu-\nlated FLS group than the control group (Fig 4A). The metabolic profiling of RA FLS after TNF-\nα stimulation was in accordance with a previous study in which RA synovial fluid was used\n[23]. Treatment with curcumin reversed these TNF-α-induced perturbations of amino acids\nmetabolites to normal. The level of glycine in FLS increased after TNF-α treatment and\ndecreased after curcumin treatment. Glycine has been reported to stimulate prostaglandin E2\nand COX-2 in IL-1β-stimulated human gingival fibroblasts [30]. In addition, the levels of cit-\nrulline were significantly higher in the TNF-α-stimulated group than in the control group\n(3.6-fold increase). Similarly, synovial tissue and FLS from RA patients had higher levels of\ncitrullinated protein than those from osteoarthritis patients [31]. Citrulline is an essential con-\nstituent of antigenic determinants recognized by RA-specific autoantibodies. Citrullinated pro-\nteins may be detected as antigens by the immune system, thereby generating an immune\nresponse. http://en.wikipedia.org/wiki/Anti%E2%80%93citrullinated_protein_antibody-cite_",
       "char_start": 34224,
+      "char_end": 35414,
+      "metadata": {
+        "page_number": 13,
+        "bbox": [
+          200.01,
+          415.44,
+          575.94,
+          660.12
+        ],
+        "is_table": false,
+        "is_caption": false,
+        "is_footnote": false
+      }
+    },
+    {
+      "chunk_id": "3ce5764cd6640b13a174a6609a0bbd615e49f6bf16c2db0a924119460ffb6b1a",
+      "doi": "10.1371/journal.pone.0145539",
+      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
+      "section_title": "Discussion",
+      "text": "note-pmid17558653-3 The high levels of citrulline in TNF-α-stimulated FLS reduced to the\nlevel of the control group after curcumin treatment. Collectively, this suggested that the effect\nof curcumin on preventing joint inflammation may be associated with the restoration of amino\nacid metabolite levels, such as citrulline or glycine. In addition to the known mechanism of\naction of curcumin, our metabolomic study revealed the new mechanism of action of curcumin\nfor reducing synovial inflammation.",
+      "char_start": 35415,
       "char_end": 35914,
       "metadata": {
         "page_number": 13,
@@ -4835,20 +1475,20 @@
       }
     },
     {
-      "chunk_id": "d3752520d1ab2b999742eb8c4e08a27c99059f3f103e0ea5282604fc592bfb6d",
+      "chunk_id": "52ee75d7b960d5980615c5f3f57320ade0fcdf71065152ea41b426fbc1b85fc8",
       "doi": "10.1371/journal.pone.0145539",
       "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
       "section_title": "Discussion",
-      "text": "-log (P)a\nImpactb\n13 / 17",
+      "text": "-log (P)a\nImpactb",
       "char_start": 36363,
-      "char_end": 36388,
+      "char_end": 36380,
       "metadata": {
         "page_number": 13,
         "bbox": [
           437.61,
           101.22,
-          576.04,
-          757.88
+          576.0,
+          110.99
         ],
         "is_table": false,
         "is_caption": false,
@@ -4877,12 +1517,33 @@
       }
     },
     {
-      "chunk_id": "1b1ebb811ac864d0a3fb969ef027ffe50f7e202a69585f5d8f79ca13c1356b1f",
+      "chunk_id": "0e24735653c57363befda2bb78fa1f3e38e89faf4a124082f2921fc66bc2c315",
       "doi": "10.1371/journal.pone.0145539",
       "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
       "section_title": "Discussion",
-      "text": "polyunsaturated fatty acids (PUFAs: arachidonic acid and oleic acid), octadecanol, pelargonic\nacid, and heptadecanoic acid were significantly lower in the TNF-α-stimulated FLS group than\nin the control group. On the contrary, the lower levels of SFAs and PUFAs in the TNF-α-stim-\nulated FLS restored to the levels of the control group after curcumin treatment (Fig 4B). SFAs\nwere reported to generate reactive oxygen species (ROS) [33]. Curcumin is a potent in vitro\nantioxidant owing to its ability to scavenge ROS [34]. These findings suggest that the effect of\ncurcumin as an antioxidant may be affected by the change of SFA abundance. In addition, the\nlevels of arachidonic acid were significantly different between the TNF-α-stimulated and\ncontrol groups. The levels of arachidonic acid were significantly decreased in the TNF-α-stim-\nulated FLS group compared to that in the control group, while its levels increased in curcumin-\ntreated group. Arachidonic acid mediates inflammation and can be metabolized by COX or\nlipoxygenase. TNF-α has no apparent effect on the expression of COX-1, but induces the\nexpression of COX-2 [35]. Curcumin inhibited the inflammatory response through the sup-\npression of COX-2 in FLS, followed by the inhibition of prostaglandin E2 synthesis [3,8]. The\nfindings in this study are thought to reaffirm the effect of TNF-α and curcumin on COX-2\nwith respect to metabolomics. In our study, treatment with curcumin also inhibited TNF-α-\ninduced IL-6, IL-8, MMP-1, and MMP-3 production and restored altered fatty acids levels by\nTNF-α. Recently, it was reported that free fatty acids, such as palmitic acid, stearic acid, or\noleic acid, induce IL-6, IL-8, pro-MMP-1, and MMP-3 in RA FLS [36]. In this context,",
+      "text": "polyunsaturated fatty acids (PUFAs: arachidonic acid and oleic acid), octadecanol, pelargonic\nacid, and heptadecanoic acid were significantly lower in the TNF-α-stimulated FLS group than\nin the control group. On the contrary, the lower levels of SFAs and PUFAs in the TNF-α-stim-\nulated FLS restored to the levels of the control group after curcumin treatment (Fig 4B). SFAs\nwere reported to generate reactive oxygen species (ROS) [33]. Curcumin is a potent in vitro\nantioxidant owing to its ability to scavenge ROS [34]. These findings suggest that the effect of\ncurcumin as an antioxidant may be affected by the change of SFA abundance. In addition, the\nlevels of arachidonic acid were significantly different between the TNF-α-stimulated and\ncontrol groups. The levels of arachidonic acid were significantly decreased in the TNF-α-stim-\nulated FLS group compared to that in the control group, while its levels increased in curcumin-\ntreated group. Arachidonic acid mediates inflammation and can be metabolized by COX or\nlipoxygenase. TNF-α has no apparent effect on the expression of COX-1, but induces the\nexpression of COX-2 [35]. Curcumin inhibited the inflammatory response through the sup-",
       "char_start": 36495,
+      "char_end": 37692,
+      "metadata": {
+        "page_number": 14,
+        "bbox": [
+          200.01,
+          462.92,
+          575.13,
+          706.9
+        ],
+        "is_table": false,
+        "is_caption": false,
+        "is_footnote": false
+      }
+    },
+    {
+      "chunk_id": "d9ef9f43c71d8c8f6cc63a536cd5c66c31393cbfddd836ac77da0c7646412270",
+      "doi": "10.1371/journal.pone.0145539",
+      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
+      "section_title": "Discussion",
+      "text": "pression of COX-2 in FLS, followed by the inhibition of prostaglandin E2 synthesis [3,8]. The\nfindings in this study are thought to reaffirm the effect of TNF-α and curcumin on COX-2\nwith respect to metabolomics. In our study, treatment with curcumin also inhibited TNF-α-\ninduced IL-6, IL-8, MMP-1, and MMP-3 production and restored altered fatty acids levels by\nTNF-α. Recently, it was reported that free fatty acids, such as palmitic acid, stearic acid, or\noleic acid, induce IL-6, IL-8, pro-MMP-1, and MMP-3 in RA FLS [36]. In this context,",
+      "char_start": 37693,
       "char_end": 38237,
       "metadata": {
         "page_number": 14,
@@ -4912,27 +1573,6 @@
           442.71,
           313.31,
           450.71
-        ],
-        "is_table": false,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "6521aa933e5a4d8ab98366e7a83525833c7cde0b735cb3aa63601ce25d43a8f5",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "Discussion",
-      "text": "14 / 17",
-      "char_start": 38392,
-      "char_end": 38399,
-      "metadata": {
-        "page_number": 14,
-        "bbox": [
-          552.7,
-          749.88,
-          576.04,
-          757.88
         ],
         "is_table": false,
         "is_caption": false,
@@ -5108,27 +1748,6 @@
       }
     },
     {
-      "chunk_id": "e7a3931b872edeb14254303829c6f120ed872cd9879ecfc9f13a1a2dbddb8339",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "References",
-      "text": "15 / 17",
-      "char_start": 42093,
-      "char_end": 42100,
-      "metadata": {
-        "page_number": 15,
-        "bbox": [
-          552.7,
-          749.88,
-          576.04,
-          757.88
-        ],
-        "is_table": false,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
       "chunk_id": "1c8490dc2145dd10c8b95fdfd7cdbd60169482378c916b3cbc0a6028a948230d",
       "doi": "10.1371/journal.pone.0145539",
       "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
@@ -5276,27 +1895,6 @@
       }
     },
     {
-      "chunk_id": "b5d81dace2a20e416a3fe2bcf3f2c3bd853a3f421d61de4d3c7722f6da6f96ff",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "References",
-      "text": "16 / 17",
-      "char_start": 46920,
-      "char_end": 46927,
-      "metadata": {
-        "page_number": 16,
-        "bbox": [
-          552.7,
-          749.88,
-          576.04,
-          757.88
-        ],
-        "is_table": false,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
       "chunk_id": "a433dedfd27cf4a42c4f3aaa3d870f77fc595f2696b2c2b4e8287f98063eb63d",
       "doi": "10.1371/journal.pone.0145539",
       "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
@@ -5311,27 +1909,6 @@
           77.14,
           576.05,
           136.18
-        ],
-        "is_table": false,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "42c6de9d72f37d70885467c7632e17a47a3208d36b50e4f32e19e4a637629961",
-      "doi": "10.1371/journal.pone.0145539",
-      "title": "Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
-      "section_title": "References",
-      "text": "17 / 17",
-      "char_start": 47570,
-      "char_end": 47577,
-      "metadata": {
-        "page_number": 17,
-        "bbox": [
-          552.7,
-          749.88,
-          576.04,
-          757.88
         ],
         "is_table": false,
         "is_caption": false,

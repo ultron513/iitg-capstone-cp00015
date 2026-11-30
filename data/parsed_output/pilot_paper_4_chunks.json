@@ -2,7 +2,7 @@
   "doi": "10.3390/pharmaceutics14030563",
   "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
   "file_sha256": "cc48706fce627ecc2900281356055e27b049fcbe610108c6c7b9f4a2dd84162f",
-  "total_chunks": 127,
+  "total_chunks": 119,
   "chunks": [
     {
       "chunk_id": "ce20d0d238cf2d34f7e691d19e1cae2579decb0fa961b5e742fdf9c98ee4cad1",
@@ -47,12 +47,33 @@
       }
     },
     {
-      "chunk_id": "40e8e3357ee6215849ea2627dea710a58fdacaa9d095c70905d9417d36b59c05",
+      "chunk_id": "6edb13ba850266d290550d5cdd4c563f7a70d5eb41e78e95eda55db9a0004624",
       "doi": "10.3390/pharmaceutics14030563",
       "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
       "section_title": "Body Section",
-      "text": "Abstract: Rheumatoid arthritis (RA) is a chronic inﬂammatory illness affecting the joints. The\ncharacteristic of RA is gradual joint deterioration. Current RA treatment alleviates signs such as\ninﬂammation and pain and substantially slows the progression of the disease. In this study, we\naimed to boost the transdermal delivery of berberine (a natural product) by encapsulating it in\nchitosan, surface-modiﬁed bilosomes nanogel for better management of the inﬂammation of RA. The\nchitosan-coated bilosomes loaded with berberine (BER-CTS-BLS) were formulated according to the\nthin-ﬁlm hydration approach and optimized for various causal variables, considering the effect of\nlipid, sodium deoxycholate, and chitosan concentrations on the size of the particles, entrapment, and\nthe surface charge. The optimized BER-CTS-BLS has 202.3 nm mean diameter, 83.8% entrapment,\nand 30.8 mV surface charge. The optimized BER-CTS-BLS exhibited a delayed-release proﬁle in vitro\nand increased skin permeability ex vivo. Additionally, histological examination revealed that the\nformulated BLS had no irritating effects on the skin. Furthermore, the optimized BER-CTS-BLS ability\nto reduce inﬂammation was evaluated in rats with carrageenan-induced paw edema. Our results\ndemonstrate that the group treated with topical BER-CTS-BLS gel exhibited a dramatic reduction\nin rat paw edema swelling percentage to reach 24.4% after 12 h, which was substantially lower\nthan other groups. Collectively, chitosan-coated bilosomes containing berberine have emerged as a\npromising therapeutic approach to control RA inﬂammation.",
+      "text": "Abstract: Rheumatoid arthritis (RA) is a chronic inﬂammatory illness affecting the joints. The\ncharacteristic of RA is gradual joint deterioration. Current RA treatment alleviates signs such as\ninﬂammation and pain and substantially slows the progression of the disease. In this study, we\naimed to boost the transdermal delivery of berberine (a natural product) by encapsulating it in\nchitosan, surface-modiﬁed bilosomes nanogel for better management of the inﬂammation of RA. The\nchitosan-coated bilosomes loaded with berberine (BER-CTS-BLS) were formulated according to the\nthin-ﬁlm hydration approach and optimized for various causal variables, considering the effect of\nlipid, sodium deoxycholate, and chitosan concentrations on the size of the particles, entrapment, and\nthe surface charge. The optimized BER-CTS-BLS has 202.3 nm mean diameter, 83.8% entrapment,\nand 30.8 mV surface charge. The optimized BER-CTS-BLS exhibited a delayed-release proﬁle in vitro\nand increased skin permeability ex vivo. Additionally, histological examination revealed that the\nformulated BLS had no irritating effects on the skin. Furthermore, the optimized BER-CTS-BLS ability",
       "char_start": 1209,
+      "char_end": 2373,
+      "metadata": {
+        "page_number": 1,
+        "bbox": [
+          166.04,
+          400.34,
+          560.39,
+          616.94
+        ],
+        "is_table": false,
+        "is_caption": false,
+        "is_footnote": false
+      }
+    },
+    {
+      "chunk_id": "db8b407a8c597d999d35c1d9a89cb15556e2ca92bca27d85a7e8ceb1b0fd45f3",
+      "doi": "10.3390/pharmaceutics14030563",
+      "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
+      "section_title": "Body Section",
+      "text": "to reduce inﬂammation was evaluated in rats with carrageenan-induced paw edema. Our results\ndemonstrate that the group treated with topical BER-CTS-BLS gel exhibited a dramatic reduction\nin rat paw edema swelling percentage to reach 24.4% after 12 h, which was substantially lower\nthan other groups. Collectively, chitosan-coated bilosomes containing berberine have emerged as a\npromising therapeutic approach to control RA inﬂammation.",
+      "char_start": 2374,
       "char_end": 2810,
       "metadata": {
         "page_number": 1,
@@ -341,27 +362,6 @@
       }
     },
     {
-      "chunk_id": "7144e2b5ce179a2665bedd332adba32b071f642dc5c81577542eb8c9075fa324",
-      "doi": "10.3390/pharmaceutics14030563",
-      "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
-      "section_title": "1. Introduction",
-      "text": "2 of 16",
-      "char_start": 4428,
-      "char_end": 4435,
-      "metadata": {
-        "page_number": 2,
-        "bbox": [
-          536.33,
-          57.26,
-          559.28,
-          65.23
-        ],
-        "is_table": false,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
       "chunk_id": "6b6060841fdd8f62be941ded068b82427873504c40f4eb6b1d3736efd0aa41b7",
       "doi": "10.3390/pharmaceutics14030563",
       "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
@@ -404,12 +404,33 @@
       }
     },
     {
-      "chunk_id": "6e81b43a63071ae6e1883f25cdf56061fb05fd72adc19aef07457ad1eabb97ac",
+      "chunk_id": "236bac9ecdf1747a8942a796673ddfea33c2b8d82085c7867aa4e189329508aa",
       "doi": "10.3390/pharmaceutics14030563",
       "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
       "section_title": "1. Introduction",
-      "text": "Transdermal delivery systems (TDS) have been proposed as a potential alternative\nroute for medication administration due to their many advantages over oral and injectable\ndelivery systems [12]. Generally, considerable focus has been put on lipid-based vesicles\nas enhancers of drug penetration through the skin [13]. The vesicular system has been\nshown to have an excellent potential for attenuating the stratum corneum (SC) intercellular\nlipid barrier of the skin [14], allowing for drug diffusion through skin layers. Bilosomes\n(BLS) are lipid nanostructures, comprised mostly of amphiphilic bile salts, with a unique\ncapacity to penetrate biological membranes such as those in the intestine and skin [15].\nThe inclusion of bile salts impedes nanocarrier degradation in the gastrointestinal tract,\nleading to enhanced permeation, which is beneﬁcial for oral delivery [16]. In addition,\ntransdermal delivery is boosted, owing to the high ﬂexibility of BLS, which enhances the\npenetration through the SC and skin-deep layers [16]. Moreover, compared to traditional\nliposomes, the inclusion of certain bile salts, such as sodium deoxycholate (SDC), boosts the\ncolloidal stability of the system [17]. It also has a nanosized diameter and a ﬂuidizing effect,\nwhich enhances transdermal delivery [18,19]. Several studies have used BLS to improve\nthe transdermal delivery of drugs such as lornoxicam [18], tizanidine hydrochloride [20],\nand ondansetron hydrochloride [21].",
+      "text": "Transdermal delivery systems (TDS) have been proposed as a potential alternative\nroute for medication administration due to their many advantages over oral and injectable\ndelivery systems [12]. Generally, considerable focus has been put on lipid-based vesicles\nas enhancers of drug penetration through the skin [13]. The vesicular system has been\nshown to have an excellent potential for attenuating the stratum corneum (SC) intercellular\nlipid barrier of the skin [14], allowing for drug diffusion through skin layers. Bilosomes\n(BLS) are lipid nanostructures, comprised mostly of amphiphilic bile salts, with a unique\ncapacity to penetrate biological membranes such as those in the intestine and skin [15].\nThe inclusion of bile salts impedes nanocarrier degradation in the gastrointestinal tract,\nleading to enhanced permeation, which is beneﬁcial for oral delivery [16]. In addition,\ntransdermal delivery is boosted, owing to the high ﬂexibility of BLS, which enhances the\npenetration through the SC and skin-deep layers [16]. Moreover, compared to traditional\nliposomes, the inclusion of certain bile salts, such as sodium deoxycholate (SDC), boosts the",
       "char_start": 5778,
+      "char_end": 6936,
+      "metadata": {
+        "page_number": 2,
+        "bbox": [
+          165.98,
+          298.45,
+          561.02,
+          509.33
+        ],
+        "is_table": false,
+        "is_caption": false,
+        "is_footnote": false
+      }
+    },
+    {
+      "chunk_id": "4712c214aa671656fa8c945ad7f3928bece708269ddb4b599f13bfab9116e4dc",
+      "doi": "10.3390/pharmaceutics14030563",
+      "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
+      "section_title": "1. Introduction",
+      "text": "colloidal stability of the system [17]. It also has a nanosized diameter and a ﬂuidizing effect,\nwhich enhances transdermal delivery [18,19]. Several studies have used BLS to improve\nthe transdermal delivery of drugs such as lornoxicam [18], tizanidine hydrochloride [20],\nand ondansetron hydrochloride [21].",
+      "char_start": 6937,
       "char_end": 7245,
       "metadata": {
         "page_number": 2,
@@ -425,12 +446,33 @@
       }
     },
     {
-      "chunk_id": "f886edb88b9640e80682cea7846db29bcb28817e2b63ca68452647bd1af1c812",
+      "chunk_id": "b0de5964de5a0def46ba4715024f199ea0117e5fdeb9577758b9913802a1c9cc",
       "doi": "10.3390/pharmaceutics14030563",
       "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
       "section_title": "1. Introduction",
-      "text": "Chitosan (CTS), produced via the partial deacetylation of chitin, is a cationic amino\npolysaccharide obtained from squid pens, crustacean exoskeletons, and fungi [22]. CTS\nrecently received much attention due to its unique attributes, such as its polycationic\ncharacter, biocompatibility, in vivo biodegradability, mucoadhesiveness, and solubility\nat a low pH in an aqueous medium, wound healing, and antibacterial activity [23,24].\nFurther, CTS has been employed as a coating agent for various nanovesicles. The coating\nprocess is often facilitated by electrostatic interaction between the negative surface charge\nof the nanovesicles and the amino-acid-positive group of CTS [25]. The surface coating\nof nanovesicles by CTS has various beneﬁts, such as boosting stability, prolonging drug\nrelease, increasing cellular absorption, and preventing drug leakage [22]. In the TDS area,\nCTS is attracting considerable interest, and several studies have suggested utilizing CTS\nas a strategy to improve TDS [26,27]. CTS has the potential to enhance mucosal barrier\npermeability (including ocular [28], intestinal [29] and nasal mucosae [30]) in addition\nto the skin barrier permeability [31]. CTS may interact with the negative load in the SC\nowing to its positive charge; it is therefore considered a promising candidate for the reliable\ndelivery of BER to the deep layers of the skin.",
+      "text": "Chitosan (CTS), produced via the partial deacetylation of chitin, is a cationic amino\npolysaccharide obtained from squid pens, crustacean exoskeletons, and fungi [22]. CTS\nrecently received much attention due to its unique attributes, such as its polycationic\ncharacter, biocompatibility, in vivo biodegradability, mucoadhesiveness, and solubility\nat a low pH in an aqueous medium, wound healing, and antibacterial activity [23,24].\nFurther, CTS has been employed as a coating agent for various nanovesicles. The coating\nprocess is often facilitated by electrostatic interaction between the negative surface charge\nof the nanovesicles and the amino-acid-positive group of CTS [25]. The surface coating\nof nanovesicles by CTS has various beneﬁts, such as boosting stability, prolonging drug\nrelease, increasing cellular absorption, and preventing drug leakage [22]. In the TDS area,\nCTS is attracting considerable interest, and several studies have suggested utilizing CTS\nas a strategy to improve TDS [26,27]. CTS has the potential to enhance mucosal barrier\npermeability (including ocular [28], intestinal [29] and nasal mucosae [30]) in addition",
       "char_start": 7246,
+      "char_end": 8393,
+      "metadata": {
+        "page_number": 2,
+        "bbox": [
+          166.1,
+          511.85,
+          561.02,
+          710.18
+        ],
+        "is_table": false,
+        "is_caption": false,
+        "is_footnote": false
+      }
+    },
+    {
+      "chunk_id": "f6eaab3d8d35afdaf1bdf500ef000024eb7489f706110fc546b457ba75ecd37b",
+      "doi": "10.3390/pharmaceutics14030563",
+      "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
+      "section_title": "1. Introduction",
+      "text": "to the skin barrier permeability [31]. CTS may interact with the negative load in the SC\nowing to its positive charge; it is therefore considered a promising candidate for the reliable\ndelivery of BER to the deep layers of the skin.",
+      "char_start": 8394,
       "char_end": 8626,
       "metadata": {
         "page_number": 2,
@@ -593,60 +635,18 @@
       }
     },
     {
-      "chunk_id": "c52b21827c01860bd047bfec1a4ff9467f8ace8ce8f2426cacc85e4b31d67f46",
+      "chunk_id": "832daf7617f9d39a4e03717397481d84459a29fdd3a1304aa31b9ce328db049a",
       "doi": "10.3390/pharmaceutics14030563",
       "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
       "section_title": "2. Materials and Methods",
-      "text": "3 of 16",
-      "char_start": 11746,
-      "char_end": 11753,
-      "metadata": {
-        "page_number": 3,
-        "bbox": [
-          536.33,
-          57.26,
-          559.28,
-          65.23
-        ],
-        "is_table": false,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "77bf3d6361505d04b70d7d51e152ceb19be76877614fc822260c70d23f2bc87c",
-      "doi": "10.3390/pharmaceutics14030563",
-      "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
-      "section_title": "2. Materials and Methods",
-      "text": "Levels",
+      "text": "Levels\n−1\n0\n1",
       "char_start": 11754,
-      "char_end": 11760,
-      "metadata": {
-        "page_number": 3,
-        "bbox": [
-          463.55,
-          585.87,
-          489.94,
-          594.83
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "6348f8d0bfc523fcb9d14cb44c1ee2c139bc24082c82cf25118b2c2a37b95f80",
-      "doi": "10.3390/pharmaceutics14030563",
-      "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
-      "section_title": "2. Materials and Methods",
-      "text": "−1\n0\n1",
-      "char_start": 11761,
       "char_end": 11767,
       "metadata": {
         "page_number": 3,
         "bbox": [
           415.85,
-          600.72,
+          585.87,
           534.01,
           610.59
         ],
@@ -803,61 +803,19 @@
       }
     },
     {
-      "chunk_id": "5bfa00c12726e2684943bfc7f8f4a2e0171ddcf9c72292233a63f2d6c8b679f7",
+      "chunk_id": "8dece9af5f939fce57c96e58ff448da38460f9c32c77defa1015d4032b456461",
       "doi": "10.3390/pharmaceutics14030563",
       "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
       "section_title": "2.2.4. Characterization of the Experimental Runs",
-      "text": "F\nLipid\n(% w/v)",
+      "text": "F\nLipid\n(% w/v)\nSDC in Lipid Mixture\n(% w/w)",
       "char_start": 15690,
-      "char_end": 15705,
+      "char_end": 15734,
       "metadata": {
         "page_number": 4,
         "bbox": [
           56.2,
           196.59,
-          141.75,
-          216.52
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "3b4814191f390ce7b825e743a09d9ba3af7c1b1ddd7d5e4a954324a9c8cb1dd1",
-      "doi": "10.3390/pharmaceutics14030563",
-      "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
-      "section_title": "2.2.4. Characterization of the Experimental Runs",
-      "text": "SDC in Lipid Mixture",
-      "char_start": 15706,
-      "char_end": 15726,
-      "metadata": {
-        "page_number": 4,
-        "bbox": [
-          177.66,
-          196.59,
           267.55,
-          205.56
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "d67df7498f0ea55c8edfcd0d9f6c5b2d86f4e8cda8490f18517d88b0c838fbf0",
-      "doi": "10.3390/pharmaceutics14030563",
-      "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
-      "section_title": "2.2.4. Characterization of the Experimental Runs",
-      "text": "(% w/w)",
-      "char_start": 15727,
-      "char_end": 15734,
-      "metadata": {
-        "page_number": 4,
-        "bbox": [
-          205.56,
-          207.44,
-          239.34,
           216.52
         ],
         "is_table": true,
@@ -880,27 +838,6 @@
           630.58,
           240.37,
           640.54
-        ],
-        "is_table": false,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "d583a3baf98f3b1277a19696ca69fcf54852095884b1840dc55d7a0a9855945e",
-      "doi": "10.3390/pharmaceutics14030563",
-      "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
-      "section_title": "2.2.4. Characterization of the Experimental Runs",
-      "text": "4 of 16",
-      "char_start": 15750,
-      "char_end": 15757,
-      "metadata": {
-        "page_number": 4,
-        "bbox": [
-          536.33,
-          57.26,
-          559.28,
-          65.23
         ],
         "is_table": false,
         "is_caption": false,
@@ -1076,27 +1013,6 @@
       }
     },
     {
-      "chunk_id": "0a2b51b494276434fc48de2badab6a2ec3afaefa73bebdc0e1f864789986fb2a",
-      "doi": "10.3390/pharmaceutics14030563",
-      "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
-      "section_title": "2.2.7. Animal Experiment",
-      "text": "5 of 16",
-      "char_start": 19378,
-      "char_end": 19385,
-      "metadata": {
-        "page_number": 5,
-        "bbox": [
-          536.33,
-          57.26,
-          559.28,
-          65.23
-        ],
-        "is_table": false,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
       "chunk_id": "1962a3545060d79b2a797d720598fa722893124bdb4bddc9a2a8dd40c72110c3",
       "doi": "10.3390/pharmaceutics14030563",
       "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
@@ -1244,19 +1160,19 @@
       }
     },
     {
-      "chunk_id": "ae8bfb41210d18a92ee5df407278b5d2f73fc760104e60fe302b6437cb912eb8",
+      "chunk_id": "02d763e6d3d0ac1529bd4d3168050f83c2bb5cfa24843db9e255c5ad594ae12b",
       "doi": "10.3390/pharmaceutics14030563",
       "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
       "section_title": "3. Results and Discussion",
-      "text": "6 of 16\n\u0012Vt −V0\n\u0013\n× 100\n(2)\nSwelling (%) =\nV0",
-      "char_start": 22253,
+      "text": "\u0012Vt −V0\n\u0013\n× 100\n(2)\nSwelling (%) =\nV0",
+      "char_start": 22261,
       "char_end": 22298,
       "metadata": {
         "page_number": 6,
         "bbox": [
           287.63,
-          57.26,
-          559.28,
+          483.17,
+          559.27,
           508.88
         ],
         "is_table": false,
@@ -1328,82 +1244,19 @@
       }
     },
     {
-      "chunk_id": "0052d6266025c475d3310c41d90b6eab99d19c5a9700403c2c6114b756e79acd",
+      "chunk_id": "2909867b58f2c4b3d4aa8e457b3405cd9123714e288199eaee29ab8c6411c5c7",
       "doi": "10.3390/pharmaceutics14030563",
       "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
       "section_title": "3.2. Experimental Design and Statistical Analysis",
-      "text": "Size (nm)\nEE%\nZP (mV)",
+      "text": "Size (nm)\nEE%\nZP (mV)\nF\np-Value\nF\np-Value\nF\np-Value\nModel\n14.45\n0.0002\n90.62\n<0.0001\n795.32\n<0.0001\nX1: Lipid concentration (%w/v)\n26.43\n0.0002\n230.84\n<0.0001\n7.85\n0.0160\nX2: SDC concentration in lipid mixture (%w/w)\n10.60\n0.0063\n1.64\n0.2223\n11.55\n0.0053\nX3: CTS concentration (%w/v)\n6.33\n0.0258\n39.37\n<0.0001\n2511.95\n<0.0001\nX32\n649.94\n<0.0001\nLack of Fit\n3.06\n0.1471\n0.9911\n0.5482\n2.28\n0.2221\nModel\nLinear\nLinear\nQuadratic\nAdjusted R2\n0.7161\n0.9438\n0.9950\nR2\n0.7693\n0.9544\n0.9962\n%CV\n16.53\n3.58\n16.76\nPredicted R2\n0.5478\n0.9190\n0.9920\nAdequate precision\n12.2408\n31.2946\n69.7784\nSD\n56.72\n2.62\n1.78\nPS = 343.11 −103.10.X1 + 65.30.X2 + 50.45.X3\nEE % = 73.26 + 14.08.X1 −1.19X2 −5.81.X3\nZP = 20.99 −1.76.X1 −2.14.X2 + 31.53.X3 −22.04.X2",
       "char_start": 23626,
-      "char_end": 23647,
-      "metadata": {
-        "page_number": 7,
-        "bbox": [
-          273.68,
-          224.42,
-          523.15,
-          233.39
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "3b300de7220f608da78fad1c8e6153ceb6f078ddcda3ae97be5fd528178e2fdc",
-      "doi": "10.3390/pharmaceutics14030563",
-      "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
-      "section_title": "3.2. Experimental Design and Statistical Analysis",
-      "text": "F\np-Value\nF\np-Value\nF\np-Value",
-      "char_start": 23648,
-      "char_end": 23677,
-      "metadata": {
-        "page_number": 7,
-        "bbox": [
-          260.55,
-          240.06,
-          544.51,
-          249.15
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "8fba92ccd1d6043805dc8acfdc7f3fe7ca374973fe1fec8283c9f333ebdc4040",
-      "doi": "10.3390/pharmaceutics14030563",
-      "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
-      "section_title": "3.2. Experimental Design and Statistical Analysis",
-      "text": "Model\n14.45\n0.0002\n90.62\n<0.0001\n795.32\n<0.0001\nX1: Lipid concentration (%w/v)\n26.43\n0.0002\n230.84\n<0.0001\n7.85\n0.0160\nX2: SDC concentration in lipid mixture (%w/w)\n10.60\n0.0063\n1.64\n0.2223\n11.55\n0.0053\nX3: CTS concentration (%w/v)\n6.33\n0.0258\n39.37\n<0.0001\n2511.95\n<0.0001\nX32\n649.94\n<0.0001\nLack of Fit\n3.06\n0.1471\n0.9911\n0.5482\n2.28\n0.2221",
-      "char_start": 23678,
-      "char_end": 24020,
-      "metadata": {
-        "page_number": 7,
-        "bbox": [
-          43.92,
-          256.03,
-          543.86,
-          320.2
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "ab6214b4f03bf963d706d44ae21a70fbfcb2ef93a2f5a353f33366c1d5fb7d93",
-      "doi": "10.3390/pharmaceutics14030563",
-      "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
-      "section_title": "3.2. Experimental Design and Statistical Analysis",
-      "text": "Model\nLinear\nLinear\nQuadratic\nAdjusted R2\n0.7161\n0.9438\n0.9950\nR2\n0.7693\n0.9544\n0.9962\n%CV\n16.53\n3.58\n16.76\nPredicted R2\n0.5478\n0.9190\n0.9920\nAdequate precision\n12.2408\n31.2946\n69.7784\nSD\n56.72\n2.62\n1.78\nPS = 343.11 −103.10.X1 + 65.30.X2 + 50.45.X3\nEE % = 73.26 + 14.08.X1 −1.19X2 −5.81.X3\nZP = 20.99 −1.76.X1 −2.14.X2 + 31.53.X3 −22.04.X2",
-      "char_start": 24021,
       "char_end": 24360,
       "metadata": {
         "page_number": 7,
         "bbox": [
           41.69,
-          327.0,
-          525.82,
+          224.42,
+          544.51,
           437.68
         ],
         "is_table": true,
@@ -1412,64 +1265,22 @@
       }
     },
     {
-      "chunk_id": "ad6601581b628bca0b9b1d231da882229cc19f1a43d5a86db52d3dd1246eaab5",
+      "chunk_id": "f3213d7532425cd952bc5ddb606cc8ca5b1d8d5a0a8810a829531ce17e8a2072",
       "doi": "10.3390/pharmaceutics14030563",
       "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
       "section_title": "3.2. Experimental Design and Statistical Analysis",
-      "text": "Source",
+      "text": "Source\n3",
       "char_start": 24389,
-      "char_end": 24395,
+      "char_end": 24397,
       "metadata": {
         "page_number": 7,
         "bbox": [
           123.95,
           233.23,
-          151.84,
-          242.2
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "10902bd41072d79d4aefc826795094cdf785a042ede2959e7c97efe2f3629e86",
-      "doi": "10.3390/pharmaceutics14030563",
-      "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
-      "section_title": "3.2. Experimental Design and Statistical Analysis",
-      "text": "3",
-      "char_start": 24396,
-      "char_end": 24397,
-      "metadata": {
-        "page_number": 7,
-        "bbox": [
-          246.2,
-          431.64,
           249.69,
           438.61
         ],
         "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "8f502be9e40dd307e429d3bfbaa89df35904275df5524d0deb6b7f4207c2a06c",
-      "doi": "10.3390/pharmaceutics14030563",
-      "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
-      "section_title": "3.2. Experimental Design and Statistical Analysis",
-      "text": "7 of 16",
-      "char_start": 24398,
-      "char_end": 24405,
-      "metadata": {
-        "page_number": 7,
-        "bbox": [
-          536.33,
-          57.26,
-          559.28,
-          65.23
-        ],
-        "is_table": false,
         "is_caption": false,
         "is_footnote": false
       }
@@ -1492,27 +1303,6 @@
         ],
         "is_table": false,
         "is_caption": true,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "bc73eb0d9ddf129a8bc437c770f6fe9dd0bcc26cc3b678696221179b09e4dff5",
-      "doi": "10.3390/pharmaceutics14030563",
-      "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
-      "section_title": "3.2. Experimental Design and Statistical Analysis",
-      "text": "8 of 16",
-      "char_start": 24500,
-      "char_end": 24507,
-      "metadata": {
-        "page_number": 8,
-        "bbox": [
-          536.33,
-          57.26,
-          559.28,
-          65.23
-        ],
-        "is_table": false,
-        "is_caption": false,
         "is_footnote": false
       }
     },
@@ -1664,27 +1454,6 @@
       }
     },
     {
-      "chunk_id": "0b74de93dd6f16e3f6e0d6faca3b9f6f89ae79b314bb96c105391d6567183fb8",
-      "doi": "10.3390/pharmaceutics14030563",
-      "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
-      "section_title": "3.2.4. Formulation Optimization",
-      "text": "9 of 16",
-      "char_start": 28709,
-      "char_end": 28716,
-      "metadata": {
-        "page_number": 9,
-        "bbox": [
-          536.33,
-          57.26,
-          559.28,
-          65.23
-        ],
-        "is_table": false,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
       "chunk_id": "133e59529efdd7c40080bbd4133e2cdbc03bc7d1ee76e79b3647b8c57948cb90",
       "doi": "10.3390/pharmaceutics14030563",
       "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
@@ -1727,40 +1496,19 @@
       }
     },
     {
-      "chunk_id": "a1207bf5d0758aa6cc603e231797b2d561b117d7c6b6df96289f2bdb78163369",
+      "chunk_id": "8d3d43a8f750ec59ee5efa0cf79203873417a6b846dcd2e880bdf23db19cc35b",
       "doi": "10.3390/pharmaceutics14030563",
       "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
       "section_title": "3.2.4. Formulation Optimization",
-      "text": "Response Variables\nExperimental Value\nExpected Value\nPrediction Error (%) *",
+      "text": "Response Variables\nExperimental Value\nExpected Value\nPrediction Error (%) *\nParticle size (nm)\n202.3\n188.5\n6.8\nEntrapment (%)\n83.8\n86.9\n3.7\nZeta potential (mV)\n30.8\n28.3\n8.1",
       "char_start": 29339,
-      "char_end": 29414,
+      "char_end": 29512,
       "metadata": {
         "page_number": 9,
         "bbox": [
           179.14,
           637.54,
           550.52,
-          646.51
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "b85a831f535cf99b3a862d2896ff7a129a04e1542b9ead220aa1598374bceba1",
-      "doi": "10.3390/pharmaceutics14030563",
-      "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
-      "section_title": "3.2.4. Formulation Optimization",
-      "text": "Particle size (nm)\n202.3\n188.5\n6.8\nEntrapment (%)\n83.8\n86.9\n3.7\nZeta potential (mV)\n30.8\n28.3\n8.1",
-      "char_start": 29415,
-      "char_end": 29512,
-      "metadata": {
-        "page_number": 9,
-        "bbox": [
-          180.17,
-          653.39,
-          512.17,
           684.27
         ],
         "is_table": true,
@@ -1937,40 +1685,19 @@
       }
     },
     {
-      "chunk_id": "a88dd4401acdb118bf1b781a87b1166c98987559be854657789482e099f9aacf",
+      "chunk_id": "926b0c8ef7a36caa718d4844c7c951bccb5ac47a84a2688a8f1a2dcae35b9cc3",
       "doi": "10.3390/pharmaceutics14030563",
       "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
       "section_title": "3.3. Optimized BER-CTS-BLS Characterization",
-      "text": "Formulation\nCumulative BER Permeated",
+      "text": "Formulation\nCumulative BER Permeated\nat 24 h (µg/cm2)",
       "char_start": 31952,
-      "char_end": 31988,
+      "char_end": 32005,
       "metadata": {
         "page_number": 10,
         "bbox": [
           75.72,
           522.55,
           288.98,
-          537.0
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "17b62ba4d1d38eeea8dfc5ebfa14988c9b94852942b3de792df02335e5c97008",
-      "doi": "10.3390/pharmaceutics14030563",
-      "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
-      "section_title": "3.3. Optimized BER-CTS-BLS Characterization",
-      "text": "at 24 h (µg/cm2)",
-      "char_start": 31989,
-      "char_end": 32005,
-      "metadata": {
-        "page_number": 10,
-        "bbox": [
-          199.95,
-          531.7,
-          263.93,
           542.48
         ],
         "is_table": true,
@@ -2021,82 +1748,19 @@
       }
     },
     {
-      "chunk_id": "19df7d26d1d2dd152f5227decc8475400d92f4e4104d382d0b08d75d922c214f",
+      "chunk_id": "807d1811b31a420c45c0630f8baba0fa1cd1361a0eb7faaffc944687fb6e39ce",
       "doi": "10.3390/pharmaceutics14030563",
       "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
       "section_title": "3.3.3. Morphological Evaluation",
-      "text": "10 of 16",
-      "char_start": 32073,
-      "char_end": 32081,
-      "metadata": {
-        "page_number": 10,
-        "bbox": [
-          532.34,
-          57.26,
-          559.28,
-          65.23
-        ],
-        "is_table": false,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "cbcfe73332f69d2a12b41dd37614729dbc28ca3e7ce2f3f356b5982ea0e82792",
-      "doi": "10.3390/pharmaceutics14030563",
-      "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
-      "section_title": "3.3.3. Morphological Evaluation",
-      "text": "Permeability Coefﬁcient",
+      "text": "Permeability Coefﬁcient\nFlux Jss\n(µg·cm−2 h−1)\n(cm/h)",
       "char_start": 32082,
-      "char_end": 32105,
+      "char_end": 32135,
       "metadata": {
         "page_number": 10,
         "bbox": [
           312.91,
           522.55,
-          412.61,
-          531.52
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "832e0477863892a5083ce60f2a0b13461e89b40021e39a6747630d58717e9f76",
-      "doi": "10.3390/pharmaceutics14030563",
-      "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
-      "section_title": "3.3.3. Morphological Evaluation",
-      "text": "Flux Jss\n(µg·cm−2 h−1)",
-      "char_start": 32106,
-      "char_end": 32128,
-      "metadata": {
-        "page_number": 10,
-        "bbox": [
-          464.01,
-          522.55,
           522.86,
-          542.48
-        ],
-        "is_table": true,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "ea82c1048921cf71cd5bbdaab13489f243c3149432f2294645c62b4ae8e44611",
-      "doi": "10.3390/pharmaceutics14030563",
-      "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
-      "section_title": "3.3.3. Morphological Evaluation",
-      "text": "(cm/h)",
-      "char_start": 32129,
-      "char_end": 32135,
-      "metadata": {
-        "page_number": 10,
-        "bbox": [
-          349.59,
-          533.51,
-          375.64,
           542.48
         ],
         "is_table": true,
@@ -2119,27 +1783,6 @@
           731.11,
           559.28,
           778.8
-        ],
-        "is_table": false,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "f17b0e7b80e4832f2967e5d224563e94828d1445d55133e9272e6b5ee342862b",
-      "doi": "10.3390/pharmaceutics14030563",
-      "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
-      "section_title": "3.3.3. Morphological Evaluation",
-      "text": "11 of 16",
-      "char_start": 32467,
-      "char_end": 32475,
-      "metadata": {
-        "page_number": 11,
-        "bbox": [
-          532.34,
-          57.26,
-          559.28,
-          65.23
         ],
         "is_table": false,
         "is_caption": false,
@@ -2252,27 +1895,6 @@
       }
     },
     {
-      "chunk_id": "6a20f49734e4385b54b7ec6d30923193905ce0d0c4a7f9dbfb0d38b5680111c1",
-      "doi": "10.3390/pharmaceutics14030563",
-      "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
-      "section_title": "3.4. Histopathological Study",
-      "text": "12 of 16",
-      "char_start": 33829,
-      "char_end": 33837,
-      "metadata": {
-        "page_number": 12,
-        "bbox": [
-          532.34,
-          57.26,
-          559.28,
-          65.23
-        ],
-        "is_table": false,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
       "chunk_id": "dae39ede0b437558d18580d4559faacd1a7264a986a9aa41a755c880e020d0ae",
       "doi": "10.3390/pharmaceutics14030563",
       "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
@@ -2336,12 +1958,33 @@
       }
     },
     {
-      "chunk_id": "c3d333d5acc0df4fee47df1425b1a35c20d5de4774f5527937a570748f430b60",
+      "chunk_id": "c217219e79e9c0065f8d4d351a25eb5fb58f25e8e532de18b37e9541bce967a0",
       "doi": "10.3390/pharmaceutics14030563",
       "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
       "section_title": "3.4. Histopathological Study",
-      "text": "As illustrated in Figure 8, after 4 h, a signiﬁcant increase in inﬂammation was observed\nin the control and CTS-BLS groups (% swelling of 100.7 and 91.1%, respectively). Further-\nmore, following 1 h of carrageenan injection, the group treated with Voltaren® emulgel\ndemonstrated a swelling of 65.4%, which was signiﬁcantly lower than that in the control\nand CTS-BLS groups (p < 0.05). Notably, animals treated with BER formulations (free BER\nand BER-CTS-BLS) had a signiﬁcantly lower percentage of inﬂammation than those treated\nwith control or CTS-BLS (p < 0.05). However, no signiﬁcant change was seen between\nthe groups receiving free BER gel and those receiving Voltaren® emulgel (p > 0.05). The\nBER-CTS-BLS treated group, conversely, showed a substantial reduction in the percentage\nof swelling after 1 h of the topical application and a swelling of 24.4% after 12 h, which\nis considerably lower than that observed in the other groups (p < 0.05). These ﬁndings\ndemonstrate that bilosomal systems signiﬁcantly enhanced BER transdermal penetration\nacross the skin. A range of issues may explain these ﬁndings. First, the ﬂuidizing action of\nthe bile salts, especially SDC, label these salts as highly efﬁcient transdermal penetration\nenhancers when administered via TDS [72]. Second, the CTS coating increased the contact\ntime with the skin, therefore it enhanced drug diffusion. Third, the BER-CTS-BLS vesicle\nsize was in nanoscale. Finally, it was shown that large concentrations of phospholipids\nhave a strong afﬁnity for biological membranes [65,66] and increase SC hydration [49],\nhence the lipid structure of the skin becomes loose temporarily, permitting the drug to\npenetrate more readily [59].",
+      "text": "As illustrated in Figure 8, after 4 h, a signiﬁcant increase in inﬂammation was observed\nin the control and CTS-BLS groups (% swelling of 100.7 and 91.1%, respectively). Further-\nmore, following 1 h of carrageenan injection, the group treated with Voltaren® emulgel\ndemonstrated a swelling of 65.4%, which was signiﬁcantly lower than that in the control\nand CTS-BLS groups (p < 0.05). Notably, animals treated with BER formulations (free BER\nand BER-CTS-BLS) had a signiﬁcantly lower percentage of inﬂammation than those treated\nwith control or CTS-BLS (p < 0.05). However, no signiﬁcant change was seen between\nthe groups receiving free BER gel and those receiving Voltaren® emulgel (p > 0.05). The\nBER-CTS-BLS treated group, conversely, showed a substantial reduction in the percentage\nof swelling after 1 h of the topical application and a swelling of 24.4% after 12 h, which\nis considerably lower than that observed in the other groups (p < 0.05). These ﬁndings\ndemonstrate that bilosomal systems signiﬁcantly enhanced BER transdermal penetration\nacross the skin. A range of issues may explain these ﬁndings. First, the ﬂuidizing action of",
       "char_start": 34520,
+      "char_end": 35663,
+      "metadata": {
+        "page_number": 12,
+        "bbox": [
+          165.98,
+          446.1,
+          560.93,
+          694.5
+        ],
+        "is_table": false,
+        "is_caption": false,
+        "is_footnote": false
+      }
+    },
+    {
+      "chunk_id": "09cce644cde51c5ac44a80eb401eea986e807338a2dc628eb72e471714ff27d6",
+      "doi": "10.3390/pharmaceutics14030563",
+      "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
+      "section_title": "3.4. Histopathological Study",
+      "text": "the bile salts, especially SDC, label these salts as highly efﬁcient transdermal penetration\nenhancers when administered via TDS [72]. Second, the CTS coating increased the contact\ntime with the skin, therefore it enhanced drug diffusion. Third, the BER-CTS-BLS vesicle\nsize was in nanoscale. Finally, it was shown that large concentrations of phospholipids\nhave a strong afﬁnity for biological membranes [65,66] and increase SC hydration [49],\nhence the lipid structure of the skin becomes loose temporarily, permitting the drug to\npenetrate more readily [59].",
+      "char_start": 35664,
       "char_end": 36225,
       "metadata": {
         "page_number": 12,
@@ -2504,27 +2147,6 @@
       }
     },
     {
-      "chunk_id": "3f6d5925d0715474ef74d094aefefc060e3f9b086e001ac44f0984dcbd73d258",
-      "doi": "10.3390/pharmaceutics14030563",
-      "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
-      "section_title": "References",
-      "text": "13 of 16",
-      "char_start": 38987,
-      "char_end": 38995,
-      "metadata": {
-        "page_number": 13,
-        "bbox": [
-          532.34,
-          57.26,
-          559.28,
-          65.23
-        ],
-        "is_table": false,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
       "chunk_id": "42e17bab1893ad5f8249015f7bb10cf07092660b9b41c88dbb51b15682fe27b9",
       "doi": "10.3390/pharmaceutics14030563",
       "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
@@ -2546,20 +2168,20 @@
       }
     },
     {
-      "chunk_id": "b72cead8d4aa5a3b13e940b4add3f7ac245ee40f99223ddeccae8b4dacd0eaf8",
+      "chunk_id": "1dffb0ac33a4890e8a0e3322da5cc96aa245c4fe192d6b062178ae8edb8e28bd",
       "doi": "10.3390/pharmaceutics14030563",
       "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
       "section_title": "References",
-      "text": "14 of 16",
-      "char_start": 39675,
-      "char_end": 39683,
+      "text": "4.\n´Calasan, M.B.; Bosch, O.F.v.D.; Creemers, M.C.; Custers, M.; Heurkens, A.H.; Van Woerkom, J.M.; Wulffraat, N.M. Prevalence of\nmethotrexate intolerance in rheumatoid arthritis and psoriatic arthritis. Arthritis Res. Ther. 2013, 15, R217. [CrossRef] [PubMed]\n5.\nMcGarry, T.; Fearon, U. Cell metabolism as a potentially targetable pathway in RA. Nat. Rev. Rheumatol. 2018, 15, 70–72. [CrossRef]\n[PubMed]\n6.\nFeist, E.; Burmester, G.R. Small molecules targeting JAKs—A new approach in the treatment of rheumatoid arthritis. Rheumatologya\n2013, 52, 1352–1357. [CrossRef] [PubMed]\n7.\nKuo, C.-L.; Chi, C.-W.; Liu, T.-Y. The anti-inﬂammatory potential of berberine in vitro and in vivo. Cancer Lett. 2004, 203, 127–137.\n[CrossRef]\n8.\nKong, W.; Wei, J.; Abidi, P.; Lin, M.; Inaba, S.; Li, C.; Wang, Y.; Wang, Z.; Si, S.; Pan, H.; et al. Berberine is a novel cholesterol-\nlowering drug working through a unique mechanism distinct from statins. Nat. Med. 2004, 10, 1344–1351. [CrossRef]\n9.\nVita, A.A.; Pullen, N.A. The inﬂuence of berberine on co-stimulatory molecule expression and T cell activation. Am. Assoc.\nImmnol. 2018, 200, 175–211.\n10.",
+      "char_start": 39684,
+      "char_end": 40820,
       "metadata": {
         "page_number": 14,
         "bbox": [
-          532.34,
-          57.26,
-          559.28,
-          65.23
+          35.72,
+          96.25,
+          560.85,
+          774.75
         ],
         "is_table": false,
         "is_caption": false,
@@ -2567,12 +2189,96 @@
       }
     },
     {
-      "chunk_id": "f3cb4581ddaa19e93154f72828ad3ddbf7195a0379a867325d254a550ba239e1",
+      "chunk_id": "3477662748175b9e377e7b95e376594e5a809ef301df73ae21d4b6f2455788b8",
       "doi": "10.3390/pharmaceutics14030563",
       "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
       "section_title": "References",
-      "text": "4.\n´Calasan, M.B.; Bosch, O.F.v.D.; Creemers, M.C.; Custers, M.; Heurkens, A.H.; Van Woerkom, J.M.; Wulffraat, N.M. Prevalence of\nmethotrexate intolerance in rheumatoid arthritis and psoriatic arthritis. Arthritis Res. Ther. 2013, 15, R217. [CrossRef] [PubMed]\n5.\nMcGarry, T.; Fearon, U. Cell metabolism as a potentially targetable pathway in RA. Nat. Rev. Rheumatol. 2018, 15, 70–72. [CrossRef]\n[PubMed]\n6.\nFeist, E.; Burmester, G.R. Small molecules targeting JAKs—A new approach in the treatment of rheumatoid arthritis. Rheumatologya\n2013, 52, 1352–1357. [CrossRef] [PubMed]\n7.\nKuo, C.-L.; Chi, C.-W.; Liu, T.-Y. The anti-inﬂammatory potential of berberine in vitro and in vivo. Cancer Lett. 2004, 203, 127–137.\n[CrossRef]\n8.\nKong, W.; Wei, J.; Abidi, P.; Lin, M.; Inaba, S.; Li, C.; Wang, Y.; Wang, Z.; Si, S.; Pan, H.; et al. Berberine is a novel cholesterol-\nlowering drug working through a unique mechanism distinct from statins. Nat. Med. 2004, 10, 1344–1351. [CrossRef]\n9.\nVita, A.A.; Pullen, N.A. The inﬂuence of berberine on co-stimulatory molecule expression and T cell activation. Am. Assoc.\nImmnol. 2018, 200, 175–211.\n10.\nFan, X.-X.; Leung, E.L.-H.; Xie, Y.; Liu, Z.Q.; Zheng, Y.F.; Yao, X.J.; Lu, L.L.; Wu, J.L.; He, J.-X.; Yuan, Z.-W.; et al. Suppression of\nLipogenesis via Reactive Oxygen Species–AMPK Signaling for Treating Malignant and Proliferative Diseases. Antioxidants Redox\nSignal. 2018, 28, 339–357. [CrossRef]\n11.\nHu, Z.; Jiao, Q.; Ding, J.; Liu, F.; Liu, R.; Shan, L.; Zeng, H.; Zhang, J.; Zhang, W. Berberine induces dendritic cell apoptosis and\nhas therapeutic potential for rheumatoid arthritis. Arthritis Care Res. 2010, 63, 949–959. [CrossRef]\n12.\nRanade, V.V. Drug Delivery Systems. 6. Transdermal Drug Delivery. J. Clin. Pharmacol. 1991, 31, 401–418. [CrossRef]\n13.\nLee, E.H.; Kim, A.; Oh, Y.-K.; Kim, C.-K. Effect of edge activators on the formation and transfection efﬁciency of ultradeformable\nliposomes. Biomaterials 2005, 26, 205–210. [CrossRef]\n14.\nHoneywell-Nguyen, P.L.; Bouwstra, J.A. Vesicles as a tool for transdermal and dermal delivery. Drug Discov. Today Technol. 2005,\n2, 67–74. [CrossRef]\n15.\nEl Menshawe, S.F.; Aboud, H.M.; Elkomy, M.H.; Kharshoum, R.M.; Abdeltwab, A.M. A novel nanogel loaded with chitosan deco-\nrated bilosomes for transdermal delivery of terbutaline sulfate: Artiﬁcial neural network optimization, in vitro characterization\nand in vivo evaluation. Drug Deliv. Transl. Res. 2020, 10, 471–485. [CrossRef]\n16.\nWaglewska, E.; Pucek-Kaczmarek, A.; Bazyli´nska, U. Novel Surface-Modiﬁed Bilosomes as Functional and Biocompatible\nNanocarriers of Hybrid Compounds. Nanomaterials 2020, 10, 2472. [CrossRef]\n17.\nStojanˇcevi´c, M.; Pavlovi´c, N.; Goloˇcorbin-Kon, S.; Mikov, M. Application of bile acids in drug formulation and delivery. Front. Life\nSci. 2013, 7, 112–122. [CrossRef]\n18.\nAhmed, S.; Kassem, M.A.; Sayed, S. Bilosomes as Promising Nanovesicular Carriers for Improved Transdermal Delivery:\nConstruction, in vitro Optimization, ex vivo Permeation and in vivo Evaluation. Int. J. Nanomed. 2020, 15, 9783–9798. [CrossRef]\n19.\nAl-Mahallawi, A.M.; Abdelbary, A.A.; Aburahma, M.H. Investigating the potential of employing bilosomes as a novel vesicular\ncarrier for transdermal delivery of tenoxicam. Int. J. Pharm. 2015, 485, 329–340. [CrossRef]\n20.\nKhalil, R.M.; Abdelbary, A.; El-Arini, S.K.; Basha, M.; El-Hashemy, H.A. Evaluation of bilosomes as nanocarriers for transdermal\ndelivery of tizanidine hydrochloride: In vitro and ex vivo optimization. J. Liposome Res. 2019, 29, 171–182. [CrossRef]\n21.\nAmmar, H.O.; Mohamed, M.I.; Tadros, M.I.; Fouly, A.A. Transdermal Delivery of Ondansetron Hydrochloride via Bilosomal\nSystems: In Vitro, Ex Vivo, and In Vivo Characterization Studies. AAPS PharmSciTech 2018, 19, 2276–2287. [CrossRef] [PubMed]\n22.\nEid, H.M.; Ali, A.A.; Ali, A.M.A.; Eissa, E.M.; Hassan, R.M.; El-Ela, F.I.A.; Hassan, A.H. Potential Use of Tailored Citicoline\nChitosan-Coated Liposomes for Effective Wound Healing in Diabetic Rat Model. Int. J. Nanomed. 2022, 17, 555–575. [CrossRef]\n[PubMed]\n23.\nPanda, D.; Eid, H.; Elkomy, M.; Khames, A.; Hassan, R.; El-Ela, F.A.; Yassin, H. Berberine Encapsulated Lecithin–Chitosan\nNanoparticles as Innovative Wound Healing Agent in Type II Diabetes. Pharmaceutics 2021, 13, 1197. [CrossRef]\n24.\nEl-Enin, H.A.A.; Elkomy, M.H.; Naguib, I.A.; Ahmed, M.F.; Alsaidan, O.A.; Alsalahat, I.; Ghoneim, M.M.; Eid, H.M. Lipid\nNanocarriers Overlaid with Chitosan for Brain Delivery of Berberine via the Nasal Route. Pharmaceutics 2022, 15, 281. [CrossRef]\n25.\nGibis, M.; Ruedt, C.; Weiss, J. In vitro release of grape-seed polyphenols encapsulated from uncoated and chitosan-coated\nliposomes. Food Res. Int. 2016, 88, 105–113. [CrossRef]\n26.\nHasanovic, A.; Hollick, C.; Fischinger, K.; Valenta, C. Improvement in physicochemical parameters of DPPC liposomes and\nincrease in skin permeation of aciclovir and minoxidil by the addition of cationic polymers. Eur. J. Pharm. Biopharm. 2010, 75,\n148–153. [CrossRef] [PubMed]\n27.\nLi, L.; Zhang, Y.; Han, S.; Qu, Z.; Zhao, J.; Chen, Y.; Chen, Z.; Duan, J.; Pan, Y.; Tang, X. Penetration enhancement of lidocaine\nhydrochlorid by a novel chitosan coated elastic liposome for transdermal drug delivery. J. Biomed. Nanotechnol. 2011, 7, 704–713.\n[CrossRef] [PubMed]\n28.\nEid, H.M.; Elkomy, M.H.; El Menshawe, S.F.; Salem, H.F. Development, Optimization, and In Vitro/In Vivo Characterization\nof Enhanced Lipid Nanoparticles for Ocular Delivery of Oﬂoxacin: The Inﬂuence of Pegylation and Chitosan Coating. AAPS\nPharmSciTech 2019, 20, 183. [CrossRef]\n29.\nThanou, M.; Verhoef, J.; Junginger, H. Chitosan and its derivatives as intestinal absorption enhancers. Adv. Drug Deliv. Rev. 2001,\n50, S91–S101. [CrossRef]\n30.\nKang, M.L.; Cho, C.S.; Yoo, H.S. Application of chitosan microspheres for nasal delivery of vaccines. Biotechnol. Adv. 2009, 27,\n857–865. [CrossRef]",
-      "char_start": 39684,
+      "text": "Fan, X.-X.; Leung, E.L.-H.; Xie, Y.; Liu, Z.Q.; Zheng, Y.F.; Yao, X.J.; Lu, L.L.; Wu, J.L.; He, J.-X.; Yuan, Z.-W.; et al. Suppression of\nLipogenesis via Reactive Oxygen Species–AMPK Signaling for Treating Malignant and Proliferative Diseases. Antioxidants Redox\nSignal. 2018, 28, 339–357. [CrossRef]\n11.\nHu, Z.; Jiao, Q.; Ding, J.; Liu, F.; Liu, R.; Shan, L.; Zeng, H.; Zhang, J.; Zhang, W. Berberine induces dendritic cell apoptosis and\nhas therapeutic potential for rheumatoid arthritis. Arthritis Care Res. 2010, 63, 949–959. [CrossRef]\n12.\nRanade, V.V. Drug Delivery Systems. 6. Transdermal Drug Delivery. J. Clin. Pharmacol. 1991, 31, 401–418. [CrossRef]\n13.\nLee, E.H.; Kim, A.; Oh, Y.-K.; Kim, C.-K. Effect of edge activators on the formation and transfection efﬁciency of ultradeformable\nliposomes. Biomaterials 2005, 26, 205–210. [CrossRef]\n14.\nHoneywell-Nguyen, P.L.; Bouwstra, J.A. Vesicles as a tool for transdermal and dermal delivery. Drug Discov. Today Technol. 2005,\n2, 67–74. [CrossRef]\n15.\nEl Menshawe, S.F.; Aboud, H.M.; Elkomy, M.H.; Kharshoum, R.M.; Abdeltwab, A.M. A novel nanogel loaded with chitosan deco-",
+      "char_start": 40821,
+      "char_end": 41950,
+      "metadata": {
+        "page_number": 14,
+        "bbox": [
+          35.72,
+          96.25,
+          560.85,
+          774.75
+        ],
+        "is_table": false,
+        "is_caption": false,
+        "is_footnote": false
+      }
+    },
+    {
+      "chunk_id": "bbfffae8bc231728eaffd7bd205f3f033c3b5df67d6b51e8408739c4d49b6dab",
+      "doi": "10.3390/pharmaceutics14030563",
+      "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
+      "section_title": "References",
+      "text": "rated bilosomes for transdermal delivery of terbutaline sulfate: Artiﬁcial neural network optimization, in vitro characterization\nand in vivo evaluation. Drug Deliv. Transl. Res. 2020, 10, 471–485. [CrossRef]\n16.\nWaglewska, E.; Pucek-Kaczmarek, A.; Bazyli´nska, U. Novel Surface-Modiﬁed Bilosomes as Functional and Biocompatible\nNanocarriers of Hybrid Compounds. Nanomaterials 2020, 10, 2472. [CrossRef]\n17.\nStojanˇcevi´c, M.; Pavlovi´c, N.; Goloˇcorbin-Kon, S.; Mikov, M. Application of bile acids in drug formulation and delivery. Front. Life\nSci. 2013, 7, 112–122. [CrossRef]\n18.\nAhmed, S.; Kassem, M.A.; Sayed, S. Bilosomes as Promising Nanovesicular Carriers for Improved Transdermal Delivery:\nConstruction, in vitro Optimization, ex vivo Permeation and in vivo Evaluation. Int. J. Nanomed. 2020, 15, 9783–9798. [CrossRef]\n19.\nAl-Mahallawi, A.M.; Abdelbary, A.A.; Aburahma, M.H. Investigating the potential of employing bilosomes as a novel vesicular\ncarrier for transdermal delivery of tenoxicam. Int. J. Pharm. 2015, 485, 329–340. [CrossRef]\n20.\nKhalil, R.M.; Abdelbary, A.; El-Arini, S.K.; Basha, M.; El-Hashemy, H.A. Evaluation of bilosomes as nanocarriers for transdermal",
+      "char_start": 41951,
+      "char_end": 43132,
+      "metadata": {
+        "page_number": 14,
+        "bbox": [
+          35.72,
+          96.25,
+          560.85,
+          774.75
+        ],
+        "is_table": false,
+        "is_caption": false,
+        "is_footnote": false
+      }
+    },
+    {
+      "chunk_id": "13e81bee4bcd4fd9a317a2bf973925b347ad80ef8a4c1f9e83fa05ff896bb70d",
+      "doi": "10.3390/pharmaceutics14030563",
+      "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
+      "section_title": "References",
+      "text": "delivery of tizanidine hydrochloride: In vitro and ex vivo optimization. J. Liposome Res. 2019, 29, 171–182. [CrossRef]\n21.\nAmmar, H.O.; Mohamed, M.I.; Tadros, M.I.; Fouly, A.A. Transdermal Delivery of Ondansetron Hydrochloride via Bilosomal\nSystems: In Vitro, Ex Vivo, and In Vivo Characterization Studies. AAPS PharmSciTech 2018, 19, 2276–2287. [CrossRef] [PubMed]\n22.\nEid, H.M.; Ali, A.A.; Ali, A.M.A.; Eissa, E.M.; Hassan, R.M.; El-Ela, F.I.A.; Hassan, A.H. Potential Use of Tailored Citicoline\nChitosan-Coated Liposomes for Effective Wound Healing in Diabetic Rat Model. Int. J. Nanomed. 2022, 17, 555–575. [CrossRef]\n[PubMed]\n23.\nPanda, D.; Eid, H.; Elkomy, M.; Khames, A.; Hassan, R.; El-Ela, F.A.; Yassin, H. Berberine Encapsulated Lecithin–Chitosan\nNanoparticles as Innovative Wound Healing Agent in Type II Diabetes. Pharmaceutics 2021, 13, 1197. [CrossRef]\n24.\nEl-Enin, H.A.A.; Elkomy, M.H.; Naguib, I.A.; Ahmed, M.F.; Alsaidan, O.A.; Alsalahat, I.; Ghoneim, M.M.; Eid, H.M. Lipid\nNanocarriers Overlaid with Chitosan for Brain Delivery of Berberine via the Nasal Route. Pharmaceutics 2022, 15, 281. [CrossRef]\n25.",
+      "char_start": 43133,
+      "char_end": 44257,
+      "metadata": {
+        "page_number": 14,
+        "bbox": [
+          35.72,
+          96.25,
+          560.85,
+          774.75
+        ],
+        "is_table": false,
+        "is_caption": false,
+        "is_footnote": false
+      }
+    },
+    {
+      "chunk_id": "95845eb5c85d7071d9b0327fb4c19d4fa0e2c40107490f56b4fd04a567fd380c",
+      "doi": "10.3390/pharmaceutics14030563",
+      "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
+      "section_title": "References",
+      "text": "Gibis, M.; Ruedt, C.; Weiss, J. In vitro release of grape-seed polyphenols encapsulated from uncoated and chitosan-coated\nliposomes. Food Res. Int. 2016, 88, 105–113. [CrossRef]\n26.\nHasanovic, A.; Hollick, C.; Fischinger, K.; Valenta, C. Improvement in physicochemical parameters of DPPC liposomes and\nincrease in skin permeation of aciclovir and minoxidil by the addition of cationic polymers. Eur. J. Pharm. Biopharm. 2010, 75,\n148–153. [CrossRef] [PubMed]\n27.\nLi, L.; Zhang, Y.; Han, S.; Qu, Z.; Zhao, J.; Chen, Y.; Chen, Z.; Duan, J.; Pan, Y.; Tang, X. Penetration enhancement of lidocaine\nhydrochlorid by a novel chitosan coated elastic liposome for transdermal drug delivery. J. Biomed. Nanotechnol. 2011, 7, 704–713.\n[CrossRef] [PubMed]\n28.\nEid, H.M.; Elkomy, M.H.; El Menshawe, S.F.; Salem, H.F. Development, Optimization, and In Vitro/In Vivo Characterization\nof Enhanced Lipid Nanoparticles for Ocular Delivery of Oﬂoxacin: The Inﬂuence of Pegylation and Chitosan Coating. AAPS\nPharmSciTech 2019, 20, 183. [CrossRef]\n29.\nThanou, M.; Verhoef, J.; Junginger, H. Chitosan and its derivatives as intestinal absorption enhancers. Adv. Drug Deliv. Rev. 2001,\n50, S91–S101. [CrossRef]\n30.",
+      "char_start": 44258,
+      "char_end": 45449,
+      "metadata": {
+        "page_number": 14,
+        "bbox": [
+          35.72,
+          96.25,
+          560.85,
+          774.75
+        ],
+        "is_table": false,
+        "is_caption": false,
+        "is_footnote": false
+      }
+    },
+    {
+      "chunk_id": "1494607787274ea7490ad3c7e3d194b55e5e3f64071ab45c2e2d51c2d88941b1",
+      "doi": "10.3390/pharmaceutics14030563",
+      "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
+      "section_title": "References",
+      "text": "Kang, M.L.; Cho, C.S.; Yoo, H.S. Application of chitosan microspheres for nasal delivery of vaccines. Biotechnol. Adv. 2009, 27,\n857–865. [CrossRef]",
+      "char_start": 45450,
       "char_end": 45598,
       "metadata": {
         "page_number": 14,
@@ -2588,20 +2294,20 @@
       }
     },
     {
-      "chunk_id": "627ca0ab87b136c1ba922b8fc87ff6ff04acaf8e805c6927323d70fd6f538afd",
+      "chunk_id": "e8efada550e22619825b883978072fd84e51a0559309c6264ea1e5382b70d8ad",
       "doi": "10.3390/pharmaceutics14030563",
       "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
       "section_title": "References",
-      "text": "15 of 16",
-      "char_start": 45627,
-      "char_end": 45635,
+      "text": "31.\nHe, W.; Guo, X.; Xiao, L.; Feng, M. Study on the mechanisms of chitosan and its derivatives used as transdermal penetration\nenhancers. Int. J. Pharm. 2009, 382, 234–243. [CrossRef]\n32.\nChai, Q.; Jiao, Y.; Yu, X. Hydrogels for Biomedical Applications: Their Characteristics and the Mechanisms behind Them. Gels\n2017, 3, 6. [CrossRef]\n33.\nOliveira, I.M.; Fernande, D.C.; Cengiz, I.F.; Reis, R.L.; Oliveira, J.M. Hydrogels in the treatment of rheumatoid arthritis: Drug\ndelivery systems and artiﬁcial matrices for dynamic in vitro models. J. Mater. Sci. Mater. Med. 2021, 32, 1–13. [CrossRef]\n34.\nLi, J.; Mooney, D.J. Designing hydrogels for controlled drug delivery. Nat. Rev. Mater. 2016, 1, 16071. [CrossRef]\n35.\nGeckil, H.; Xu, F.; Zhang, X.; Moon, S.; Demirci, U. Engineering hydrogels as extracellular matrix mimics. Nanomedicine 2010, 5,\n469–484. [CrossRef]\n36.\nBangham, A.D.; Standish, M.M.; Watkins, J.C. Diffusion of univalent ions across the lamellae of swollen phospholipids. J. Mol.\nBiol. 1965, 13, 238–252. [CrossRef]\n37.\nGonzalez-Rodriguez, M.; Barros, L.B.; Palma, J.; González-Rodríguez, P.L.; Rabasco, A.M. Application of statistical experimental",
+      "char_start": 45636,
+      "char_end": 46801,
       "metadata": {
         "page_number": 15,
         "bbox": [
-          532.34,
-          57.26,
-          559.28,
-          65.23
+          35.72,
+          98.33,
+          560.84,
+          763.25
         ],
         "is_table": false,
         "is_caption": false,
@@ -2609,12 +2315,96 @@
       }
     },
     {
-      "chunk_id": "c082edbfd0ee91bccf958d7faa944c06168fe8272059c5dd01eb4344d9c41952",
+      "chunk_id": "14bfa7a3bfd0912ea916a7e8b4fbcfad52403083d62adc1f071b46205607acd7",
       "doi": "10.3390/pharmaceutics14030563",
       "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
       "section_title": "References",
-      "text": "31.\nHe, W.; Guo, X.; Xiao, L.; Feng, M. Study on the mechanisms of chitosan and its derivatives used as transdermal penetration\nenhancers. Int. J. Pharm. 2009, 382, 234–243. [CrossRef]\n32.\nChai, Q.; Jiao, Y.; Yu, X. Hydrogels for Biomedical Applications: Their Characteristics and the Mechanisms behind Them. Gels\n2017, 3, 6. [CrossRef]\n33.\nOliveira, I.M.; Fernande, D.C.; Cengiz, I.F.; Reis, R.L.; Oliveira, J.M. Hydrogels in the treatment of rheumatoid arthritis: Drug\ndelivery systems and artiﬁcial matrices for dynamic in vitro models. J. Mater. Sci. Mater. Med. 2021, 32, 1–13. [CrossRef]\n34.\nLi, J.; Mooney, D.J. Designing hydrogels for controlled drug delivery. Nat. Rev. Mater. 2016, 1, 16071. [CrossRef]\n35.\nGeckil, H.; Xu, F.; Zhang, X.; Moon, S.; Demirci, U. Engineering hydrogels as extracellular matrix mimics. Nanomedicine 2010, 5,\n469–484. [CrossRef]\n36.\nBangham, A.D.; Standish, M.M.; Watkins, J.C. Diffusion of univalent ions across the lamellae of swollen phospholipids. J. Mol.\nBiol. 1965, 13, 238–252. [CrossRef]\n37.\nGonzalez-Rodriguez, M.; Barros, L.B.; Palma, J.; González-Rodríguez, P.L.; Rabasco, A.M. Application of statistical experimental\ndesign to study the formulation variables inﬂuencing the coating process of lidocaine liposomes. Int. J. Pharm. 2007, 337, 336–345.\n[CrossRef]\n38.\nWang, L.; Li, H.; Wang, S.; Liu, R.; Wu, Z.; Wang, C.; Wang, Y.; Chen, M. Enhancing the Antitumor Activity of Berberine\nHydrochloride by Solid Lipid Nanoparticle Encapsulation. AAPS PharmSciTech 2014, 15, 834–844. [CrossRef]\n39.\nEid, H.M.; Elkomy, M.H.; El Menshawe, S.F.; Salem, H.F. Transfersomal nanovesicles for nose-to-brain delivery of oﬂoxacin for\nbetter management of bacterial meningitis: Formulation, optimization by Box-Behnken design, characterization and in vivo\npharmacokinetic study. J. Drug Deliv. Sci. Technol. 2019, 54, 101304. [CrossRef]\n40.\nElkomy, M.H.; El Menshawe, S.F.; Eid, H.M.; Ali, A.M.A. Development of a nanogel formulation for transdermal delivery of\ntenoxicam: A pharmacokinetic–pharmacodynamic modeling approach for quantitative prediction of skin absorption. Drug Dev.\nInd. Pharm. 2017, 43, 531–544. [CrossRef]\n41.\nEid, H.M.; Naguib, I.A.; Alsantali, R.I.; Alsalahat, I.; Hegazy, A.M. Novel chitosan-coated niosomal formulation for improved\nmanagement of bacterial conjunctivitis: A highly permeable and efﬁcient ocular nanocarrier for azithromycin. J. Pharm. Sci. 2021,\n110, 3027–3036. [CrossRef]\n42.\nMahmoud, M.O.; Aboud, H.M.; Hassan, A.H.; Ali, A.A.; Johnston, T.P. Transdermal delivery of atorvastatin calcium from\nnovel nanovesicular systems using polyethylene glycol fatty acid esters: Ameliorated effect without liver toxicity in poloxamer\n407-induced hyperlipidemic rats. J. Control. Release 2017, 254, 10–22. [CrossRef]\n43.\nAboud, H.; Ali, A.; El-Menshawe, S.F.; Elbary, A.A. Nanotransfersomes of carvedilol for intranasal delivery: Formulation,\ncharacterization and in vivo evaluation. Drug Deliv. 2015, 23, 2471–2481. [CrossRef]\n44.\nElkomy, M.H.; Elmenshawe, S.F.; Eid, H.; Ali, A.M.A. Topical ketoprofen nanogel: Artiﬁcial neural network optimization,\nclustered bootstrap validation, and in vivo activity evaluation based on longitudinal dose response modeling. Drug Deliv. 2016,\n23, 3294–3306. [CrossRef] [PubMed]\n45.\nBancroft, J.D.; Gamble, M. Theory and Practice of Histological Techniques; Elsevier Health Sciences: Amsterdam, The Nether-\nlands, 2008.\n46.\nMorris, C.J. Carrageenan-induced paw edema in the rat and mouse. Methods Mol. Biol. 2003, 225, 115–121. [CrossRef] [PubMed]\n47.\nEl-Badry, M.; Fetih, G.; Fathalla, D.; Shakeel, F. Transdermal delivery of meloxicam using niosomal hydrogels: In vitro and\npharmacodynamic evaluation. Pharm. Dev.Technol. 2015, 20, 820–826. [CrossRef] [PubMed]\n48.\nHashim, I.I.A.; El-Magd, N.F.A.; El-Sheakh, A.R.; Hamed, M.F.; El-Gawad, A.E.H.A. Pivotal role of Acitretin nanovesicular gel for\neffective treatment of psoriasis: Ex vivo–in vivo evaluation study. Int. J. Nanomed. 2018, 13, 1059. [CrossRef]\n49.\nSalem, H.F.; Kharshoum, R.M.; Sayed, O.M.; Hakim, L.F.A. Formulation design and optimization of novel soft glycerosomes\nfor enhanced topical delivery of celecoxib and cupferron by Box–Behnken statistical design. Drug Dev. Ind. Pharm. 2018, 44,\n1871–1884. [CrossRef]\n50.\nAvadhani, K.S.; Manikkath, J.; Tiwari, M.; Chandrasekhar, M.; Godavarthi, A.; Vidya, S.M.; Hariharapura, R.C.; Kalthur, G.;\nUdupa, N.; Mutalik, S. Skin delivery of epigallocatechin-3-gallate (EGCG) and hyaluronic acid loaded nano-transfersomes for\nantioxidant and anti-aging effects in UV radiation induced skin damage. Drug Deliv. 2017, 24, 61–74. [CrossRef]\n51.\nAhmed, T.A. Preparation of transfersomes encapsulating sildenaﬁl aimed for transdermal drug delivery: Plackett–Burman design\nand characterization. J. Liposome Res. 2015, 25, 1–10. [CrossRef]\n52.\nManca, M.L.; Zaru, M.; Manconi, M.; Lai, F.; Valenti, D.; Sinico, C.; Fadda, A.M. Glycerosomes: A new tool for effective dermal\nand transdermal drug delivery. Int. J. Pharm. 2013, 455, 66–74. [CrossRef]\n53.\nAbdelbary, A.A.; Abd-Elsalam, W.H.; Al-Mahallawi, A.M. Fabrication of novel ultradeformable bilosomes for enhanced ocular\ndelivery of terconazole: In vitro characterization, ex vivo permeation and in vivo safety assessment. Int. J. Pharm. 2016, 513,\n688–696. [CrossRef]\n54.\nJanga, K.Y.; Tatke, A.; Balguri, S.P.; Lamichanne, S.P.; Ibrahim, M.M.; Maria, D.N.; Jablonski, M.M.; Majumdar, S. Ion-sensitive in\nsitu hydrogels of natamycin bilosomes for enhanced and prolonged ocular pharmacotherapy: In vitro permeability, cytotoxicity\nand in vivo evaluation. Artif. Cells Nanomed. Biotechnol. 2018, 46, 1039–1050. [CrossRef]\n55.\nSalama, H.; Mahmoud, A.; Kamel, A.O.; Hady, M.A.; A Awad, G. Brain delivery of olanzapine by intranasal administration of\ntransfersomal vesicles. J. Liposome Res. 2012, 22, 336–345. [CrossRef]",
-      "char_start": 45636,
+      "text": "design to study the formulation variables inﬂuencing the coating process of lidocaine liposomes. Int. J. Pharm. 2007, 337, 336–345.\n[CrossRef]\n38.\nWang, L.; Li, H.; Wang, S.; Liu, R.; Wu, Z.; Wang, C.; Wang, Y.; Chen, M. Enhancing the Antitumor Activity of Berberine\nHydrochloride by Solid Lipid Nanoparticle Encapsulation. AAPS PharmSciTech 2014, 15, 834–844. [CrossRef]\n39.\nEid, H.M.; Elkomy, M.H.; El Menshawe, S.F.; Salem, H.F. Transfersomal nanovesicles for nose-to-brain delivery of oﬂoxacin for\nbetter management of bacterial meningitis: Formulation, optimization by Box-Behnken design, characterization and in vivo\npharmacokinetic study. J. Drug Deliv. Sci. Technol. 2019, 54, 101304. [CrossRef]\n40.\nElkomy, M.H.; El Menshawe, S.F.; Eid, H.M.; Ali, A.M.A. Development of a nanogel formulation for transdermal delivery of\ntenoxicam: A pharmacokinetic–pharmacodynamic modeling approach for quantitative prediction of skin absorption. Drug Dev.\nInd. Pharm. 2017, 43, 531–544. [CrossRef]\n41.\nEid, H.M.; Naguib, I.A.; Alsantali, R.I.; Alsalahat, I.; Hegazy, A.M. Novel chitosan-coated niosomal formulation for improved",
+      "char_start": 46802,
+      "char_end": 47923,
+      "metadata": {
+        "page_number": 15,
+        "bbox": [
+          35.72,
+          98.33,
+          560.84,
+          763.25
+        ],
+        "is_table": false,
+        "is_caption": false,
+        "is_footnote": false
+      }
+    },
+    {
+      "chunk_id": "227b8eaf6139d8e074ee15717f9c86e36b798a2cbba8af13c220e5d7f0cd2271",
+      "doi": "10.3390/pharmaceutics14030563",
+      "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
+      "section_title": "References",
+      "text": "management of bacterial conjunctivitis: A highly permeable and efﬁcient ocular nanocarrier for azithromycin. J. Pharm. Sci. 2021,\n110, 3027–3036. [CrossRef]\n42.\nMahmoud, M.O.; Aboud, H.M.; Hassan, A.H.; Ali, A.A.; Johnston, T.P. Transdermal delivery of atorvastatin calcium from\nnovel nanovesicular systems using polyethylene glycol fatty acid esters: Ameliorated effect without liver toxicity in poloxamer\n407-induced hyperlipidemic rats. J. Control. Release 2017, 254, 10–22. [CrossRef]\n43.\nAboud, H.; Ali, A.; El-Menshawe, S.F.; Elbary, A.A. Nanotransfersomes of carvedilol for intranasal delivery: Formulation,\ncharacterization and in vivo evaluation. Drug Deliv. 2015, 23, 2471–2481. [CrossRef]\n44.\nElkomy, M.H.; Elmenshawe, S.F.; Eid, H.; Ali, A.M.A. Topical ketoprofen nanogel: Artiﬁcial neural network optimization,\nclustered bootstrap validation, and in vivo activity evaluation based on longitudinal dose response modeling. Drug Deliv. 2016,\n23, 3294–3306. [CrossRef] [PubMed]\n45.\nBancroft, J.D.; Gamble, M. Theory and Practice of Histological Techniques; Elsevier Health Sciences: Amsterdam, The Nether-\nlands, 2008.\n46.",
+      "char_start": 47924,
+      "char_end": 49055,
+      "metadata": {
+        "page_number": 15,
+        "bbox": [
+          35.72,
+          98.33,
+          560.84,
+          763.25
+        ],
+        "is_table": false,
+        "is_caption": false,
+        "is_footnote": false
+      }
+    },
+    {
+      "chunk_id": "89c844aa9b175f2c55f98972e098ce426e34cf5af2a549cef57e03fd023ea8d4",
+      "doi": "10.3390/pharmaceutics14030563",
+      "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
+      "section_title": "References",
+      "text": "Morris, C.J. Carrageenan-induced paw edema in the rat and mouse. Methods Mol. Biol. 2003, 225, 115–121. [CrossRef] [PubMed]\n47.\nEl-Badry, M.; Fetih, G.; Fathalla, D.; Shakeel, F. Transdermal delivery of meloxicam using niosomal hydrogels: In vitro and\npharmacodynamic evaluation. Pharm. Dev.Technol. 2015, 20, 820–826. [CrossRef] [PubMed]\n48.\nHashim, I.I.A.; El-Magd, N.F.A.; El-Sheakh, A.R.; Hamed, M.F.; El-Gawad, A.E.H.A. Pivotal role of Acitretin nanovesicular gel for\neffective treatment of psoriasis: Ex vivo–in vivo evaluation study. Int. J. Nanomed. 2018, 13, 1059. [CrossRef]\n49.\nSalem, H.F.; Kharshoum, R.M.; Sayed, O.M.; Hakim, L.F.A. Formulation design and optimization of novel soft glycerosomes\nfor enhanced topical delivery of celecoxib and cupferron by Box–Behnken statistical design. Drug Dev. Ind. Pharm. 2018, 44,\n1871–1884. [CrossRef]\n50.\nAvadhani, K.S.; Manikkath, J.; Tiwari, M.; Chandrasekhar, M.; Godavarthi, A.; Vidya, S.M.; Hariharapura, R.C.; Kalthur, G.;\nUdupa, N.; Mutalik, S. Skin delivery of epigallocatechin-3-gallate (EGCG) and hyaluronic acid loaded nano-transfersomes for",
+      "char_start": 49056,
+      "char_end": 50162,
+      "metadata": {
+        "page_number": 15,
+        "bbox": [
+          35.72,
+          98.33,
+          560.84,
+          763.25
+        ],
+        "is_table": false,
+        "is_caption": false,
+        "is_footnote": false
+      }
+    },
+    {
+      "chunk_id": "8d18fb666ff434f6dfc555aa3470049b46b1fc5c6f28d6f0f985e21e98c75d62",
+      "doi": "10.3390/pharmaceutics14030563",
+      "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
+      "section_title": "References",
+      "text": "antioxidant and anti-aging effects in UV radiation induced skin damage. Drug Deliv. 2017, 24, 61–74. [CrossRef]\n51.\nAhmed, T.A. Preparation of transfersomes encapsulating sildenaﬁl aimed for transdermal drug delivery: Plackett–Burman design\nand characterization. J. Liposome Res. 2015, 25, 1–10. [CrossRef]\n52.\nManca, M.L.; Zaru, M.; Manconi, M.; Lai, F.; Valenti, D.; Sinico, C.; Fadda, A.M. Glycerosomes: A new tool for effective dermal\nand transdermal drug delivery. Int. J. Pharm. 2013, 455, 66–74. [CrossRef]\n53.\nAbdelbary, A.A.; Abd-Elsalam, W.H.; Al-Mahallawi, A.M. Fabrication of novel ultradeformable bilosomes for enhanced ocular\ndelivery of terconazole: In vitro characterization, ex vivo permeation and in vivo safety assessment. Int. J. Pharm. 2016, 513,\n688–696. [CrossRef]\n54.\nJanga, K.Y.; Tatke, A.; Balguri, S.P.; Lamichanne, S.P.; Ibrahim, M.M.; Maria, D.N.; Jablonski, M.M.; Majumdar, S. Ion-sensitive in\nsitu hydrogels of natamycin bilosomes for enhanced and prolonged ocular pharmacotherapy: In vitro permeability, cytotoxicity\nand in vivo evaluation. Artif. Cells Nanomed. Biotechnol. 2018, 46, 1039–1050. [CrossRef]\n55.",
+      "char_start": 50163,
+      "char_end": 51305,
+      "metadata": {
+        "page_number": 15,
+        "bbox": [
+          35.72,
+          98.33,
+          560.84,
+          763.25
+        ],
+        "is_table": false,
+        "is_caption": false,
+        "is_footnote": false
+      }
+    },
+    {
+      "chunk_id": "cc6ae75a4731f9170ecdff90b80e9e5fb46a169318cb1edbd3e5d014a0ef73f4",
+      "doi": "10.3390/pharmaceutics14030563",
+      "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
+      "section_title": "References",
+      "text": "Salama, H.; Mahmoud, A.; Kamel, A.O.; Hady, M.A.; A Awad, G. Brain delivery of olanzapine by intranasal administration of\ntransfersomal vesicles. J. Liposome Res. 2012, 22, 336–345. [CrossRef]",
+      "char_start": 51306,
       "char_end": 51498,
       "metadata": {
         "page_number": 15,
@@ -2630,20 +2420,20 @@
       }
     },
     {
-      "chunk_id": "b2db89aac17a3b21ba4d942a113d7ff977d99d8c55d8cef1dd5efe729bb4ef0c",
+      "chunk_id": "dbcafdb9fe35c44a76fe52ca100e782514ad53dcd9b896db3f6746dc429cee2d",
       "doi": "10.3390/pharmaceutics14030563",
       "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
       "section_title": "References",
-      "text": "16 of 16",
-      "char_start": 51527,
-      "char_end": 51535,
+      "text": "56.\nAziz, D.E.; Abdelbary, A.A.; Elassasy, A.I. Investigating superiority of novel bilosomes over niosomes in the transdermal delivery\nof diacerein: In vitro characterization, ex vivo permeation and in vivo skin deposition study. J. Liposome Res. 2019, 29, 73–85.\n[CrossRef]\n57.\nDora, C.P.; Singh, S.K.; Kumar, S.; Datusalia, A.K.; Deep, A. Development and characterization of nanoparticles of glibenclamide\nby solvent displacement method. Acta Pol. Pharm. Drug Res. 2010, 67, 283–290.\n58.\nGuo, J.; Ping, Q.; Jiang, G.; Huang, L.; Tong, Y. Chitosan-coated liposomes: Characterization and interaction with leuprolide. Int.\nJ. Pharm. 2003, 260, 167–173. [CrossRef]\n59.\nChaudhary, H.; Kohli, K.; Kumar, V. Nano-transfersomes as a novel carrier for transdermal delivery. Int. J. Pharm. 2013, 454,\n367–380. [CrossRef]\n60.\nAburahma, M.H. Bile salts-containing vesicles: Promising pharmaceutical carriers for oral delivery of poorly water-soluble drugs\nand peptide/protein-based therapeutics or vaccines. Drug Deliv. 2014, 23, 1–21. [CrossRef]\n61.\nMandal, U.; Mahmood, S.; Taher, M. Experimental design and optimization of raloxifene hydrochloride loaded nanotransfersomes",
+      "char_start": 51536,
+      "char_end": 52701,
       "metadata": {
         "page_number": 16,
         "bbox": [
-          532.34,
-          57.26,
-          559.28,
-          65.23
+          35.72,
+          98.39,
+          560.85,
+          498.59
         ],
         "is_table": false,
         "is_caption": false,
@@ -2651,12 +2441,54 @@
       }
     },
     {
-      "chunk_id": "77aadede278fecc874d374791e8d3f2f67d53dae4ce52e7a64d6d731061b70da",
+      "chunk_id": "85442c5a9c19fbe65836ede5666a6501bdb2c6286a65e89a6ea605204005e582",
       "doi": "10.3390/pharmaceutics14030563",
       "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
       "section_title": "References",
-      "text": "56.\nAziz, D.E.; Abdelbary, A.A.; Elassasy, A.I. Investigating superiority of novel bilosomes over niosomes in the transdermal delivery\nof diacerein: In vitro characterization, ex vivo permeation and in vivo skin deposition study. J. Liposome Res. 2019, 29, 73–85.\n[CrossRef]\n57.\nDora, C.P.; Singh, S.K.; Kumar, S.; Datusalia, A.K.; Deep, A. Development and characterization of nanoparticles of glibenclamide\nby solvent displacement method. Acta Pol. Pharm. Drug Res. 2010, 67, 283–290.\n58.\nGuo, J.; Ping, Q.; Jiang, G.; Huang, L.; Tong, Y. Chitosan-coated liposomes: Characterization and interaction with leuprolide. Int.\nJ. Pharm. 2003, 260, 167–173. [CrossRef]\n59.\nChaudhary, H.; Kohli, K.; Kumar, V. Nano-transfersomes as a novel carrier for transdermal delivery. Int. J. Pharm. 2013, 454,\n367–380. [CrossRef]\n60.\nAburahma, M.H. Bile salts-containing vesicles: Promising pharmaceutical carriers for oral delivery of poorly water-soluble drugs\nand peptide/protein-based therapeutics or vaccines. Drug Deliv. 2014, 23, 1–21. [CrossRef]\n61.\nMandal, U.; Mahmood, S.; Taher, M. Experimental design and optimization of raloxifene hydrochloride loaded nanotransfersomes\nfor transdermal application. Int. J. Nanomed. 2014, 9, 4331–4346. [CrossRef]\n62.\nNiu, M.; Tan, Y.; Guan, P.; Hovgaard, L.; Lu, Y.; Qi, J.; Lian, R.; Li, X.; Wu, W. Enhanced oral absorption of insulin-loaded\nliposomes containing bile salts: A mechanistic study. Int. J. Pharm. 2014, 460, 119–130. [CrossRef] [PubMed]\n63.\nSouza, M.P.; Vaz, A.F.M.; Correia, M.T.S.; Cerqueira, M.A.; Vicente, A.A.; Carneiro-da-Cunha, M.G. Quercetin-Loaded\nLecithin/Chitosan Nanoparticles for Functional Food Applications. Food Bioprocess Technol. 2014, 7, 1149–1159. [CrossRef]\n64.\nAbdellatif, M.M.; Khalil, I.; Khalil, M.A. Sertaconazole nitrate loaded nanovesicular systems for targeting skin fungal infection:\nIn-vitro, ex-vivo and in-vivo evaluation. Int. J. Pharm. 2017, 527, 1–11. [CrossRef] [PubMed]\n65.\nGonzález-Rodríguez, M.; Arroyo, C.; Cózar-Bernal, M.; Gonzalez-R, P.L.; León, J.; Calle, M.; Canca, D.; Rabasco, A. Deformability\nproperties of timolol-loaded transfersomes based on the extrusion mechanism. Statistical optimization of the process. Drug Dev.\nInd. Pharm. 2016, 42, 1683–1694. [CrossRef]\n66.\nEl Zaafarany, G.M.; Awad, G.A.S.; Holayel, S.M.; Mortada, N.D. Role of edge activators and surface charge in developing\nultradeformable vesicles with enhanced skin delivery. Int. J. Pharm. 2010, 397, 164–172. [CrossRef]\n67.\nTaveira, S.F.; Nomizo, A.; Lopez, R.F. Effect of the iontophoresis of a chitosan gel on doxorubicin skin penetration and cytotoxicity.\nJ. Control. Release 2009, 134, 35–40. [CrossRef]\n68.\nSmith, J.; Wood, E.; Dornish, M. Effect of Chitosan on Epithelial Cell Tight Junctions. Pharm. Res. 2004, 21, 43–49. [CrossRef]\n69.\nElkomy, M.H.; Elmowafy, M.; Shalaby, K.; Azmy, A.F.; Ahmad, N.; Zafar, A.; Eid, H.M. Development and machine-learning\noptimization of mucoadhesive nanostructured lipid carriers loaded with ﬂuconazole for treatment of oral candidiasis. Drug Dev.\nInd. Pharm. 2021, 47, 246–258. [CrossRef]\n70.\nO’Brien, R.W. Electroacoustic studies of moderately concentrated colloidal suspensions. Faraday Dis. Chem. Soc. 1990, 90, 301–312.\n[CrossRef]\n71.\nZubairu, Y.; Negi, L.M.; Iqbal, Z.; Talegaonkar, S. Design and development of novel bioadhesive niosomal formulation for the\ntranscorneal delivery of anti-infective agent: In-vitro and ex-vivo investigations. Asian J. Pharm. Sci. 2015, 10, 322–330. [CrossRef]\n72.\nMoghimipour, E.; Ameri, A.; Handali, S. Absorption-Enhancing Effects of Bile Salts. Molecules 2015, 20, 14451–14473. [CrossRef]",
-      "char_start": 51536,
+      "text": "for transdermal application. Int. J. Nanomed. 2014, 9, 4331–4346. [CrossRef]\n62.\nNiu, M.; Tan, Y.; Guan, P.; Hovgaard, L.; Lu, Y.; Qi, J.; Lian, R.; Li, X.; Wu, W. Enhanced oral absorption of insulin-loaded\nliposomes containing bile salts: A mechanistic study. Int. J. Pharm. 2014, 460, 119–130. [CrossRef] [PubMed]\n63.\nSouza, M.P.; Vaz, A.F.M.; Correia, M.T.S.; Cerqueira, M.A.; Vicente, A.A.; Carneiro-da-Cunha, M.G. Quercetin-Loaded\nLecithin/Chitosan Nanoparticles for Functional Food Applications. Food Bioprocess Technol. 2014, 7, 1149–1159. [CrossRef]\n64.\nAbdellatif, M.M.; Khalil, I.; Khalil, M.A. Sertaconazole nitrate loaded nanovesicular systems for targeting skin fungal infection:\nIn-vitro, ex-vivo and in-vivo evaluation. Int. J. Pharm. 2017, 527, 1–11. [CrossRef] [PubMed]\n65.\nGonzález-Rodríguez, M.; Arroyo, C.; Cózar-Bernal, M.; Gonzalez-R, P.L.; León, J.; Calle, M.; Canca, D.; Rabasco, A. Deformability\nproperties of timolol-loaded transfersomes based on the extrusion mechanism. Statistical optimization of the process. Drug Dev.\nInd. Pharm. 2016, 42, 1683–1694. [CrossRef]\n66.",
+      "char_start": 52702,
+      "char_end": 53798,
+      "metadata": {
+        "page_number": 16,
+        "bbox": [
+          35.72,
+          98.39,
+          560.85,
+          498.59
+        ],
+        "is_table": false,
+        "is_caption": false,
+        "is_footnote": false
+      }
+    },
+    {
+      "chunk_id": "dbef37300b8b190ab4163db387afa9b0c09fde0b4084796c1a52e61204bd27fa",
+      "doi": "10.3390/pharmaceutics14030563",
+      "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
+      "section_title": "References",
+      "text": "El Zaafarany, G.M.; Awad, G.A.S.; Holayel, S.M.; Mortada, N.D. Role of edge activators and surface charge in developing\nultradeformable vesicles with enhanced skin delivery. Int. J. Pharm. 2010, 397, 164–172. [CrossRef]\n67.\nTaveira, S.F.; Nomizo, A.; Lopez, R.F. Effect of the iontophoresis of a chitosan gel on doxorubicin skin penetration and cytotoxicity.\nJ. Control. Release 2009, 134, 35–40. [CrossRef]\n68.\nSmith, J.; Wood, E.; Dornish, M. Effect of Chitosan on Epithelial Cell Tight Junctions. Pharm. Res. 2004, 21, 43–49. [CrossRef]\n69.\nElkomy, M.H.; Elmowafy, M.; Shalaby, K.; Azmy, A.F.; Ahmad, N.; Zafar, A.; Eid, H.M. Development and machine-learning\noptimization of mucoadhesive nanostructured lipid carriers loaded with ﬂuconazole for treatment of oral candidiasis. Drug Dev.\nInd. Pharm. 2021, 47, 246–258. [CrossRef]\n70.\nO’Brien, R.W. Electroacoustic studies of moderately concentrated colloidal suspensions. Faraday Dis. Chem. Soc. 1990, 90, 301–312.\n[CrossRef]\n71.\nZubairu, Y.; Negi, L.M.; Iqbal, Z.; Talegaonkar, S. Design and development of novel bioadhesive niosomal formulation for the",
+      "char_start": 53799,
+      "char_end": 54904,
+      "metadata": {
+        "page_number": 16,
+        "bbox": [
+          35.72,
+          98.39,
+          560.85,
+          498.59
+        ],
+        "is_table": false,
+        "is_caption": false,
+        "is_footnote": false
+      }
+    },
+    {
+      "chunk_id": "9261f2a440d4b99707cb01f107729f72df49a9576ba471fb1b8bdee7168bbced",
+      "doi": "10.3390/pharmaceutics14030563",
+      "title": "Surface-Modified Bilosomes Nanogel Bearing a Natural Plant Alkaloid for Safe Management of Rheumatoid Arthritis Inflammation",
+      "section_title": "References",
+      "text": "transcorneal delivery of anti-infective agent: In-vitro and ex-vivo investigations. Asian J. Pharm. Sci. 2015, 10, 322–330. [CrossRef]\n72.\nMoghimipour, E.; Ameri, A.; Handali, S. Absorption-Enhancing Effects of Bile Salts. Molecules 2015, 20, 14451–14473. [CrossRef]",
+      "char_start": 54905,
       "char_end": 55171,
       "metadata": {
         "page_number": 16,

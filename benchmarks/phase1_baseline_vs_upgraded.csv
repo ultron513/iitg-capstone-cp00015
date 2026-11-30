@@ -1,0 +1,3 @@
+system,total_chunks,span_accuracy_pct,avg_chunk_chars,short_fragment_rate_pct,body_section_fallback_pct,oversized_gt1200_count,total_runtime_ms
+Baseline v0 (Raw PyMuPDF Blocks),700,100.0,257.5,6.86,92.29,30,521.0
+Upgraded Track A1 (Section-Aware Column Parser),354,100.0,500.3,4.52,8.76,0,32017.4

@@ -1,0 +1,5 @@
+filename,doi,pmcid,file_sha256,pages,baseline_blocks,upgraded_chunks,span_accuracy_pct,avg_chunk_chars,max_chunk_chars,short_fragments_lt15,body_section_fallback_pct,table_chunks,caption_chunks,footnote_chunks,parse_time_ms
+pilot_paper_1.pdf,10.1371/journal.pone.0145539,4696817,c511952837b4c70fad40ff56b3c0ecff403ed11716ddce279d0fdd6befc6ea27,17,334,91,100.0,499.4,1197,5,4.4,19,5,0,11857.1
+pilot_paper_2.pdf,10.3390/ijms17040498,4848954,b596ad815b5f81b4b1976b234b3bc7a1a68cb88afb2aa2b272832d1e4a079891,14,105,88,100.0,518.0,1200,4,14.77,1,8,3,6024.9
+pilot_paper_3.pdf,10.3892/mmr.2014.2070,,0a7a37272c7f4a1c6137c740a34d9edd3c2b53bca49513ab9b7389feb8f5f608,7,77,56,100.0,563.6,1198,1,12.5,10,6,2,3934.0
+pilot_paper_4.pdf,10.3390/pharmaceutics14030563,8951435,cc48706fce627ecc2900281356055e27b049fcbe610108c6c7b9f4a2dd84162f,16,184,119,100.0,458.0,1199,6,5.88,17,14,11,10201.5

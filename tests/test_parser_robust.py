@@ -148,6 +148,58 @@ class TestPDFParserRobust(unittest.TestCase):
         for c in chunks:
             self.assertEqual(full_text[c["char_start"] : c["char_end"]], c["text"])
 
+    def test_bold_legend_sentence_rejected_as_heading(self):
+        path = self._make_pdf(lambda d: d.new_page().insert_text((50, 72), "Dummy"))
+        with PDFParser(path, "10.1234/legend", "Legend Guard") as parser:
+            self.assertEqual(
+                parser.infer_section(
+                    "The metabolites obtained from curcumin",
+                    font_size=12.5,
+                    is_bold=True,
+                    body_font_size=10.0,
+                    page_num=2,
+                ),
+                "Body Section",
+            )
+            self.assertEqual(
+                parser.infer_section(
+                    "Materials and Methods",
+                    font_size=12.5,
+                    is_bold=True,
+                    body_font_size=10.0,
+                    page_num=2,
+                ),
+                "Materials and Methods",
+            )
+
+    def test_oversized_block_splitting_and_table_grouping(self):
+        def build(doc):
+            p = doc.new_page(width=600, height=800)
+            p.insert_text((50, 60), "References", fontsize=12)
+            # Multi-line oversized block (> 250 chars when max_chunk_chars=200)
+            lines = [f"[{i}] Reference citation curcumin rheumatoid arthritis assay {i}." for i in range(1, 9)]
+            p.insert_text((50, 95), "\n".join(lines), fontsize=9)
+
+            p2 = doc.new_page(width=600, height=800)
+            p2.insert_text((50, 80), "Compound | Dose | Inhibition\nCurcumin | 20 uM | 78%", fontsize=9)
+            p2.insert_text((50, 130), "Triptolide | 10 nM | 91%\nBerberine | 50 uM | 65%", fontsize=9)
+
+        path = self._make_pdf(build)
+        with PDFParser(path, "10.1234/split", "Split & Table Group", max_chunk_chars=200) as parser:
+            full_text = parser.extract_full_text()
+            chunks = parser.parse_chunks()
+
+        ref_chunks = [c for c in chunks if c["metadata"]["page_number"] == 1]
+        self.assertGreater(len(ref_chunks), 1)
+        for c in chunks:
+            self.assertLessEqual(len(c["text"]), 200)
+            self.assertEqual(full_text[c["char_start"] : c["char_end"]], c["text"])
+
+        tbl_chunks = [c for c in chunks if c["metadata"]["page_number"] == 2 and c["metadata"]["is_table"]]
+        self.assertEqual(len(tbl_chunks), 1)
+        self.assertIn("Curcumin", tbl_chunks[0]["text"])
+        self.assertIn("Berberine", tbl_chunks[0]["text"])
+
 
 if __name__ == "__main__":
     unittest.main()

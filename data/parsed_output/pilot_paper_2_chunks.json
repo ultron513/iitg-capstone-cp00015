@@ -2,7 +2,7 @@
   "doi": "10.3390/ijms17040498",
   "title": "Triptolide Modulates TREM-1 Signal Pathway to Inhibit the Inflammatory Response in Rheumatoid Arthritis",
   "file_sha256": "b596ad815b5f81b4b1976b234b3bc7a1a68cb88afb2aa2b272832d1e4a079891",
-  "total_chunks": 89,
+  "total_chunks": 88,
   "chunks": [
     {
       "chunk_id": "4f982890eda171bd5441cb13d4d8e09ad68461a3c790fe4e0956e3d9e6108827",
@@ -68,12 +68,33 @@
       }
     },
     {
-      "chunk_id": "e235151adb3c89050147831b7371896c7300e08eb7a4e7114e906d9b81dc2546",
+      "chunk_id": "1c7e9861ee592a7d6bb6d39bdb0e01108f668e6bdc4537946b1e6d1b081aa163",
       "doi": "10.3390/ijms17040498",
       "title": "Triptolide Modulates TREM-1 Signal Pathway to Inhibit the Inflammatory Response in Rheumatoid Arthritis",
       "section_title": "Body Section",
-      "text": "Abstract: Triptolide (TP), an active component isolated from Tripterygiumwilfordii Hook F, has\ntherapeutic potential against rheumatoid arthritis (RA). However, the underlying molecular\nmechanism has not been fully elucidated. The aim of this study is to investigate the mechanisms\nof TP acting on RA by combining bioinformatics analysis with experiment validation. The human\nprotein targets of TP and the human genes of RA were found in the PubChem database and NCBI,\nrespectively. These two dataset were then imported into Ingenuity Pathway Analysis (IPA) software\nonline, and then the molecular network of TP on RA could be set up and analyzed. After that, both\nin vitro and in vivo experiments were done to further verify the prediction. The results indicated\nthat the main canonical signal pathways of TP protein targets networks were mainly centered\non cytokine and cellular immune signaling, and triggering receptors expressed on myeloid cells\n(TREM)-1 signaling was searched to be the top one shared signaling pathway and involved in\nthe cytokine and cellular immune signaling. Further in vitro experiments indicated that TP not\nonly remarkably lowered the levels of TREM-1 and DNAX-associated protein (DAP)12, but also\nsigniﬁcantly suppressed the activation of janus activating kinase (JAK)2 and signal transducers and\nactivators of transcription (STAT)3. The expression of tumor necrosis factor (TNF)-α, interleukin\n(IL)-1β and IL-6 in lipopolysaccharides (LPS)-stimulated U937 cells also decreased after treatment\nwith TP. Furthermore, TREM-1 knockdown was able to interfere with the inhibition effects of TP on\nthese cytokines production. In vivo experiments showed that TP not only signiﬁcantly inhibited the\nTREM-1 mRNA and DAP12 mRNA expression, and activation of JAK2 and STAT3 in ankle of rats\nwith collagen-induced arthritis (CIA), but also remarkably decreased production of TNF-α, IL-1β\nand IL-6 in serum and joint. These ﬁndings demonstrated that TP could modulate the TREM1 signal\npathway to inhibit the inﬂammatory response in RA.",
+      "text": "Abstract: Triptolide (TP), an active component isolated from Tripterygiumwilfordii Hook F, has\ntherapeutic potential against rheumatoid arthritis (RA). However, the underlying molecular\nmechanism has not been fully elucidated. The aim of this study is to investigate the mechanisms\nof TP acting on RA by combining bioinformatics analysis with experiment validation. The human\nprotein targets of TP and the human genes of RA were found in the PubChem database and NCBI,\nrespectively. These two dataset were then imported into Ingenuity Pathway Analysis (IPA) software\nonline, and then the molecular network of TP on RA could be set up and analyzed. After that, both\nin vitro and in vivo experiments were done to further verify the prediction. The results indicated\nthat the main canonical signal pathways of TP protein targets networks were mainly centered\non cytokine and cellular immune signaling, and triggering receptors expressed on myeloid cells\n(TREM)-1 signaling was searched to be the top one shared signaling pathway and involved in\nthe cytokine and cellular immune signaling. Further in vitro experiments indicated that TP not",
       "char_start": 1379,
+      "char_end": 2515,
+      "metadata": {
+        "page_number": 1,
+        "bbox": [
+          81.79,
+          400.43,
+          519.98,
+          694.33
+        ],
+        "is_table": false,
+        "is_caption": false,
+        "is_footnote": false
+      }
+    },
+    {
+      "chunk_id": "e8ad37baaf736be6415c1e1dffa81ca793db5d82ffd6b00378beaf4f1fb1e57f",
+      "doi": "10.3390/ijms17040498",
+      "title": "Triptolide Modulates TREM-1 Signal Pathway to Inhibit the Inflammatory Response in Rheumatoid Arthritis",
+      "section_title": "Body Section",
+      "text": "only remarkably lowered the levels of TREM-1 and DNAX-associated protein (DAP)12, but also\nsigniﬁcantly suppressed the activation of janus activating kinase (JAK)2 and signal transducers and\nactivators of transcription (STAT)3. The expression of tumor necrosis factor (TNF)-α, interleukin\n(IL)-1β and IL-6 in lipopolysaccharides (LPS)-stimulated U937 cells also decreased after treatment\nwith TP. Furthermore, TREM-1 knockdown was able to interfere with the inhibition effects of TP on\nthese cytokines production. In vivo experiments showed that TP not only signiﬁcantly inhibited the\nTREM-1 mRNA and DAP12 mRNA expression, and activation of JAK2 and STAT3 in ankle of rats\nwith collagen-induced arthritis (CIA), but also remarkably decreased production of TNF-α, IL-1β\nand IL-6 in serum and joint. These ﬁndings demonstrated that TP could modulate the TREM1 signal\npathway to inhibit the inﬂammatory response in RA.",
+      "char_start": 2516,
       "char_end": 3432,
       "metadata": {
         "page_number": 1,
@@ -173,12 +194,33 @@
       }
     },
     {
-      "chunk_id": "722a6e7d0edb18797ad0ca46d0dc209ae01f976a11e6f632360e8d9e023ce64d",
+      "chunk_id": "0cd280aee8dd0021ca35c53db99d9b9476927f4ccc8f2fc32d459462b40492b5",
       "doi": "10.3390/ijms17040498",
       "title": "Triptolide Modulates TREM-1 Signal Pathway to Inhibit the Inflammatory Response in Rheumatoid Arthritis",
       "section_title": "Body Section",
-      "text": "Rheumatoid arthritis (RA) is a complicated disease caused by various factors, such as\nenvironmental and genetic factors [1], and is characterized by an overactive immune system and\nsynovial inﬂammation in multiple joints which will ultimately lead to irreversible joint destruction\nand severe disability in the absence of adequate treatment [2]. Proinﬂammatory cytokines and\nchemokines produced by synoviocytes and inﬁltrating immune cells are implicated in the RA disease\npathogenesis [3]. In addition, many cytokines and chemokines are also found in RA patients’ synovial\nﬂuid, such as interleukin (IL)-1α, IL-3, IL-2, IL-4, IL-6, IL-8, IL-17, interferon (IFN) γ, tumor necrosis\nfactor (TNF) β, transforming growth factor (TGF) β, granulocyte-macrophage colony-stimulating\nfactor (GM-CSF) and macrophage inﬂammatory protein-3α (MIP-3α) (CCL20) [3,4]. These cytokines\nand chemokines are able to activate nuclear factor-κB (NF-κB), boost cyclo-oxygenase-2 (COX-2)\nproduction , induce nitric oxide synthase (iNOS), synthesis of prostaglandin E2 (PGE2) and nitric oxide\n(NO), which result in the inﬂammation in synovial accompanied by arthrosis, swelling, hyperplasia,\nangiogenesis, bone destruction, and ﬁnally arthritic decay [5–7]. Meanwhile, massive generation\nand integration of genomic, proteomic, signaling, and metabolomic data suggest that RA genes\nvary in its expression patterns [8]. These evidences implicate that RA is even more complex than\ninitially predicted.",
+      "text": "Rheumatoid arthritis (RA) is a complicated disease caused by various factors, such as\nenvironmental and genetic factors [1], and is characterized by an overactive immune system and\nsynovial inﬂammation in multiple joints which will ultimately lead to irreversible joint destruction\nand severe disability in the absence of adequate treatment [2]. Proinﬂammatory cytokines and\nchemokines produced by synoviocytes and inﬁltrating immune cells are implicated in the RA disease\npathogenesis [3]. In addition, many cytokines and chemokines are also found in RA patients’ synovial\nﬂuid, such as interleukin (IL)-1α, IL-3, IL-2, IL-4, IL-6, IL-8, IL-17, interferon (IFN) γ, tumor necrosis\nfactor (TNF) β, transforming growth factor (TGF) β, granulocyte-macrophage colony-stimulating\nfactor (GM-CSF) and macrophage inﬂammatory protein-3α (MIP-3α) (CCL20) [3,4]. These cytokines\nand chemokines are able to activate nuclear factor-κB (NF-κB), boost cyclo-oxygenase-2 (COX-2)\nproduction , induce nitric oxide synthase (iNOS), synthesis of prostaglandin E2 (PGE2) and nitric oxide\n(NO), which result in the inﬂammation in synovial accompanied by arthrosis, swelling, hyperplasia,",
       "char_start": 3652,
+      "char_end": 4818,
+      "metadata": {
+        "page_number": 2,
+        "bbox": [
+          76.21,
+          110.12,
+          519.99,
+          322.79
+        ],
+        "is_table": false,
+        "is_caption": false,
+        "is_footnote": false
+      }
+    },
+    {
+      "chunk_id": "8327f2f4c9c17726b2fe9398a9b0a82ff2d46361931681eb56fe35bff0921f7a",
+      "doi": "10.3390/ijms17040498",
+      "title": "Triptolide Modulates TREM-1 Signal Pathway to Inhibit the Inflammatory Response in Rheumatoid Arthritis",
+      "section_title": "Body Section",
+      "text": "angiogenesis, bone destruction, and ﬁnally arthritic decay [5–7]. Meanwhile, massive generation\nand integration of genomic, proteomic, signaling, and metabolomic data suggest that RA genes\nvary in its expression patterns [8]. These evidences implicate that RA is even more complex than\ninitially predicted.",
+      "char_start": 4819,
       "char_end": 5125,
       "metadata": {
         "page_number": 2,
@@ -299,27 +341,6 @@
       }
     },
     {
-      "chunk_id": "9e01b3775a6d2318392c11044de99783294f55597b506391b5ce7a74d20c1a1e",
-      "doi": "10.3390/ijms17040498",
-      "title": "Triptolide Modulates TREM-1 Signal Pathway to Inhibit the Inflammatory Response in Rheumatoid Arthritis",
-      "section_title": "2.1. Results",
-      "text": "2 of 14",
-      "char_start": 6920,
-      "char_end": 6927,
-      "metadata": {
-        "page_number": 2,
-        "bbox": [
-          493.8,
-          57.26,
-          516.75,
-          65.23
-        ],
-        "is_table": false,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
       "chunk_id": "ca4b8db697c1021df420ec4827dc9ba18394671c6a9922ae253afab889cd8c79",
       "doi": "10.3390/ijms17040498",
       "title": "Triptolide Modulates TREM-1 Signal Pathway to Inhibit the Inflammatory Response in Rheumatoid Arthritis",
@@ -334,27 +355,6 @@
           625.64,
           520.49,
           760.92
-        ],
-        "is_table": false,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "cc7e7c79018734d3b683c1249b8fef19690248b5ea7b4be8e12dec073ed0417e",
-      "doi": "10.3390/ijms17040498",
-      "title": "Triptolide Modulates TREM-1 Signal Pathway to Inhibit the Inflammatory Response in Rheumatoid Arthritis",
-      "section_title": "2.1. Results",
-      "text": "3 of 14",
-      "char_start": 7915,
-      "char_end": 7922,
-      "metadata": {
-        "page_number": 3,
-        "bbox": [
-          493.8,
-          57.26,
-          516.75,
-          65.23
         ],
         "is_table": false,
         "is_caption": false,
@@ -400,27 +400,6 @@
         ],
         "is_table": false,
         "is_caption": true,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "58e88ce436ff3a4b52a1da4361dd3dd4258639a45bfc05427585610e485cdee4",
-      "doi": "10.3390/ijms17040498",
-      "title": "Triptolide Modulates TREM-1 Signal Pathway to Inhibit the Inflammatory Response in Rheumatoid Arthritis",
-      "section_title": "2.1. Results",
-      "text": "4 of 14",
-      "char_start": 9499,
-      "char_end": 9506,
-      "metadata": {
-        "page_number": 4,
-        "bbox": [
-          493.8,
-          57.26,
-          516.75,
-          65.23
-        ],
-        "is_table": false,
-        "is_caption": false,
         "is_footnote": false
       }
     },
@@ -509,27 +488,6 @@
       }
     },
     {
-      "chunk_id": "08260352213eb9111f420e7bb45f1c5ad1f97e91f21c4ccbe442d6c5eb7ba981",
-      "doi": "10.3390/ijms17040498",
-      "title": "Triptolide Modulates TREM-1 Signal Pathway to Inhibit the Inflammatory Response in Rheumatoid Arthritis",
-      "section_title": "2.1. Results",
-      "text": "5 of 14",
-      "char_start": 11832,
-      "char_end": 11839,
-      "metadata": {
-        "page_number": 5,
-        "bbox": [
-          493.8,
-          57.26,
-          516.75,
-          65.23
-        ],
-        "is_table": false,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
       "chunk_id": "e594803c6044cd74041b4db5ddc92a26b6b6d3fe893274629006ec93cf43afbe",
       "doi": "10.3390/ijms17040498",
       "title": "Triptolide Modulates TREM-1 Signal Pathway to Inhibit the Inflammatory Response in Rheumatoid Arthritis",
@@ -614,27 +572,6 @@
       }
     },
     {
-      "chunk_id": "e1f8f0544d5a2ea37089f3c98575da4017de3ecee72396202942792b17dd6e88",
-      "doi": "10.3390/ijms17040498",
-      "title": "Triptolide Modulates TREM-1 Signal Pathway to Inhibit the Inflammatory Response in Rheumatoid Arthritis",
-      "section_title": "2.1.4. TP Alleviated the Severity of Arthritis",
-      "text": "6 of 14",
-      "char_start": 14400,
-      "char_end": 14407,
-      "metadata": {
-        "page_number": 6,
-        "bbox": [
-          493.8,
-          57.26,
-          516.75,
-          65.23
-        ],
-        "is_table": false,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
       "chunk_id": "835d80c7c1772b46fadb337a62ba4a06f7e290e77b355d8137de7dfa125a1de7",
       "doi": "10.3390/ijms17040498",
       "title": "Triptolide Modulates TREM-1 Signal Pathway to Inhibit the Inflammatory Response in Rheumatoid Arthritis",
@@ -691,27 +628,6 @@
           681.66,
           497.66,
           767.64
-        ],
-        "is_table": false,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "6e1ea07a474c5d8e108b199f5e8cb5c03824c550c6154e946ed1584705a62d1a",
-      "doi": "10.3390/ijms17040498",
-      "title": "Triptolide Modulates TREM-1 Signal Pathway to Inhibit the Inflammatory Response in Rheumatoid Arthritis",
-      "section_title": "2.1.4. TP Alleviated the Severity of Arthritis",
-      "text": "7 of 14",
-      "char_start": 15903,
-      "char_end": 15910,
-      "metadata": {
-        "page_number": 7,
-        "bbox": [
-          493.8,
-          57.26,
-          516.75,
-          65.23
         ],
         "is_table": false,
         "is_caption": false,
@@ -824,20 +740,20 @@
       }
     },
     {
-      "chunk_id": "4fc6662e3cad799dc7b19a5c890075311a4d6e859c10dca4eaf73d7f440936fa",
+      "chunk_id": "8ca47aecbb5bda0cd1ee0a5c50ae3b4013e79db3521d017331144f8f63154b41",
       "doi": "10.3390/ijms17040498",
       "title": "Triptolide Modulates TREM-1 Signal Pathway to Inhibit the Inflammatory Response in Rheumatoid Arthritis",
       "section_title": "2.2. Discussion",
-      "text": "8 of 14",
-      "char_start": 17824,
-      "char_end": 17831,
+      "text": "TP was reported to have the effects of immunosuppression, cartilage protection and\nanti-inﬂammation in vivo [14–17]. Previous studies implicated that the anti-inﬂammatory effects\nof TP were achieved through inhibiting the production of NO and the expression of iNOS by blocking\nNF-κB activation [18,19], inhibiting the lymphocytes proliferation [20], down-regulating the production\nof COX-2 and PGE2 induced by TNF-α through suppressing NF-κB and MAP kinases activation [21].\nIn addition, other study showed that TP have the effect of regulating inﬂammatory reactions mediated\nby Toll like receptor (TLR) and could decrease the dangerous of chronic diseases, which were correlated\nwith the exaggerated activation of TLR [22]. However, the progress of the disease is complicated, and\nmore mechanisms should be fully elucidated. Bioinformatics methods could provide important tools\nfor biological relevant processes in organic life. Therefore, we hope to investigate the mechanisms of TP\nacting on RA by bioinformatics technology as integrating network analysis. In the present study, our\nbioinformatics analysis found that GM-CSF signal pathway, IL-15 signal pathway, IL-15 production,",
+      "char_start": 17832,
+      "char_end": 19016,
       "metadata": {
         "page_number": 8,
         "bbox": [
-          493.8,
-          57.26,
-          516.75,
-          65.23
+          76.12,
+          110.12,
+          520.48,
+          309.28
         ],
         "is_table": false,
         "is_caption": false,
@@ -845,12 +761,12 @@
       }
     },
     {
-      "chunk_id": "34b91a75701698a0db6845e99c91c92cc6c56feaeaa8cb0a4ef8ed44f2262a72",
+      "chunk_id": "13a4361bdcd58aec5e57813f69b2a422eee5246e5025a0a4a824c9f7735c566b",
       "doi": "10.3390/ijms17040498",
       "title": "Triptolide Modulates TREM-1 Signal Pathway to Inhibit the Inflammatory Response in Rheumatoid Arthritis",
       "section_title": "2.2. Discussion",
-      "text": "TP was reported to have the effects of immunosuppression, cartilage protection and\nanti-inﬂammation in vivo [14–17]. Previous studies implicated that the anti-inﬂammatory effects\nof TP were achieved through inhibiting the production of NO and the expression of iNOS by blocking\nNF-κB activation [18,19], inhibiting the lymphocytes proliferation [20], down-regulating the production\nof COX-2 and PGE2 induced by TNF-α through suppressing NF-κB and MAP kinases activation [21].\nIn addition, other study showed that TP have the effect of regulating inﬂammatory reactions mediated\nby Toll like receptor (TLR) and could decrease the dangerous of chronic diseases, which were correlated\nwith the exaggerated activation of TLR [22]. However, the progress of the disease is complicated, and\nmore mechanisms should be fully elucidated. Bioinformatics methods could provide important tools\nfor biological relevant processes in organic life. Therefore, we hope to investigate the mechanisms of TP\nacting on RA by bioinformatics technology as integrating network analysis. In the present study, our\nbioinformatics analysis found that GM-CSF signal pathway, IL-15 signal pathway, IL-15 production,\nInterferon signaling were related to RA, which were consistent with previous studies [23–25]. Further\nanalysis indicated that TREM-1 signal pathway was measured to be the top one shared signaling\npathway and involved in the signaling pathway of cytokine and cellular immune in RA.",
-      "char_start": 17832,
+      "text": "Interferon signaling were related to RA, which were consistent with previous studies [23–25]. Further\nanalysis indicated that TREM-1 signal pathway was measured to be the top one shared signaling\npathway and involved in the signaling pathway of cytokine and cellular immune in RA.",
+      "char_start": 19017,
       "char_end": 19297,
       "metadata": {
         "page_number": 8,
@@ -866,12 +782,54 @@
       }
     },
     {
-      "chunk_id": "ddd5be8885271fac3c328fb7301295ac32daf1d8a6bd94744f5f6ca4014fdd5b",
+      "chunk_id": "ef2c2e75a4c45653e33ec27d1bbcf576a8df9aeb34ef98d6e4d5eac79162dbb1",
       "doi": "10.3390/ijms17040498",
       "title": "Triptolide Modulates TREM-1 Signal Pathway to Inhibit the Inflammatory Response in Rheumatoid Arthritis",
       "section_title": "2.2. Discussion",
-      "text": "As a member of the Ig superfamily, TREM-1 is expressed mainly on the surface of granulocytes and\na subset of monocytes and neutrophils [26,27]. Although the natural ligand of TREM-1 is unknown,\nactivation of TREM-1 using an agonistic antibody leads to activation of a cascade of intracellular\nevents which result in inﬂammatory effects, such as neutrophils degranulation, phagocytosis, and\nthe proinﬂammatory chemokines production including monocyte chemoattractant protein (MCP)-1,\nMCP-3, IL-8, and MIP-1α [28–30]. Furthermore, previous study has also indicated that RA patients\nhad higher sTREM-1 levels in plasma than healthy controls, and sTREM-1 levels in RA patients plasma\nwere associated with the measures of disease activity, suggesting that sTREM-1 in plasma could have\nan important role in the inﬂammatory progression [31]. Here, we showed that LPS increased the\nmRNA and protein levels of TREM-1 and subsequently, the inﬂammation framework of U937 cells.\nWhereas, TP could remarkably inhibit the production of TREM-1 and sTREM-1 in LPS stimulated\nU937 cells. We also learned that the expression of TREM-1 could be activated by TLR through LPS,\nwhich made TREM-1 and TLR pathways to correlate with each other and leaded to the production\nof proinﬂammatory cytokines via NF-κB pathway [31,32]. Therefore, we assumed that one of the\nregulation effects of TP on TREM-1 might be through cutting off the relationship between TREM-1 and\nTLRs, which subsequently led to the reduction of proinﬂammatory cytokines. However, more detailed\nresearches are necessary to prove this hypothesis. In addition, previous studies demonstrated that the\nlevel of TREM-1 in the synovium and sTREM-1 in synovial ﬂuid (SF) of RA patients were increased\nand induced the proinﬂammatory cytokines expression [33,34], which demonstrated that the presence\nof high levels of TREM-1 and sTREM-1 in synovium and SF of RA patients might have an vital effect in\nthe development or maintenance in RA process, or both. Our experimental validation in vivo indicated\nthat TREM-1 levels in serum and ankle joints of CIA rats were increased, and TP markedly decreased\nthe expression of TREM-1 mRNA and TREM-1 protein. In addition, both TREM-1 knockdown and TP\ninhibit the production of TNF-α, IL-1β and IL-6 compared with LPS group. In addition, the effects of\nTP on these cytokines were retained after TREM-1 knockdown, but there were no signiﬁcant differences\nbetween cells transfected with TREM-1 siRNA and cells which were transfected with TREM-1 siRNA\nand treated with TP.",
+      "text": "As a member of the Ig superfamily, TREM-1 is expressed mainly on the surface of granulocytes and\na subset of monocytes and neutrophils [26,27]. Although the natural ligand of TREM-1 is unknown,\nactivation of TREM-1 using an agonistic antibody leads to activation of a cascade of intracellular\nevents which result in inﬂammatory effects, such as neutrophils degranulation, phagocytosis, and\nthe proinﬂammatory chemokines production including monocyte chemoattractant protein (MCP)-1,\nMCP-3, IL-8, and MIP-1α [28–30]. Furthermore, previous study has also indicated that RA patients\nhad higher sTREM-1 levels in plasma than healthy controls, and sTREM-1 levels in RA patients plasma\nwere associated with the measures of disease activity, suggesting that sTREM-1 in plasma could have\nan important role in the inﬂammatory progression [31]. Here, we showed that LPS increased the\nmRNA and protein levels of TREM-1 and subsequently, the inﬂammation framework of U937 cells.\nWhereas, TP could remarkably inhibit the production of TREM-1 and sTREM-1 in LPS stimulated\nU937 cells. We also learned that the expression of TREM-1 could be activated by TLR through LPS,",
       "char_start": 19298,
+      "char_end": 20453,
+      "metadata": {
+        "page_number": 8,
+        "bbox": [
+          76.04,
+          312.9,
+          520.49,
+          674.04
+        ],
+        "is_table": false,
+        "is_caption": false,
+        "is_footnote": false
+      }
+    },
+    {
+      "chunk_id": "0c368dd857214c3b0d8cec63a4d4e1d6c8e9f6671200f2a5b7b95d90590096bb",
+      "doi": "10.3390/ijms17040498",
+      "title": "Triptolide Modulates TREM-1 Signal Pathway to Inhibit the Inflammatory Response in Rheumatoid Arthritis",
+      "section_title": "2.2. Discussion",
+      "text": "which made TREM-1 and TLR pathways to correlate with each other and leaded to the production\nof proinﬂammatory cytokines via NF-κB pathway [31,32]. Therefore, we assumed that one of the\nregulation effects of TP on TREM-1 might be through cutting off the relationship between TREM-1 and\nTLRs, which subsequently led to the reduction of proinﬂammatory cytokines. However, more detailed\nresearches are necessary to prove this hypothesis. In addition, previous studies demonstrated that the\nlevel of TREM-1 in the synovium and sTREM-1 in synovial ﬂuid (SF) of RA patients were increased\nand induced the proinﬂammatory cytokines expression [33,34], which demonstrated that the presence\nof high levels of TREM-1 and sTREM-1 in synovium and SF of RA patients might have an vital effect in\nthe development or maintenance in RA process, or both. Our experimental validation in vivo indicated\nthat TREM-1 levels in serum and ankle joints of CIA rats were increased, and TP markedly decreased\nthe expression of TREM-1 mRNA and TREM-1 protein. In addition, both TREM-1 knockdown and TP\ninhibit the production of TNF-α, IL-1β and IL-6 compared with LPS group. In addition, the effects of",
+      "char_start": 20454,
+      "char_end": 21628,
+      "metadata": {
+        "page_number": 8,
+        "bbox": [
+          76.04,
+          312.9,
+          520.49,
+          674.04
+        ],
+        "is_table": false,
+        "is_caption": false,
+        "is_footnote": false
+      }
+    },
+    {
+      "chunk_id": "df4319e7ef810a0c4c2497a0991f7e4704832dd13fa7915f3ecb1a8ee8cb1619",
+      "doi": "10.3390/ijms17040498",
+      "title": "Triptolide Modulates TREM-1 Signal Pathway to Inhibit the Inflammatory Response in Rheumatoid Arthritis",
+      "section_title": "2.2. Discussion",
+      "text": "TP on these cytokines were retained after TREM-1 knockdown, but there were no signiﬁcant differences\nbetween cells transfected with TREM-1 siRNA and cells which were transfected with TREM-1 siRNA\nand treated with TP.",
+      "char_start": 21629,
       "char_end": 21845,
       "metadata": {
         "page_number": 8,
@@ -1048,27 +1006,6 @@
           681.68,
           174.83,
           691.64
-        ],
-        "is_table": false,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "51273cca45a420d0777f8bdd56369963efcfad2915a537a1f5b8931c3b54a757",
-      "doi": "10.3390/ijms17040498",
-      "title": "Triptolide Modulates TREM-1 Signal Pathway to Inhibit the Inflammatory Response in Rheumatoid Arthritis",
-      "section_title": "3.3. Cell Viability Assay",
-      "text": "9 of 14",
-      "char_start": 25820,
-      "char_end": 25827,
-      "metadata": {
-        "page_number": 9,
-        "bbox": [
-          493.8,
-          57.26,
-          516.75,
-          65.23
         ],
         "is_table": false,
         "is_caption": false,
@@ -1286,27 +1223,6 @@
       }
     },
     {
-      "chunk_id": "ef69f24c1f2af8107201655dcacba2f0f0a20c716aed1a5e5ba22f5b284225b7",
-      "doi": "10.3390/ijms17040498",
-      "title": "Triptolide Modulates TREM-1 Signal Pathway to Inhibit the Inflammatory Response in Rheumatoid Arthritis",
-      "section_title": "3.6.3. Treatment",
-      "text": "10 of 14",
-      "char_start": 29584,
-      "char_end": 29592,
-      "metadata": {
-        "page_number": 10,
-        "bbox": [
-          489.82,
-          57.26,
-          516.75,
-          65.23
-        ],
-        "is_table": false,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
       "chunk_id": "c38739386c152a9d0a2db5531c332e300b4845c92eedce9e1a2ae3b6520b40e1",
       "doi": "10.3390/ijms17040498",
       "title": "Triptolide Modulates TREM-1 Signal Pathway to Inhibit the Inflammatory Response in Rheumatoid Arthritis",
@@ -1370,12 +1286,33 @@
       }
     },
     {
-      "chunk_id": "1f4759fa07ece744cf33e90978f4ba09cf5a0faeb4f2312828a1b9982dd5fcb9",
+      "chunk_id": "196f51621fabeebbc376b2b7a0c06a535ec967cd8cc31499508c2cccccf37f99",
       "doi": "10.3390/ijms17040498",
       "title": "Triptolide Modulates TREM-1 Signal Pathway to Inhibit the Inflammatory Response in Rheumatoid Arthritis",
       "section_title": "3.6.3. Treatment",
-      "text": "The RNA isolation and real-time PCR assay were conducted following the previous study\nprotocol [41]. Brieﬂy, ankles tissue and cells were homogenized and TRIzol reagent (Invitrogen,\nCarlsbad, CA, USA) was used for extracting total RNA according to the manufacturer’s protocol.\nFirst-strand complementary (cDNA) synthesis was performed using each sample containing 1µg of\nthe total RNA with the QuantiTect Reverse Transcription Kit (QIAGEN K.K., Tokyo, Japan). The\nspeciﬁc transcripts were optimized by quantitative real-time PCR with QuantiTect SYBR Green PCR\nKit (QIAGEN K.K.) and ABI 7500 real-time PCR system (Applied Biosystems, Foster, CA, USA) were\nused to analyze results. Gene-speciﬁc primers used were as follows: TREM-1 (AAGGCTTGGCAGA\nGGCTATCA as forward and TAGGGTCATCTTTCAGGGTGTACT as reverse), DAP12 (CTGGTGC\nTTTCTGTTCCTTCCT as forward and ATACTTCTGGCCTCTGACCCTGA as reverse), TNF-α\n(GGGCAGGTCTACTTTGGAGTCATTG as forward and GGGCTCTGAGGAGTAGACGATAAAG as\nreverse), IL-1β (CCCAACTGGTACATCAGCACCTCTC as forward and CTATGTCCCGACCATTG\nCTG as reverse), IL-6 (GATTGTATGAACAGCGATGATGC as forward and AGAAACGGAACTCCA\nGAAGACC as reverse) and GAPDH (TGGAGTCTACTGGCGTCTT as forward and TGTCATATTT\nCTCGTGGTTCA as reverse). Real-time PCR performed as 40 cycles for 15 s at 94 ˝C, 30 s at 55 ˝C,\nand 30 s at 72 ˝C. The date were calculated using the ∆∆Ct algorithm and were normalized to\nGAPDH expression.",
+      "text": "The RNA isolation and real-time PCR assay were conducted following the previous study\nprotocol [41]. Brieﬂy, ankles tissue and cells were homogenized and TRIzol reagent (Invitrogen,\nCarlsbad, CA, USA) was used for extracting total RNA according to the manufacturer’s protocol.\nFirst-strand complementary (cDNA) synthesis was performed using each sample containing 1µg of\nthe total RNA with the QuantiTect Reverse Transcription Kit (QIAGEN K.K., Tokyo, Japan). The\nspeciﬁc transcripts were optimized by quantitative real-time PCR with QuantiTect SYBR Green PCR\nKit (QIAGEN K.K.) and ABI 7500 real-time PCR system (Applied Biosystems, Foster, CA, USA) were\nused to analyze results. Gene-speciﬁc primers used were as follows: TREM-1 (AAGGCTTGGCAGA\nGGCTATCA as forward and TAGGGTCATCTTTCAGGGTGTACT as reverse), DAP12 (CTGGTGC\nTTTCTGTTCCTTCCT as forward and ATACTTCTGGCCTCTGACCCTGA as reverse), TNF-α\n(GGGCAGGTCTACTTTGGAGTCATTG as forward and GGGCTCTGAGGAGTAGACGATAAAG as\nreverse), IL-1β (CCCAACTGGTACATCAGCACCTCTC as forward and CTATGTCCCGACCATTG\nCTG as reverse), IL-6 (GATTGTATGAACAGCGATGATGC as forward and AGAAACGGAACTCCA\nGAAGACC as reverse) and GAPDH (TGGAGTCTACTGGCGTCTT as forward and TGTCATATTT",
       "char_start": 31240,
+      "char_end": 32437,
+      "metadata": {
+        "page_number": 11,
+        "bbox": [
+          76.21,
+          380.84,
+          520.49,
+          607.03
+        ],
+        "is_table": false,
+        "is_caption": false,
+        "is_footnote": false
+      }
+    },
+    {
+      "chunk_id": "7b34e42a9b4069d314492e06d35bde19e58dcd798552082a2b50eff6a0c09db6",
+      "doi": "10.3390/ijms17040498",
+      "title": "Triptolide Modulates TREM-1 Signal Pathway to Inhibit the Inflammatory Response in Rheumatoid Arthritis",
+      "section_title": "3.6.3. Treatment",
+      "text": "CTCGTGGTTCA as reverse). Real-time PCR performed as 40 cycles for 15 s at 94 ˝C, 30 s at 55 ˝C,\nand 30 s at 72 ˝C. The date were calculated using the ∆∆Ct algorithm and were normalized to\nGAPDH expression.",
+      "char_start": 32438,
       "char_end": 32643,
       "metadata": {
         "page_number": 11,
@@ -1468,27 +1405,6 @@
           620.28,
           198.81,
           630.24
-        ],
-        "is_table": false,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
-      "chunk_id": "f8010ae057f8d6b69ae27a5f1d2120b1c1709230586276c8f889dd07f8059288",
-      "doi": "10.3390/ijms17040498",
-      "title": "Triptolide Modulates TREM-1 Signal Pathway to Inhibit the Inflammatory Response in Rheumatoid Arthritis",
-      "section_title": "3.6.7. Western Blot Analysis",
-      "text": "11 of 14",
-      "char_start": 32770,
-      "char_end": 32778,
-      "metadata": {
-        "page_number": 11,
-        "bbox": [
-          489.82,
-          57.26,
-          516.75,
-          65.23
         ],
         "is_table": false,
         "is_caption": false,
@@ -1664,27 +1580,6 @@
       }
     },
     {
-      "chunk_id": "8428567884af2aa613c01b08fa4759eb69511f3cd38636efd6653292929622a7",
-      "doi": "10.3390/ijms17040498",
-      "title": "Triptolide Modulates TREM-1 Signal Pathway to Inhibit the Inflammatory Response in Rheumatoid Arthritis",
-      "section_title": "References",
-      "text": "12 of 14",
-      "char_start": 35909,
-      "char_end": 35917,
-      "metadata": {
-        "page_number": 12,
-        "bbox": [
-          489.82,
-          57.26,
-          516.75,
-          65.23
-        ],
-        "is_table": false,
-        "is_caption": false,
-        "is_footnote": false
-      }
-    },
-    {
       "chunk_id": "d6395612a649249794b50c116696421e348392a3792b7c2f882a768dd145f3e8",
       "doi": "10.3390/ijms17040498",
       "title": "Triptolide Modulates TREM-1 Signal Pathway to Inhibit the Inflammatory Response in Rheumatoid Arthritis",
@@ -1727,20 +1622,20 @@
       }
     },
     {
-      "chunk_id": "4896ea127f312d6950c3b362cbe95b08ac783b46575b26e68e00e90434c9b9d9",
+      "chunk_id": "145352d02f2e02ffefc5ae486d5d7a135891e3621590733b0b1bb7ff0505af2c",
       "doi": "10.3390/ijms17040498",
       "title": "Triptolide Modulates TREM-1 Signal Pathway to Inhibit the Inflammatory Response in Rheumatoid Arthritis",
       "section_title": "References",
-      "text": "13 of 14",
-      "char_start": 37379,
-      "char_end": 37387,
+      "text": "9.\nXiao, C.; Zhou, J.; He, Y.; Jia, H.; Zhao, L.; Zhao, N.; Lu, A. Effects of Triptolide from Radix Tripterygium wilfordii\n(Leigongteng) on cartilage cytokines and transcription factor NF-κB: A study on induced arthritis in rats.\nChin. Med. 2009, 4. [CrossRef] [PubMed]\n10.\nTengchaisri, T.; Chawengkirttikul, R.; Rachaphaew, N.; Reutrakul, V.; Sangsuwan, R.; Sirisinha, S. Antitumor\nactivity of Triptolide against cholangiocarcinoma growth in vitro and in hamsters. Cancer Lett. 1998, 133,\n169–175. [CrossRef]\n11.\nWu, Y.; Cui, J.; Bao, X.; Chan, S.; Young, D.O.; Liu, D.; Shen, P. Triptolide attenuates oxidative stress, NF-κB\nactivation and multiple cytokine gene expression in murine peritoneal macrophage. Int. J. Mol. Med. 2006,\n17, 141–150. [CrossRef] [PubMed]\n12.\nTao, X.; Cush, J.J.; Garret, M.; Lipsky, P.E. A phase I study of ethyl acetate extract of the Chinese antirheumatic\nherb Tripterygium wilfordii Hook F in rheumatoid arthritis. J. Rheumatol. 2001, 28, 2160–2167. [PubMed]\n13.\nCalvano, S.E.; Xiao, W.; Richards, D.R.; Felciano, R.M.; Baker, H.V.; Cho, R.J.; Chen, R.O.; Brownstein, B.H.;",
+      "char_start": 37388,
+      "char_end": 38492,
       "metadata": {
         "page_number": 13,
         "bbox": [
-          489.82,
-          57.26,
-          516.75,
-          65.23
+          76.53,
+          91.33,
+          520.31,
+          423.15
         ],
         "is_table": false,
         "is_caption": false,
@@ -1748,12 +1643,33 @@
       }
     },
     {
-      "chunk_id": "47be586e0c39cf91a641a64c5cfe9f377838bb5ab5b53afc1de74a697966b6c7",
+      "chunk_id": "bfd1fad525e02f7a44acf2974531c722d1a6bde04223b14986d15fee995e074c",
       "doi": "10.3390/ijms17040498",
       "title": "Triptolide Modulates TREM-1 Signal Pathway to Inhibit the Inflammatory Response in Rheumatoid Arthritis",
       "section_title": "References",
-      "text": "9.\nXiao, C.; Zhou, J.; He, Y.; Jia, H.; Zhao, L.; Zhao, N.; Lu, A. Effects of Triptolide from Radix Tripterygium wilfordii\n(Leigongteng) on cartilage cytokines and transcription factor NF-κB: A study on induced arthritis in rats.\nChin. Med. 2009, 4. [CrossRef] [PubMed]\n10.\nTengchaisri, T.; Chawengkirttikul, R.; Rachaphaew, N.; Reutrakul, V.; Sangsuwan, R.; Sirisinha, S. Antitumor\nactivity of Triptolide against cholangiocarcinoma growth in vitro and in hamsters. Cancer Lett. 1998, 133,\n169–175. [CrossRef]\n11.\nWu, Y.; Cui, J.; Bao, X.; Chan, S.; Young, D.O.; Liu, D.; Shen, P. Triptolide attenuates oxidative stress, NF-κB\nactivation and multiple cytokine gene expression in murine peritoneal macrophage. Int. J. Mol. Med. 2006,\n17, 141–150. [CrossRef] [PubMed]\n12.\nTao, X.; Cush, J.J.; Garret, M.; Lipsky, P.E. A phase I study of ethyl acetate extract of the Chinese antirheumatic\nherb Tripterygium wilfordii Hook F in rheumatoid arthritis. J. Rheumatol. 2001, 28, 2160–2167. [PubMed]\n13.\nCalvano, S.E.; Xiao, W.; Richards, D.R.; Felciano, R.M.; Baker, H.V.; Cho, R.J.; Chen, R.O.; Brownstein, B.H.;\nCobb, J.P.; Tschoeke, S.K.; et al. A network-based analysis of systemic inﬂammation in humans. Nature 2005,\n437, 1032–1037. [CrossRef] [PubMed]\n14.\nTao, X.; Davis, L.S.; Lipsky, P.E. Effect of an extract of the Chinese herbal remedy Tripterygium wilfordii Hook\nF on human immune responsiveness. Arthritis Rheum. 1991, 34, 1274–1281. [CrossRef] [PubMed]\n15.\nGu, W.Z.; Brandwein, S.R.; Banerjee, S. Inhibition of type II collagen induced arthritis in mice by an\nimmunosuppressive extract of Tripterygium wilfordii Hook F. J. Rheumatol. 1992, 19, 682–688. [PubMed]\n16.\nKupchan, S.M.; Court, W.A.; Dailey, R.G., Jr.; Gilmore, C.J.; Bryan, R.F. Triptolide and tripdiolide, novel\nantileukemic diterpenoid triepoxides from Tripterygium wilfordii. J. Am. Chem. Soc. 1972, 94, 7194–7195.\n[CrossRef] [PubMed]\n17.\nAsano, K.; Matsuishi, J.; Yu, Y.; Kasahara, T.; Hisamitsu, T. Suppressive effects of Tripterygium wilfordii Hook\nF., a traditional Chinese medicine, on collagen arthritis in mice. Immunopharmacology 1998, 39, 117–126.\n[CrossRef]\n18.\nWang, B.; Ma, L.; Tao, X.; Lipsky, P.E. Triptolide, an active component of the Chinese herbal remedy\nTripterygium wilfordii Hook F, inhibits production of nitric oxide by decreasing inducible nitric oxide synthase",
-      "char_start": 37388,
+      "text": "Cobb, J.P.; Tschoeke, S.K.; et al. A network-based analysis of systemic inﬂammation in humans. Nature 2005,\n437, 1032–1037. [CrossRef] [PubMed]\n14.\nTao, X.; Davis, L.S.; Lipsky, P.E. Effect of an extract of the Chinese herbal remedy Tripterygium wilfordii Hook\nF on human immune responsiveness. Arthritis Rheum. 1991, 34, 1274–1281. [CrossRef] [PubMed]\n15.\nGu, W.Z.; Brandwein, S.R.; Banerjee, S. Inhibition of type II collagen induced arthritis in mice by an\nimmunosuppressive extract of Tripterygium wilfordii Hook F. J. Rheumatol. 1992, 19, 682–688. [PubMed]\n16.\nKupchan, S.M.; Court, W.A.; Dailey, R.G., Jr.; Gilmore, C.J.; Bryan, R.F. Triptolide and tripdiolide, novel\nantileukemic diterpenoid triepoxides from Tripterygium wilfordii. J. Am. Chem. Soc. 1972, 94, 7194–7195.\n[CrossRef] [PubMed]\n17.\nAsano, K.; Matsuishi, J.; Yu, Y.; Kasahara, T.; Hisamitsu, T. Suppressive effects of Tripterygium wilfordii Hook\nF., a traditional Chinese medicine, on collagen arthritis in mice. Immunopharmacology 1998, 39, 117–126.\n[CrossRef]\n18.\nWang, B.; Ma, L.; Tao, X.; Lipsky, P.E. Triptolide, an active component of the Chinese herbal remedy",
+      "char_start": 38493,
+      "char_end": 39629,
+      "metadata": {
+        "page_number": 13,
+        "bbox": [
+          76.53,
+          91.33,
+          520.31,
+          423.15
+        ],
+        "is_table": false,
+        "is_caption": false,
+        "is_footnote": false
+      }
+    },
+    {
+      "chunk_id": "62ca6c28ea9d02539dcea3f2636b742e170342e2749c161d905849c27e5cde7f",
+      "doi": "10.3390/ijms17040498",
+      "title": "Triptolide Modulates TREM-1 Signal Pathway to Inhibit the Inflammatory Response in Rheumatoid Arthritis",
+      "section_title": "References",
+      "text": "Tripterygium wilfordii Hook F, inhibits production of nitric oxide by decreasing inducible nitric oxide synthase",
+      "char_start": 39630,
       "char_end": 39742,
       "metadata": {
         "page_number": 13,
@@ -1769,12 +1685,33 @@
       }
     },
     {
-      "chunk_id": "57e8ea4b064e160840686fb37cee28cc682350c0f3d9db80b265c476f22060ba",
+      "chunk_id": "fe3e345d3ecb2a85f60e785ba33d89869fb4b93179cfcdf38ddd6300d08f86e4",
       "doi": "10.3390/ijms17040498",
       "title": "Triptolide Modulates TREM-1 Signal Pathway to Inhibit the Inflammatory Response in Rheumatoid Arthritis",
       "section_title": "References",
-      "text": "gene transcription. Arthritis Rheum. 2004, 50, 2995–2303. [CrossRef] [PubMed]\n19.\nShao, X.T.; Feng, L.; Yao, H.P.; Sun, W.J.; Zhang, L.H. Effect of Triptolide on TNFα-induced activation of\nNF-κB and expression of COX-2 and iNOS in human rheumatoid arthritis synovial ﬁbroblasts. Zhejiang Da\nXue Xue Bao. Yi Xue Ban = J. Zhejiang Univ. Med. Sci. 2004, 33, 160–165.\n20.\nZhang, N.; Xu, Y.J.; Zhang, Z.X. Regulatory function of nuclear factor κ B on lymphocyte proliferation and\napoptosis in bronchial asthmatic rats and effect of Triptolide on the regulation. Zhongguo Zhong Xi Yi Jie He\nZa Zhi Chin. 2004, 24, 435–438.\n21.\nGeng, Y.; Fang, M.; Wang, J.; Yu, H.; Hu, Z.; Yew, D.T.; Chen, W. Triptolide down-regulates COX-2 expression\nand PGE2 release by suppressing the activity of NF-κB and MAP kinases in lipopolysaccharide-treated PC12\ncells. Phytother. Res. PTR 2012, 26, 337–343. [CrossRef] [PubMed]\n22.\nPremkumar, V.; Dey, M.; Dorn, R.; Raskin, I. MyD88-dependent and independent pathways of Toll-like\nreceptors are engaged in biological activity of Triptolide in ligand-stimulated macrophages. BMC Chem. Biol.\n2010, 10. [CrossRef] [PubMed]\n23.\nOrnatowska, M.; Azim, A.C.; Wang, X.; Christman, J.W.; Xiao, L.; Joo, M.; Sadikot, R.T. Functional genomics\nof silencing TREM-1 on TLR4 signaling in macrophages. Am. J. Physiol. Lung Cell. Mol. Physiol. 2007, 293,\nL1377–L1384. [CrossRef] [PubMed]\n24.\nRückert, R.; Brandt, K.; Ernst, M.; Marienfeld, K.; Csernok, E.; Metzler, C.; Budagian, V.; Bulanova, E.;\nPaus, R.; Bulfone-Paus, S. Interleukin-15 stimulates macrophages to activate CD4+ T cells: A role in the\npathogenesis of rheumatoid arthritis? Immunology 2009, 126, 63–73. [CrossRef] [PubMed]\n25.\nZhao, R.; Chen, N.N.; Zhou, X.W.; Miao, P.; Hu, C.Y.; Qian, L.; Yu, Q.W.; Zhang, J.Y.; Nie, H.; Chen, X.; et al.\nExogenous IFN-β regulates the RANKL-c-Fos-IFN-β signaling pathway in the collagen antibody-induced\narthritis model. J. Transl. Med. 2014, 12. [CrossRef] [PubMed]\n26.\nArts, R.J.; Joosten, L.A.; van der Meer, J.W.; Netea, M.G. TREM-1: Intracellular signaling pathways and\ninteraction with pattern recognition receptors. J. Leukoc. Biol. 2013, 93, 209–215. [CrossRef] [PubMed]\n27.\nTessarz, A.S.; Cerwenka, A. The TREM-1/DAP12 pathway. Immunol. Lett. 2008, 116, 111–116. [CrossRef]\n[PubMed]",
+      "text": "gene transcription. Arthritis Rheum. 2004, 50, 2995–2303. [CrossRef] [PubMed]\n19.\nShao, X.T.; Feng, L.; Yao, H.P.; Sun, W.J.; Zhang, L.H. Effect of Triptolide on TNFα-induced activation of\nNF-κB and expression of COX-2 and iNOS in human rheumatoid arthritis synovial ﬁbroblasts. Zhejiang Da\nXue Xue Bao. Yi Xue Ban = J. Zhejiang Univ. Med. Sci. 2004, 33, 160–165.\n20.\nZhang, N.; Xu, Y.J.; Zhang, Z.X. Regulatory function of nuclear factor κ B on lymphocyte proliferation and\napoptosis in bronchial asthmatic rats and effect of Triptolide on the regulation. Zhongguo Zhong Xi Yi Jie He\nZa Zhi Chin. 2004, 24, 435–438.\n21.\nGeng, Y.; Fang, M.; Wang, J.; Yu, H.; Hu, Z.; Yew, D.T.; Chen, W. Triptolide down-regulates COX-2 expression\nand PGE2 release by suppressing the activity of NF-κB and MAP kinases in lipopolysaccharide-treated PC12\ncells. Phytother. Res. PTR 2012, 26, 337–343. [CrossRef] [PubMed]\n22.\nPremkumar, V.; Dey, M.; Dorn, R.; Raskin, I. MyD88-dependent and independent pathways of Toll-like\nreceptors are engaged in biological activity of Triptolide in ligand-stimulated macrophages. BMC Chem. Biol.\n2010, 10. [CrossRef] [PubMed]\n23.",
       "char_start": 39743,
+      "char_end": 40889,
+      "metadata": {
+        "page_number": 13,
+        "bbox": [
+          76.53,
+          426.96,
+          520.31,
+          758.87
+        ],
+        "is_table": false,
+        "is_caption": false,
+        "is_footnote": false
+      }
+    },
+    {
+      "chunk_id": "7b1eff1fa24eb983e0058fca0de81e9a3a4a13c254bb23a56140b3085ebd6d35",
+      "doi": "10.3390/ijms17040498",
+      "title": "Triptolide Modulates TREM-1 Signal Pathway to Inhibit the Inflammatory Response in Rheumatoid Arthritis",
+      "section_title": "References",
+      "text": "Ornatowska, M.; Azim, A.C.; Wang, X.; Christman, J.W.; Xiao, L.; Joo, M.; Sadikot, R.T. Functional genomics\nof silencing TREM-1 on TLR4 signaling in macrophages. Am. J. Physiol. Lung Cell. Mol. Physiol. 2007, 293,\nL1377–L1384. [CrossRef] [PubMed]\n24.\nRückert, R.; Brandt, K.; Ernst, M.; Marienfeld, K.; Csernok, E.; Metzler, C.; Budagian, V.; Bulanova, E.;\nPaus, R.; Bulfone-Paus, S. Interleukin-15 stimulates macrophages to activate CD4+ T cells: A role in the\npathogenesis of rheumatoid arthritis? Immunology 2009, 126, 63–73. [CrossRef] [PubMed]\n25.\nZhao, R.; Chen, N.N.; Zhou, X.W.; Miao, P.; Hu, C.Y.; Qian, L.; Yu, Q.W.; Zhang, J.Y.; Nie, H.; Chen, X.; et al.\nExogenous IFN-β regulates the RANKL-c-Fos-IFN-β signaling pathway in the collagen antibody-induced\narthritis model. J. Transl. Med. 2014, 12. [CrossRef] [PubMed]\n26.\nArts, R.J.; Joosten, L.A.; van der Meer, J.W.; Netea, M.G. TREM-1: Intracellular signaling pathways and\ninteraction with pattern recognition receptors. J. Leukoc. Biol. 2013, 93, 209–215. [CrossRef] [PubMed]\n27.\nTessarz, A.S.; Cerwenka, A. The TREM-1/DAP12 pathway. Immunol. Lett. 2008, 116, 111–116. [CrossRef]\n[PubMed]",
+      "char_start": 40890,
       "char_end": 42042,
       "metadata": {
         "page_number": 13,
@@ -1790,20 +1727,20 @@
       }
     },
     {
-      "chunk_id": "1d23a5e31c5a6314093c9d59221cdc69adbf9b6336dd448c0dd5484a74cad6b5",
+      "chunk_id": "a1305a8df54909364b0a0f5d861b182337c52133ff6ab29aa44959b2f484a83a",
       "doi": "10.3390/ijms17040498",
       "title": "Triptolide Modulates TREM-1 Signal Pathway to Inhibit the Inflammatory Response in Rheumatoid Arthritis",
       "section_title": "References",
-      "text": "14 of 14",
-      "char_start": 42075,
-      "char_end": 42083,
+      "text": "28.\nBleharski, J.R.; Kiessler, V.; Buonsanti, C.; Sieling, P.A.; Stenger, S.; Colonna, M.; Modlin, R.L. A role for\ntriggering receptor expressed on myeloid cells-1 in host defense during the early-induced and adaptive\nphases of the immune response. J. Immunol. 2003, 170, 3812–3818. [CrossRef] [PubMed]\n29.\nBouchon, A.; Dietrich, J.; Colonna, M. Cutting edge: Inﬂammatory responses can be triggered by TREM-1,\na novel receptor expressed on neutrophils and monocytes. J. Immunol. 2000, 164, 4991–4995. [CrossRef]\n[PubMed]\n30.\nSchenk, M.; Bouchon, A.; Seibold, F.; Mueller, C. TREM-1—Expressing intestinal macrophages crucially\namplify chronic inﬂammation in experimental colitis and inﬂammatory bowel diseases. J. Clin. Investig.\n2007, 117, 3097–3106. [CrossRef] [PubMed]\n31.\nChoi, S.T.; Kang, E.J.; Ha, Y.J.; Song, J.S. Levels of plasma-soluble triggering receptor expressed on myeloid\ncells-1 (sTREM-1) are correlated with disease activity in rheumatoid arthritis. J. Rheumatol. 2012, 39, 933–938.\n[CrossRef] [PubMed]\n32.\nFortin, C.F.; Lesur, O.; Fulop, T., Jr. Effects of TREM-1 activation in human neutrophils: Activation of",
+      "char_start": 42084,
+      "char_end": 43211,
       "metadata": {
         "page_number": 14,
         "bbox": [
-          489.82,
-          57.26,
-          516.75,
-          65.23
+          76.53,
+          91.35,
+          520.31,
+          655.58
         ],
         "is_table": false,
         "is_caption": false,
@@ -1811,12 +1748,54 @@
       }
     },
     {
-      "chunk_id": "3231aa742f3a6c1121a281625f0023eb2cd0f5850d5a66e62ceb74ddc56e9f69",
+      "chunk_id": "dbfb0cadd16d1057d2273be72445b28b07b574fa99be0913ca158aecdce5cd8e",
       "doi": "10.3390/ijms17040498",
       "title": "Triptolide Modulates TREM-1 Signal Pathway to Inhibit the Inflammatory Response in Rheumatoid Arthritis",
       "section_title": "References",
-      "text": "28.\nBleharski, J.R.; Kiessler, V.; Buonsanti, C.; Sieling, P.A.; Stenger, S.; Colonna, M.; Modlin, R.L. A role for\ntriggering receptor expressed on myeloid cells-1 in host defense during the early-induced and adaptive\nphases of the immune response. J. Immunol. 2003, 170, 3812–3818. [CrossRef] [PubMed]\n29.\nBouchon, A.; Dietrich, J.; Colonna, M. Cutting edge: Inﬂammatory responses can be triggered by TREM-1,\na novel receptor expressed on neutrophils and monocytes. J. Immunol. 2000, 164, 4991–4995. [CrossRef]\n[PubMed]\n30.\nSchenk, M.; Bouchon, A.; Seibold, F.; Mueller, C. TREM-1—Expressing intestinal macrophages crucially\namplify chronic inﬂammation in experimental colitis and inﬂammatory bowel diseases. J. Clin. Investig.\n2007, 117, 3097–3106. [CrossRef] [PubMed]\n31.\nChoi, S.T.; Kang, E.J.; Ha, Y.J.; Song, J.S. Levels of plasma-soluble triggering receptor expressed on myeloid\ncells-1 (sTREM-1) are correlated with disease activity in rheumatoid arthritis. J. Rheumatol. 2012, 39, 933–938.\n[CrossRef] [PubMed]\n32.\nFortin, C.F.; Lesur, O.; Fulop, T., Jr. Effects of TREM-1 activation in human neutrophils: Activation of\nsignaling pathways, recruitment into lipid rafts and association with TLR4. Int. Immunol. 2007, 19, 41–50.\n[CrossRef] [PubMed]\n33.\nKuai, J.; Gregory, B.; Hill, A.; Pittman, D.D.; Feldman, J.L.; Brown, T.; Carito, B.; O’Toole, M.; Ramsey, R.;\nAdolfsson, O.; et al. TREM-1 expression is increased in the synovium of rheumatoid arthritis patients\nand induces the expression of pro-inﬂammatory cytokines. Rheumatology 2009, 48, 1352–1358. [CrossRef]\n[PubMed]\n34.\nCollins, C.E.; La, D.T.; Yang, H.T.; Massin, F.; Gibot, S.; Faure, G.; Stohl, W. Elevated synovial expression\nof triggering receptor expressed on myeloid cells 1 in patients with septic arthritis or rheumatoid arthritis.\nAnn. Rheum. Dis. 2009, 68, 1768–1774. [CrossRef] [PubMed]\n35.\nDarnell, J.E., Jr. STATs and gene regulation. Science 1997, 277, 1630–1635. [CrossRef] [PubMed]\n36.\nFahmy, R.G.; Waldman, A.; Zhang, G.; Mitchell, A.; Tedla, N.; Cai, H.; Geczy, C.R.; Chesterman, C.N.;\nPerry, M.; Khachigian, L.M. Suppression of vascular permeability and inﬂammation by targeting of the\ntranscription factor c-Jun. Nat. Biotechnol. 2006, 24, 856–863. [CrossRef] [PubMed]\n37.\nKano, A.; Wolfgang, M.J.; Gao, Q.; Jacoby, J.; Chai, G.X.; Hansen, W.; Iwamoto, Y.; Pober, J.S.; Flavell, R.A.;\nFu, X.Y. Endothelial cells require STAT3 for protection against endotoxin-induced inﬂammation. J. Exp. Med.\n2003, 198, 1517–1525. [CrossRef] [PubMed]\n38.\nTakeda, K.; Clausen, B.E.; Kaisho, T.; Tsujimura, T.; Terada, N.; Forster, I.; Akira, S. Enhanced Th1 activity and\ndevelopment of chronic enterocolitis in mice devoid of STAT3 in macrophages and neutrophils. Immunity\n1999, 10, 39–49. [CrossRef]\n39.\nHolmdahl, R.; Rubin, K.; Klareskog, L.; Dencker, L.; Gustafson, G.; Larsson, E. Appearance of different\nlymphoid cells in synovial tissue and in peripheral blood during the course of collagen II-induced arthritis\nin rats. Scand. J. Immunol. 1985, 21, 197–204. [CrossRef] [PubMed]\n40.\nHolmdahl, R.; Jansson, L.; Andersson, M.; Larsson, E. Immunogenetics of type II collagen autoimmunity\nand susceptibility to collagen arthritis. Immunology 1988, 65, 305–310. [PubMed]\n41.\nBrenner, M.; Meng, H.C.; Yarlett, N.C.; Grifﬁths, M.M.; Remmers, E.F.; Wilder, R.L.; Gulko, P.S. The non-major\nhistocompatibility complex quantitative trait locus CIA10 contains a major arthritis gene and regulates\ndisease severity, pannus formation, and joint damage. Arthritis Rheum. 2005, 52, 322–332. [CrossRef]\n[PubMed]\n42.\nBendele, A.; McAbee, T.; Sennello, G.; Frazier, J.; Chlipala, E.; McCabe, D. Efﬁcacy of sustained blood levels\nof interleukin-1 receptor antagonist in animal models of arthritis: Comparison of efﬁcacy in animal models\nwith human clinical data. Arthritis Rheum. 1999, 42, 498–506. [CrossRef]",
-      "char_start": 42084,
+      "text": "signaling pathways, recruitment into lipid rafts and association with TLR4. Int. Immunol. 2007, 19, 41–50.\n[CrossRef] [PubMed]\n33.\nKuai, J.; Gregory, B.; Hill, A.; Pittman, D.D.; Feldman, J.L.; Brown, T.; Carito, B.; O’Toole, M.; Ramsey, R.;\nAdolfsson, O.; et al. TREM-1 expression is increased in the synovium of rheumatoid arthritis patients\nand induces the expression of pro-inﬂammatory cytokines. Rheumatology 2009, 48, 1352–1358. [CrossRef]\n[PubMed]\n34.\nCollins, C.E.; La, D.T.; Yang, H.T.; Massin, F.; Gibot, S.; Faure, G.; Stohl, W. Elevated synovial expression\nof triggering receptor expressed on myeloid cells 1 in patients with septic arthritis or rheumatoid arthritis.\nAnn. Rheum. Dis. 2009, 68, 1768–1774. [CrossRef] [PubMed]\n35.\nDarnell, J.E., Jr. STATs and gene regulation. Science 1997, 277, 1630–1635. [CrossRef] [PubMed]\n36.\nFahmy, R.G.; Waldman, A.; Zhang, G.; Mitchell, A.; Tedla, N.; Cai, H.; Geczy, C.R.; Chesterman, C.N.;\nPerry, M.; Khachigian, L.M. Suppression of vascular permeability and inﬂammation by targeting of the\ntranscription factor c-Jun. Nat. Biotechnol. 2006, 24, 856–863. [CrossRef] [PubMed]\n37.",
+      "char_start": 43212,
+      "char_end": 44344,
+      "metadata": {
+        "page_number": 14,
+        "bbox": [
+          76.53,
+          91.35,
+          520.31,
+          655.58
+        ],
+        "is_table": false,
+        "is_caption": false,
+        "is_footnote": false
+      }
+    },
+    {
+      "chunk_id": "5e42ac26b438049dcc82998bdbdbcabf6a0c19760e051d149771fd7192dd2710",
+      "doi": "10.3390/ijms17040498",
+      "title": "Triptolide Modulates TREM-1 Signal Pathway to Inhibit the Inflammatory Response in Rheumatoid Arthritis",
+      "section_title": "References",
+      "text": "Kano, A.; Wolfgang, M.J.; Gao, Q.; Jacoby, J.; Chai, G.X.; Hansen, W.; Iwamoto, Y.; Pober, J.S.; Flavell, R.A.;\nFu, X.Y. Endothelial cells require STAT3 for protection against endotoxin-induced inﬂammation. J. Exp. Med.\n2003, 198, 1517–1525. [CrossRef] [PubMed]\n38.\nTakeda, K.; Clausen, B.E.; Kaisho, T.; Tsujimura, T.; Terada, N.; Forster, I.; Akira, S. Enhanced Th1 activity and\ndevelopment of chronic enterocolitis in mice devoid of STAT3 in macrophages and neutrophils. Immunity\n1999, 10, 39–49. [CrossRef]\n39.\nHolmdahl, R.; Rubin, K.; Klareskog, L.; Dencker, L.; Gustafson, G.; Larsson, E. Appearance of different\nlymphoid cells in synovial tissue and in peripheral blood during the course of collagen II-induced arthritis\nin rats. Scand. J. Immunol. 1985, 21, 197–204. [CrossRef] [PubMed]\n40.\nHolmdahl, R.; Jansson, L.; Andersson, M.; Larsson, E. Immunogenetics of type II collagen autoimmunity\nand susceptibility to collagen arthritis. Immunology 1988, 65, 305–310. [PubMed]\n41.\nBrenner, M.; Meng, H.C.; Yarlett, N.C.; Grifﬁths, M.M.; Remmers, E.F.; Wilder, R.L.; Gulko, P.S. The non-major\nhistocompatibility complex quantitative trait locus CIA10 contains a major arthritis gene and regulates",
+      "char_start": 44345,
+      "char_end": 45545,
+      "metadata": {
+        "page_number": 14,
+        "bbox": [
+          76.53,
+          91.35,
+          520.31,
+          655.58
+        ],
+        "is_table": false,
+        "is_caption": false,
+        "is_footnote": false
+      }
+    },
+    {
+      "chunk_id": "11651f1cbdeffafb36e753c12cb957c4fa3374a09b022dc3b675aa6f797baf01",
+      "doi": "10.3390/ijms17040498",
+      "title": "Triptolide Modulates TREM-1 Signal Pathway to Inhibit the Inflammatory Response in Rheumatoid Arthritis",
+      "section_title": "References",
+      "text": "disease severity, pannus formation, and joint damage. Arthritis Rheum. 2005, 52, 322–332. [CrossRef]\n[PubMed]\n42.\nBendele, A.; McAbee, T.; Sennello, G.; Frazier, J.; Chlipala, E.; McCabe, D. Efﬁcacy of sustained blood levels\nof interleukin-1 receptor antagonist in animal models of arthritis: Comparison of efﬁcacy in animal models\nwith human clinical data. Arthritis Rheum. 1999, 42, 498–506. [CrossRef]",
+      "char_start": 45546,
       "char_end": 45950,
       "metadata": {
         "page_number": 14,

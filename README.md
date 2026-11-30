@@ -32,6 +32,11 @@ Track A1 forms the foundational entry point of the CP00015 pipeline. It ensures 
 
 ```text
 cp00015/
+├── .github/workflows/
+│   └── ci.yml                 # Automated pytest & chunk validation CI
+├── benchmarks/
+│   ├── phase1_corpus_metrics.csv
+│   └── phase1_baseline_vs_upgraded.csv
 ├── contracts/
 │   └── v1.0/
 │       ├── interfaces.py      # Shared PassageChunk, ExtractedRow, Verdict, EvidenceRecord contracts
@@ -43,14 +48,16 @@ cp00015/
 │   └── parser.py              # Core Corpus Ingestion module (Track A1 owner)
 ├── tests/
 │   ├── test_parser.py         # Unit tests for SHA-256, chunking, and corpus span parity
-│   └── test_parser_robust.py  # Two-column, caption/footnote, table, and duplicate-span tests
+│   └── test_parser_robust.py  # Two-column, caption/footnote, table, and split/merge tests
 ├── scripts/
+│   ├── benchmark_phase1.py    # Baseline v0 vs. Upgraded Track A1 CSV generator
 │   └── validate_chunks.py     # Rigorous schema, SHA-256, and live span parity validator
 ├── doi_manifest.json          # Official DOI/PMCID registry, SHA-256 hashes, and metadata
 ├── pyproject.toml             # Pytest path configuration
 ├── requirements.txt           # Python dependencies (PyMuPDF, Pydantic v2, Pytest)
 ├── schema_v1.json             # PassageChunk JSON schema
 ├── PHASE1_PLAN.md             # 20-day accelerated execution playbook
+├── REPORT_PHASE1.md           # OES-compliant Phase I Technical Report & Error Audit
 └── README.md                  # Project documentation
 ```
 

@@ -63,7 +63,10 @@ _NUMBERED_HEADING_RE = re.compile(
 
 _TABLE_CAPTION_RE = re.compile(r"^\s*Table\s+(?:\d+|[IVX]+)\s*[:.\-\s]", re.IGNORECASE)
 _FIGURE_CAPTION_RE = re.compile(r"^\s*(?:Figure|Fig\.)\s+(?:\d+|[IVX]+)\s*[:.\-\s]", re.IGNORECASE)
-_PAGE_NUMBER_RE = re.compile(r"^\s*(?:\d{1,3}|[ivxlc]{1,5})\s*$", re.IGNORECASE)
+_PAGE_NUMBER_RE = re.compile(
+    r"^\s*(?:(?:page\s+)?\d{1,3}(?:\s*(?:/|of)\s*\d{1,3})?|[ivxlc]{1,5})\s*$",
+    re.IGNORECASE,
+)
 _ARXIV_STAMP_RE = re.compile(r"^\s*arXiv:\d{4}\.\d+(?:v\d+)?\s", re.IGNORECASE)
 _FOOTNOTE_START_RE = re.compile(r"^(?:[*†‡§#]|\d{1,2})\s+[A-Za-z]")
 _MATH_NOISE_RE = re.compile(r"[=∈→←∑∏≤≥≈≠±]|^<[^>]+>$")
@@ -72,6 +75,7 @@ _AUTHOR_OR_AFFIL_RE = re.compile(
     r"[∗*†‡§@]|(?:university|institute|research|google|stanford|facebook|department|gmail\.com)",
     re.IGNORECASE,
 )
+_SENTENCE_STARTER_RE = re.compile(r"^(?:the|a|an|this|these|those|in|as|for|we|our|to|of)\s+", re.IGNORECASE)
 
 
 def compute_sha256(file_path: str) -> str:
@@ -458,8 +462,10 @@ class PDFParser:
         ref_size = body_font_size or self._body_font_size
         if page_num > 0 and font_size > 0 and ref_size > 0:
             if (
-                (font_size >= ref_size * 1.15 or (is_bold and len(words) <= 6))
-                and not candidate.endswith(".")
+                len(words) <= 7
+                and (font_size >= ref_size * 1.15 or (is_bold and len(words) <= 6))
+                and not candidate.endswith((".", ",", ";", ":"))
+                and not _SENTENCE_STARTER_RE.match(candidate)
                 and not any(c in "()" for c in candidate)
             ):
                 return candidate
@@ -529,6 +535,75 @@ class PDFParser:
             },
         }
 
+    def _emit_bounded_spans(
+        self,
+        page_num: int,
+        section_title: str,
+        char_start: int,
+        char_end: int,
+        bbox: List[float],
+        is_table: bool,
+        is_caption: bool,
+        is_footnote: bool,
+        full_doc_text: str,
+    ) -> List[Dict[str, Any]]:
+        """Emit one or more chunks bounded by max_chunk_chars while preserving exact spans."""
+        span_len = char_end - char_start
+        if span_len <= self.max_chunk_chars:
+            text = full_doc_text[char_start:char_end]
+            return [
+                self._make_chunk(
+                    page_num=page_num,
+                    section_title=section_title,
+                    text=text,
+                    char_start=char_start,
+                    char_end=char_end,
+                    bbox=bbox,
+                    is_table=is_table,
+                    is_caption=is_caption,
+                    is_footnote=is_footnote,
+                    full_doc_text=full_doc_text,
+                )
+            ]
+
+        # Split oversized single blocks along line boundaries (fallback to space/hard slice)
+        out: List[Dict[str, Any]] = []
+        cur = char_start
+        while cur < char_end:
+            limit = min(char_end, cur + self.max_chunk_chars)
+            if limit < char_end:
+                nl = full_doc_text.rfind("\n", cur, limit + 1)
+                if nl > cur:
+                    end = nl
+                else:
+                    sp = full_doc_text.rfind(" ", cur, limit + 1)
+                    end = sp if sp > cur else limit
+            else:
+                end = char_end
+
+            piece = full_doc_text[cur:end]
+            stripped_left = len(piece) - len(piece.lstrip())
+            stripped_right = len(piece) - len(piece.rstrip())
+            s_start = cur + stripped_left
+            s_end = end - stripped_right
+            if s_start < s_end:
+                out.append(
+                    self._make_chunk(
+                        page_num=page_num,
+                        section_title=section_title,
+                        text=full_doc_text[s_start:s_end],
+                        char_start=s_start,
+                        char_end=s_end,
+                        bbox=bbox,
+                        is_table=is_table,
+                        is_caption=is_caption,
+                        is_footnote=is_footnote,
+                        full_doc_text=full_doc_text,
+                    )
+                )
+            cur = end + 1 if end < char_end and full_doc_text[end] in ("\n", " ") else end
+        return out
+
     def parse_chunks(self) -> List[Dict[str, Any]]:
         """Parse the PDF into section-aware, column-ordered PassageChunks with 100% span parity."""
         self._build_canonical_corpus()
@@ -546,16 +621,14 @@ class PDFParser:
             nonlocal pending
             if pending is None:
                 return
-            merged_text = full_doc_text[pending["char_start"] : pending["char_end"]]
-            chunks.append(
-                self._make_chunk(
+            chunks.extend(
+                self._emit_bounded_spans(
                     page_num=pending["page_num"],
                     section_title=pending["section_title"],
-                    text=merged_text,
                     char_start=pending["char_start"],
                     char_end=pending["char_end"],
                     bbox=pending["bbox"],
-                    is_table=False,
+                    is_table=pending["is_table"],
                     is_caption=False,
                     is_footnote=False,
                     full_doc_text=full_doc_text,
@@ -586,8 +659,6 @@ class PDFParser:
             if detected_heading != "Body Section":
                 flush_pending()
                 current_section = detected_heading
-                # If block is purely a heading line, attach it to the next body block if contiguous,
-                # or emit it if multi-line (e.g. "Abstract\nThis is a test...")
                 if "\n" not in b.text and len(b.text) < 100:
                     pending = {
                         "page_num": b.page_num,
@@ -596,16 +667,16 @@ class PDFParser:
                         "char_start": b.char_start,
                         "char_end": b.char_end,
                         "bbox": list(b.bbox),
+                        "is_table": False,
                     }
                     continue
 
-            if is_table or is_caption or is_footnote:
+            if is_caption or is_footnote:
                 flush_pending()
-                chunks.append(
-                    self._make_chunk(
+                chunks.extend(
+                    self._emit_bounded_spans(
                         page_num=b.page_num,
                         section_title=current_section,
-                        text=b.text,
                         char_start=b.char_start,
                         char_end=b.char_end,
                         bbox=b.bbox,
@@ -617,12 +688,13 @@ class PDFParser:
                 )
                 continue
 
-            # Merge strictly contiguous body blocks within same page, column, and section
+            # Merge strictly contiguous body blocks (or contiguous table rows) within same page, column & section
             can_merge = (
                 pending is not None
                 and pending["page_num"] == b.page_num
                 and pending["column"] == b.column
                 and pending["section_title"] == current_section
+                and pending["is_table"] == is_table
                 and pending["char_end"] + 1 == b.char_start
                 and (b.char_end - pending["char_start"]) <= self.max_chunk_chars
             )
@@ -644,6 +716,7 @@ class PDFParser:
                     "char_start": b.char_start,
                     "char_end": b.char_end,
                     "bbox": list(b.bbox),
+                    "is_table": is_table,
                 }
 
         flush_pending()

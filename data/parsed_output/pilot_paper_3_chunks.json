@@ -2,7 +2,7 @@
   "doi": "10.3892/mmr.2014.2070",
   "title": "Anti-inflammatory effect of resveratrol on adjuvant arthritis rats with abnormal immunological function via the reduction of cyclooxygenase-2 and prostaglandin E2",
   "file_sha256": "0a7a37272c7f4a1c6137c740a34d9edd3c2b53bca49513ab9b7389feb8f5f608",
-  "total_chunks": 47,
+  "total_chunks": 56,
   "chunks": [
     {
       "chunk_id": "b47a7c24d0a1dd18f53d738a5d48a0c9ab264d0bd6e64303179361a455b48d3d",
@@ -47,12 +47,33 @@
       }
     },
     {
-      "chunk_id": "c9f6980e2d55e3f7ddb9ba8033ef9f76772f1f4d48d0ed0fa78274c18c986ce6",
+      "chunk_id": "52ab7629871f32f48093fb9afd702bdaadaa24c633a8eb7b77001138d1c2d0d0",
       "doi": "10.3892/mmr.2014.2070",
       "title": "Anti-inflammatory effect of resveratrol on adjuvant arthritis rats with abnormal immunological function via the reduction of cyclooxygenase-2 and prostaglandin E2",
       "section_title": "Body Section",
-      "text": "Abstract. Rheumatoid arthritis (RA) is a chronic inflam­\nmatory disease with unknown etiology. The present study\ninvestigated the anti‑inflammatory effect of resveratrol on rats\nwith adjuvant arthritis (AA) with abnormal immunological\nfunction via the reduction of cyclooxygenase‑2 (COX‑2) and\nprostaglandin E2 (PGE2). AA model rats were established\nby injection of complete Freund's adjuvant and alterations in\nthe rats secondary paw swelling and the polyarthritic scores\nwere observed. Pathological examination of joint tissues was\nobserved by hematoxylin and eosin staining. The proliferation\nof spleen cells was examined using a 3‑(4,5‑dimethylthi­\nazol‑2‑yl)‑2,5‑diphenyltetrazolium bromide assay in vitro. The\nprotein expression of COX‑2 in the synovial tissues was\ndetected by western blotting. The level of PGE2 in the serum\nwas assayed using an ELISA kit. The results demonstrated that\nresveratrol (10 or 50 mg/kg) was able to significantly reduce\npaw swelling and decrease the arthritis scores. Compared with\nthe AA model rats, a significant reduction in the prolifera­\ntion of concanavalin A‑stimulated spleen cells was observed,\narticular cartilage degeneration with synovial hyperplasia and\ninflammatory cell infiltration was suppressed and the produc­\ntion of COX‑2 and PGE2 in AA rats was reduced by treatment\nwith resveratrol. These results suggest that resveratrol has\nsignificant anti‑inflammatory effects on AA rats, which may\nbe associated with the reduction of COX‑2 and PGE2 inflam­\nmatory mediators.",
+      "text": "Abstract. Rheumatoid arthritis (RA) is a chronic inflam­\nmatory disease with unknown etiology. The present study\ninvestigated the anti‑inflammatory effect of resveratrol on rats\nwith adjuvant arthritis (AA) with abnormal immunological\nfunction via the reduction of cyclooxygenase‑2 (COX‑2) and\nprostaglandin E2 (PGE2). AA model rats were established\nby injection of complete Freund's adjuvant and alterations in\nthe rats secondary paw swelling and the polyarthritic scores\nwere observed. Pathological examination of joint tissues was\nobserved by hematoxylin and eosin staining. The proliferation\nof spleen cells was examined using a 3‑(4,5‑dimethylthi­\nazol‑2‑yl)‑2,5‑diphenyltetrazolium bromide assay in vitro. The\nprotein expression of COX‑2 in the synovial tissues was\ndetected by western blotting. The level of PGE2 in the serum\nwas assayed using an ELISA kit. The results demonstrated that\nresveratrol (10 or 50 mg/kg) was able to significantly reduce\npaw swelling and decrease the arthritis scores. Compared with\nthe AA model rats, a significant reduction in the prolifera­\ntion of concanavalin A‑stimulated spleen cells was observed,",
       "char_start": 471,
+      "char_end": 1611,
+      "metadata": {
+        "page_number": 1,
+        "bbox": [
+          42.52,
+          245.66,
+          293.07,
+          562.89
+        ],
+        "is_table": false,
+        "is_caption": false,
+        "is_footnote": false
+      }
+    },
+    {
+      "chunk_id": "8e0705526a3b8fdfaa6f32348cdc114c689d82e132a3c9b12fc3198de35d5ddc",
+      "doi": "10.3892/mmr.2014.2070",
+      "title": "Anti-inflammatory effect of resveratrol on adjuvant arthritis rats with abnormal immunological function via the reduction of cyclooxygenase-2 and prostaglandin E2",
+      "section_title": "Body Section",
+      "text": "articular cartilage degeneration with synovial hyperplasia and\ninflammatory cell infiltration was suppressed and the produc­\ntion of COX‑2 and PGE2 in AA rats was reduced by treatment\nwith resveratrol. These results suggest that resveratrol has\nsignificant anti‑inflammatory effects on AA rats, which may\nbe associated with the reduction of COX‑2 and PGE2 inflam­\nmatory mediators.",
+      "char_start": 1612,
       "char_end": 1993,
       "metadata": {
         "page_number": 1,
@@ -152,12 +173,33 @@
       }
     },
     {
-      "chunk_id": "96232390f154491bd7e910da37652c24aa36a55cc1cba0b12f71fd062641a97f",
+      "chunk_id": "0e10ae17b3cccb16974c648f7fcf3eeeef1fe47d8539694ddd361bea8b1a11d9",
       "doi": "10.3892/mmr.2014.2070",
       "title": "Anti-inflammatory effect of resveratrol on adjuvant arthritis rats with abnormal immunological function via the reduction of cyclooxygenase-2 and prostaglandin E2",
       "section_title": "Introduction",
-      "text": "Rheumatoid arthritis (RA) is a chronic inflammatory disease\nwith an unknown etiology leading to cartilage and bone\nerosion and has a severe impact on human health and quality\nof life (1,2). At present, the pathological characteristics of RA\nmainly include joint inflammation of the synovial tissue and\nexcessive hyperplasia (3). The variation in hematology and\njoint histopathology of adjuvant arthritis (AA) rats, which is\na commonly used animal model, is similar to human RA (4).\nResveratrol, a natural plant flavone, which is abundantly\npresent in grapes, fruit, red wine and other food products and\nmedicinal plants, possesses pharmacological effects, including\nimmune‑regulatory, anti‑inflammatory, antioxidant and anti­\ntumor activity (5‑7). Resveratrol has been demonstrated to\ninhibit the enzymatic activity of cyclooxygenase (COX)‑1 and\nCOX‑2, which are important in the pathogenesis of RA (8,9).\nCOX is a key rate‑limiting enzyme of prostaglandin (PG)\nproduction in organisms. It has previously been reported that\nresveratrol is able to inhibit several experimental autoim­\nmune diseases (10,11). Based on previous studies concerning\nresveratrol and its anti‑arthritic activity the anti-inflammatory\nmechanism of resveratrol on the animal model of AA rats,\nwhich involves COX-2 and PGE2 associated with RA is\nremains inadequate (12,13). However, the detailed mechanisms\nunderlying the protective effects of resveratrol on arthritis\nremain to be fully elucidated. In addition, oral administration\nof resveratrol (10 or 50 mg/kg body weight) over a period of\ntwo weeks reversed arthritis dysfunction in AA rats (12,14).\nThe aim of the present study was to detect the anti‑inflamma­\ntory effects of resveratrol in an AA rat model and to determine\nthe underlying mechanism of action.",
+      "text": "Rheumatoid arthritis (RA) is a chronic inflammatory disease\nwith an unknown etiology leading to cartilage and bone\nerosion and has a severe impact on human health and quality\nof life (1,2). At present, the pathological characteristics of RA\nmainly include joint inflammation of the synovial tissue and\nexcessive hyperplasia (3). The variation in hematology and\njoint histopathology of adjuvant arthritis (AA) rats, which is\na commonly used animal model, is similar to human RA (4).\nResveratrol, a natural plant flavone, which is abundantly\npresent in grapes, fruit, red wine and other food products and\nmedicinal plants, possesses pharmacological effects, including\nimmune‑regulatory, anti‑inflammatory, antioxidant and anti­\ntumor activity (5‑7). Resveratrol has been demonstrated to\ninhibit the enzymatic activity of cyclooxygenase (COX)‑1 and\nCOX‑2, which are important in the pathogenesis of RA (8,9).\nCOX is a key rate‑limiting enzyme of prostaglandin (PG)\nproduction in organisms. It has previously been reported that\nresveratrol is able to inhibit several experimental autoim­\nmune diseases (10,11). Based on previous studies concerning",
       "char_start": 2501,
+      "char_end": 3644,
+      "metadata": {
+        "page_number": 1,
+        "bbox": [
+          304.72,
+          269.9,
+          555.28,
+          634.89
+        ],
+        "is_table": false,
+        "is_caption": false,
+        "is_footnote": false
+      }
+    },
+    {
+      "chunk_id": "5ddbb8a4673a7f898f5db5d4889c7f1072d7a0b8babbd29e578d988296308d66",
+      "doi": "10.3892/mmr.2014.2070",
+      "title": "Anti-inflammatory effect of resveratrol on adjuvant arthritis rats with abnormal immunological function via the reduction of cyclooxygenase-2 and prostaglandin E2",
+      "section_title": "Introduction",
+      "text": "resveratrol and its anti‑arthritic activity the anti-inflammatory\nmechanism of resveratrol on the animal model of AA rats,\nwhich involves COX-2 and PGE2 associated with RA is\nremains inadequate (12,13). However, the detailed mechanisms\nunderlying the protective effects of resveratrol on arthritis\nremain to be fully elucidated. In addition, oral administration\nof resveratrol (10 or 50 mg/kg body weight) over a period of\ntwo weeks reversed arthritis dysfunction in AA rats (12,14).\nThe aim of the present study was to detect the anti‑inflamma­\ntory effects of resveratrol in an AA rat model and to determine\nthe underlying mechanism of action.",
+      "char_start": 3645,
       "char_end": 4290,
       "metadata": {
         "page_number": 1,
@@ -278,12 +320,33 @@
       }
     },
     {
-      "chunk_id": "8f0f157dc5a1227a141c5bb5e309909d0a6a4d515dffc471d65c884cc1efeb49",
+      "chunk_id": "44061704bb2a8fcbc1980b6f36f5ff7cb7d2c867aca8c843d168c81dfec13f7c",
       "doi": "10.3892/mmr.2014.2070",
       "title": "Anti-inflammatory effect of resveratrol on adjuvant arthritis rats with abnormal immunological function via the reduction of cyclooxygenase-2 and prostaglandin E2",
       "section_title": "Methods",
-      "text": "Histological examination with hematoxylin and eosin (H&E)\nstaining. Animals were anesthetized by inhalation of 2.5-4%\nisoflurane (Shanghai Mindray, Shanghai, China) on the day 28,\nand sacrificed immediately by exsanguination. The secondary\nhind paws were removed above the ankle joints and were fixed\nin 4% formaldehyde at 4˚C overnight, and then decalcified in\nethylenediaminetetraacetic acid buffer for 4 weeks prior to\ndehydration and paraffin embedding. The serial sections (3 µm)\nwere stained with H&E to microscopically examine (Olympus\nCorporation, Tokyo, Japan) cell infiltration, pannus formation,\nsynovial hyperplasia, cartilage damage and bone erosion. The\npathology of the joint was scored as previously described (20)\nusing the following scoring system: Cellular infiltration,\nsynovial proliferation, cartilage erosion and pannus forma­\ntion, graded between 0 (no infiltration/normal synovium/no\nchanges/no abnormalities) and 4 (extensive infiltrates invading\nthe joint capsule with maximal cellular influx/severe synovial\nhyperplasia and effacement of joint space and adjacent carti­\nlage and bone/extensive deep cartilage degradation/extensive\npannus formation, infiltration, flat overgrowth of the joint\nsurface). A mean score of the paws was calculated. Evaluation\nof the joint pathology of the tissue specimen was repeated five\ntimes by two independent observers.",
+      "text": "Histological examination with hematoxylin and eosin (H&E)\nstaining. Animals were anesthetized by inhalation of 2.5-4%\nisoflurane (Shanghai Mindray, Shanghai, China) on the day 28,\nand sacrificed immediately by exsanguination. The secondary\nhind paws were removed above the ankle joints and were fixed\nin 4% formaldehyde at 4˚C overnight, and then decalcified in\nethylenediaminetetraacetic acid buffer for 4 weeks prior to\ndehydration and paraffin embedding. The serial sections (3 µm)\nwere stained with H&E to microscopically examine (Olympus\nCorporation, Tokyo, Japan) cell infiltration, pannus formation,\nsynovial hyperplasia, cartilage damage and bone erosion. The\npathology of the joint was scored as previously described (20)\nusing the following scoring system: Cellular infiltration,\nsynovial proliferation, cartilage erosion and pannus forma­\ntion, graded between 0 (no infiltration/normal synovium/no\nchanges/no abnormalities) and 4 (extensive infiltrates invading\nthe joint capsule with maximal cellular influx/severe synovial\nhyperplasia and effacement of joint space and adjacent carti­\nlage and bone/extensive deep cartilage degradation/extensive",
       "char_start": 8058,
+      "char_end": 9216,
+      "metadata": {
+        "page_number": 2,
+        "bbox": [
+          304.72,
+          54.56,
+          555.28,
+          334.89
+        ],
+        "is_table": false,
+        "is_caption": false,
+        "is_footnote": false
+      }
+    },
+    {
+      "chunk_id": "8e759893e6d85558848dec981723ebd9f5a74b7dd700daa974d4909ff4180a59",
+      "doi": "10.3892/mmr.2014.2070",
+      "title": "Anti-inflammatory effect of resveratrol on adjuvant arthritis rats with abnormal immunological function via the reduction of cyclooxygenase-2 and prostaglandin E2",
+      "section_title": "Methods",
+      "text": "pannus formation, infiltration, flat overgrowth of the joint\nsurface). A mean score of the paws was calculated. Evaluation\nof the joint pathology of the tissue specimen was repeated five\ntimes by two independent observers.",
+      "char_start": 9217,
       "char_end": 9439,
       "metadata": {
         "page_number": 2,
@@ -299,12 +362,33 @@
       }
     },
     {
-      "chunk_id": "cf5025d8723d89f96e8ef3019312c2268fef4b3a97f9dd936e23104516282ee2",
+      "chunk_id": "fc719013fa0f255dc37eaa2f289c907a6d013e1b38b6c949a56168a1ac2d18b2",
       "doi": "10.3892/mmr.2014.2070",
       "title": "Anti-inflammatory effect of resveratrol on adjuvant arthritis rats with abnormal immunological function via the reduction of cyclooxygenase-2 and prostaglandin E2",
       "section_title": "Methods",
-      "text": "3‑(4,5‑dimethylthiazol‑2‑yl)‑2,5‑diphenyltetrazolium bromide\n(MTT) assay for lymphocyte proliferation. Lymphocyte prolif­\neration was determined using an MTT (Sigma) assay (21). The\nrats were anaesthetized and sacrificed on day 28 in each group.\nThe spleens were immediately removed under sterile conditions\nand gently crushed with a syringe in DMEM. Erythrocytes\nwere filtered on a 100-mesh sieve and then washed and resus­\npended in DMEM. The cell suspension (100 µl) was incubated\nin 96‑well culture plates (Corning Inc., Corning, NY, USA)\nwith 5x106 cells/ml and six wells per sample. DMEM (100 µl)\ncontaining 10% fetal bovine serum was added to three wells\n(controls) and cell culture medium in the other three wells was\ntreated with Con A (at a final concentration of 5 µg/ml). Spleen\nlymphocytes were incubated at 37˚C in a 5% CO2 air atmo­\nsphere. Following culture for three days, 100 µl supernatant was\ndiscarded and 20 µl MTT (final concentration of 5 mg/ml) was\nadded to each well and oscillated for 1 min on an oscillator,\nand incubated for 4 h. Following incubation, the cultures were\ncentrifuged (760 x g; 10 min). Then, 150 µl DMSO (Sigma)\nwas added to each well. The absorbance (A) was measured on a\nMicroplate Reader Model 550 (Bio‑Rad, Hercules, CA, USA) at\n570 nm. The results were described as an average of A and the\nexperiments were repeated in triplicate.",
+      "text": "3‑(4,5‑dimethylthiazol‑2‑yl)‑2,5‑diphenyltetrazolium bromide\n(MTT) assay for lymphocyte proliferation. Lymphocyte prolif­\neration was determined using an MTT (Sigma) assay (21). The\nrats were anaesthetized and sacrificed on day 28 in each group.\nThe spleens were immediately removed under sterile conditions\nand gently crushed with a syringe in DMEM. Erythrocytes\nwere filtered on a 100-mesh sieve and then washed and resus­\npended in DMEM. The cell suspension (100 µl) was incubated\nin 96‑well culture plates (Corning Inc., Corning, NY, USA)\nwith 5x106 cells/ml and six wells per sample. DMEM (100 µl)\ncontaining 10% fetal bovine serum was added to three wells\n(controls) and cell culture medium in the other three wells was\ntreated with Con A (at a final concentration of 5 µg/ml). Spleen\nlymphocytes were incubated at 37˚C in a 5% CO2 air atmo­\nsphere. Following culture for three days, 100 µl supernatant was\ndiscarded and 20 µl MTT (final concentration of 5 mg/ml) was\nadded to each well and oscillated for 1 min on an oscillator,\nand incubated for 4 h. Following incubation, the cultures were\ncentrifuged (760 x g; 10 min). Then, 150 µl DMSO (Sigma)",
       "char_start": 9440,
+      "char_end": 10595,
+      "metadata": {
+        "page_number": 2,
+        "bbox": [
+          304.72,
+          342.56,
+          555.27,
+          622.89
+        ],
+        "is_table": false,
+        "is_caption": false,
+        "is_footnote": false
+      }
+    },
+    {
+      "chunk_id": "3257967507fae453023d1494500b23db2486599714f6266083ea4de66faef026",
+      "doi": "10.3892/mmr.2014.2070",
+      "title": "Anti-inflammatory effect of resveratrol on adjuvant arthritis rats with abnormal immunological function via the reduction of cyclooxygenase-2 and prostaglandin E2",
+      "section_title": "Methods",
+      "text": "was added to each well. The absorbance (A) was measured on a\nMicroplate Reader Model 550 (Bio‑Rad, Hercules, CA, USA) at\n570 nm. The results were described as an average of A and the\nexperiments were repeated in triplicate.",
+      "char_start": 10596,
       "char_end": 10819,
       "metadata": {
         "page_number": 2,
@@ -803,12 +887,33 @@
       }
     },
     {
-      "chunk_id": "99c50de126d12b474d538256b12aaa07bb78df4855699c69cec0d216acdc900c",
+      "chunk_id": "019ac24b86b6593dc7303d53ce6dec8b0c9d998efd03361a2a311bb936ea6f93",
       "doi": "10.3892/mmr.2014.2070",
       "title": "Anti-inflammatory effect of resveratrol on adjuvant arthritis rats with abnormal immunological function via the reduction of cyclooxygenase-2 and prostaglandin E2",
       "section_title": "Discussion",
-      "text": "Cytokines are important in the pathogenesis of a wide\nvariety of inflammatory and autoimmune diseases. COX is a\nkey rate‑limiting enzyme for PG production in animals. COX\ncatalyzes the conversion of arachidonic acid into PGH2, which\nis further metabolized into various types of PGS (9). These\nPGS are involved in human physiology and pathophysiological\nprocesses. PGE2 is a vital inflammatory‑disease mediator,\nwhich is important in inflammatory processes, including\nfervescence, edema and vascular permeability  (8‑10).\nAdditionally, traditional NSAIDs exhibit anti‑inflammatory\neffects and produce side effects that are associated with COX.\nTwo COX isoforms have been identified, COX‑1 and COX‑2.\nCOX‑2 evokes PGE2 production and sustains inflammatory\ndiseases (10). A highly selective COX‑2 inhibitor is important\nin the clinical treatment of RA (27-29). COX‑2 is an inflamma­\ntory mediator, which is highly expressed in the synovial tissue\nof patients with RA, and is involved in the joint inflammatory\nprocess (9‑11). In addition, PGs, particularly PGE2, which is\nexcessively expressed in RA, is important in synovial tissue\nvasodilation, liquid leakage and pain (30). The present study\nfound a high expression level of COX‑2 protein in synovial\ntissues and PGE2 in the serum of AA model rats. Resveratrol\nwas able to reduce overexpression of the COX‑2 protein in\nsynovial tissues and concentrations of PGE2 in the serum.",
+      "text": "Cytokines are important in the pathogenesis of a wide\nvariety of inflammatory and autoimmune diseases. COX is a\nkey rate‑limiting enzyme for PG production in animals. COX\ncatalyzes the conversion of arachidonic acid into PGH2, which\nis further metabolized into various types of PGS (9). These\nPGS are involved in human physiology and pathophysiological\nprocesses. PGE2 is a vital inflammatory‑disease mediator,\nwhich is important in inflammatory processes, including\nfervescence, edema and vascular permeability  (8‑10).\nAdditionally, traditional NSAIDs exhibit anti‑inflammatory\neffects and produce side effects that are associated with COX.\nTwo COX isoforms have been identified, COX‑1 and COX‑2.\nCOX‑2 evokes PGE2 production and sustains inflammatory\ndiseases (10). A highly selective COX‑2 inhibitor is important\nin the clinical treatment of RA (27-29). COX‑2 is an inflamma­\ntory mediator, which is highly expressed in the synovial tissue\nof patients with RA, and is involved in the joint inflammatory\nprocess (9‑11). In addition, PGs, particularly PGE2, which is\nexcessively expressed in RA, is important in synovial tissue\nvasodilation, liquid leakage and pain (30). The present study",
       "char_start": 21928,
+      "char_end": 23119,
+      "metadata": {
+        "page_number": 6,
+        "bbox": [
+          304.72,
+          233.9,
+          555.26,
+          527.18
+        ],
+        "is_table": false,
+        "is_caption": false,
+        "is_footnote": false
+      }
+    },
+    {
+      "chunk_id": "5b57d17fa2326d6695e6d3fe9ac714b68037e6cbb19a14c08a23748d60eb26b0",
+      "doi": "10.3892/mmr.2014.2070",
+      "title": "Anti-inflammatory effect of resveratrol on adjuvant arthritis rats with abnormal immunological function via the reduction of cyclooxygenase-2 and prostaglandin E2",
+      "section_title": "Discussion",
+      "text": "found a high expression level of COX‑2 protein in synovial\ntissues and PGE2 in the serum of AA model rats. Resveratrol\nwas able to reduce overexpression of the COX‑2 protein in\nsynovial tissues and concentrations of PGE2 in the serum.",
+      "char_start": 23120,
       "char_end": 23354,
       "metadata": {
         "page_number": 6,
@@ -950,12 +1055,33 @@
       }
     },
     {
-      "chunk_id": "f55ed9af0cda51eeac4bd8819fb1ff6654ba7006640ab98d5b89a862c931fb4c",
+      "chunk_id": "7fe535525820e3c5f1c544586a645d6301c5e3b85c5e12a6ff2ec6217a6c00e7",
       "doi": "10.3892/mmr.2014.2070",
       "title": "Anti-inflammatory effect of resveratrol on adjuvant arthritis rats with abnormal immunological function via the reduction of cyclooxygenase-2 and prostaglandin E2",
       "section_title": "References",
-      "text": "cyclooxygenase‑1 and ‑2, nuclear factor kappa beta, matrix\nmetalloproteinase‑9, and sirtuin 1 mRNA expression in hearts\nof streptozotocin‑induced diabetic rats. Genet Mol Res 10:\n2962‑2975, 2011.\n10.\tShindler KS, Ventura E, Dutt M, Elliott P, Fitzgerald DC and\nRostami A: Oral resveratrol reduces neuronal damage in a\nmodel of multiple sclerosis. J Neuroophthalmol 30: 328‑339,\n2010.\n11.\tSingh NP, Hegde VL, Hofseth LJ, Nagarkatti M and Nagarkatti P:\nResveratrol (trans‑3,5,4'‑trihydroxystilbene) ameliorates experi­\nmental allergic encephalomyelitis, primarily via induction of\napoptosis in T cells involving activation of aryl hydrocarbon\nreceptor and estrogen receptor. Mol Pharmacol 72: 1508‑1521,\n2007.\n12.\tChen XY, Wang ZC, Li J, Liu XL and Sun YH: Regulation of\nsynoviocyte activity by resveratrol in rats with adjuvant arthritis.\nExp Ther Med 6: 172‑176, 2013.\n13.\tTian J, Chen JW, Gao JS, Li L and Xie X: Resveratrol inhibits\nTNF‑α‑induced IL‑1β, MMP‑3 production in human rheu­\nmatoid arthritis fibroblast‑like synoviocytes via modulation of\nPI3kinase/Akt pathway. Rheumatol Int 33: 1829‑1835, 2013.\n14.\tElmali N, Baysal O, Harma A, Esenkaya I and Mizrak B: Effects of\nresveratrol in inflammatory arthritis. Inflammation 30: 1‑6, 2007.\n15.\tEl‑Ghazaly MA, Nada AS, El‑Hazek RM and Khayyal MT: Effect\nof selective COX‑2 inhibitor, celecoxib on adjuvant‑induced arthritis\nmodel in irradiated rats. Int J Radiat Biol 86: 1079‑1087, 2010.\n16.\tChen XY, Li J, Cheng WM, Jiang H, Zhang L and Hu R: Effect of\ntotal flavonoids Chrysanthemum indicum on ultrastructure and\nsecretory function of synoviocytes in adjuvant arthritis rats. Lat\nAm J Pharm 30: 2031-2036, 2011.",
+      "text": "cyclooxygenase‑1 and ‑2, nuclear factor kappa beta, matrix\nmetalloproteinase‑9, and sirtuin 1 mRNA expression in hearts\nof streptozotocin‑induced diabetic rats. Genet Mol Res 10:\n2962‑2975, 2011.\n10.\tShindler KS, Ventura E, Dutt M, Elliott P, Fitzgerald DC and\nRostami A: Oral resveratrol reduces neuronal damage in a\nmodel of multiple sclerosis. J Neuroophthalmol 30: 328‑339,\n2010.\n11.\tSingh NP, Hegde VL, Hofseth LJ, Nagarkatti M and Nagarkatti P:\nResveratrol (trans‑3,5,4'‑trihydroxystilbene) ameliorates experi­\nmental allergic encephalomyelitis, primarily via induction of\napoptosis in T cells involving activation of aryl hydrocarbon\nreceptor and estrogen receptor. Mol Pharmacol 72: 1508‑1521,\n2007.\n12.\tChen XY, Wang ZC, Li J, Liu XL and Sun YH: Regulation of\nsynoviocyte activity by resveratrol in rats with adjuvant arthritis.\nExp Ther Med 6: 172‑176, 2013.\n13.\tTian J, Chen JW, Gao JS, Li L and Xie X: Resveratrol inhibits\nTNF‑α‑induced IL‑1β, MMP‑3 production in human rheu­\nmatoid arthritis fibroblast‑like synoviocytes via modulation of\nPI3kinase/Akt pathway. Rheumatol Int 33: 1829‑1835, 2013.\n14.\tElmali N, Baysal O, Harma A, Esenkaya I and Mizrak B: Effects of",
       "char_start": 26283,
+      "char_end": 27461,
+      "metadata": {
+        "page_number": 7,
+        "bbox": [
+          42.52,
+          396.02,
+          292.85,
+          672.31
+        ],
+        "is_table": true,
+        "is_caption": false,
+        "is_footnote": false
+      }
+    },
+    {
+      "chunk_id": "02a332d1a9f80d5a313c4411e08d3159b607727a4f269b3407cfd66f1579def5",
+      "doi": "10.3892/mmr.2014.2070",
+      "title": "Anti-inflammatory effect of resveratrol on adjuvant arthritis rats with abnormal immunological function via the reduction of cyclooxygenase-2 and prostaglandin E2",
+      "section_title": "References",
+      "text": "resveratrol in inflammatory arthritis. Inflammation 30: 1‑6, 2007.\n15.\tEl‑Ghazaly MA, Nada AS, El‑Hazek RM and Khayyal MT: Effect\nof selective COX‑2 inhibitor, celecoxib on adjuvant‑induced arthritis\nmodel in irradiated rats. Int J Radiat Biol 86: 1079‑1087, 2010.\n16.\tChen XY, Li J, Cheng WM, Jiang H, Zhang L and Hu R: Effect of\ntotal flavonoids Chrysanthemum indicum on ultrastructure and\nsecretory function of synoviocytes in adjuvant arthritis rats. Lat\nAm J Pharm 30: 2031-2036, 2011.",
+      "char_start": 27462,
       "char_end": 27952,
       "metadata": {
         "page_number": 7,
@@ -971,12 +1097,75 @@
       }
     },
     {
-      "chunk_id": "56317dd950e2e0d5bd3ca6b05d8f52462b91c5a8f027895fae37d4a277f66002",
+      "chunk_id": "f2589c8114cf3888fba008f34f0a68048c6da0f613af6d74c7bab58ae2c0c2bf",
       "doi": "10.3892/mmr.2014.2070",
       "title": "Anti-inflammatory effect of resveratrol on adjuvant arthritis rats with abnormal immunological function via the reduction of cyclooxygenase-2 and prostaglandin E2",
       "section_title": "References",
-      "text": "17.\tYifan W, Dengming W, Zheng L, Yanping L and Junkan S:\nTriptolide inhibits CCR5 expressed in synovial tissue of rat\nadjuvant‑induced arthritis. Pharmacol Rep 59: 795‑799, 2007.\n18.\tBolon B, Morony S, Cheng Y, Hu YL and Feige U: Osteoclast\nnumbers in Lewis rats with adjuvant‑induced arthritis: identi­\nfication of preferred sites and parameters for rapid quantitative\nanalysis. Vet Pathol 41: 30‑36, 2004.\n19.\tLeech M, Xue JR, Dacumos A, Hall P, Santos L, Yang Y, Li M,\nKitching AR and Morand EF: The tumour suppressor gene\np53 modulates the severity of antigen‑induced arthritis and the\nsystemic immune response. Clin Exp Immunol 152: 345‑353,\n2008.\n20.\tChang Y, Wu Y, Wang D, Wei W, Qin Q, Xie G, Zhang L, Yan S,\nChen J, Wang Q, Wu H, Xiao F, Sun W, Jin J and Wang W:\nTherapeutic effects of TACI‑Ig on rats with adjuvant‑induced\narthritis via attenuating inflammatory responses. Rheumatology\n(Oxford) 50: 862‑870, 2011.\n21.\tZheng FL, Chang Y, Jia XY, Huang M and Wei W: Effects and\nmechanisms of Cryptotanshinone on rats with adjuvant arthritis.\nChin Med J (Engl) 124: 4293‑4298, 2011.\n22.\tXuzhu G, Komai‑Koma M, Leung BP, Howe HS, McSharry C,\nMcInnes IB and Xu D: Resveratrol modulates murine\ncollagen‑induced arthritis by inhibiting Th17 and B‑cell function.\nAnn Rheum Dis 71: 129‑135, 2012.\n23.\tBevaart L, Vervoordeldonk MJ and Tak PP: Evaluation of thera­\npeutic targets in animal models of arthritis: how does it relate to\nrheumatoid arthritis? Arthritis Rheum 62: 2192‑2205, 2010.\n24.\tAbdollahi‑Roodsaz S, Joosten LA, Koenders MI, Devesa I,\nRoelofs MF, Radstake TR, Heuvelmans‑Jacobs M, Akira S,\nNicklin MJ, Ribeiro‑Dias F and van den Berg WB: Stimulation\nof TLR2 and TLR4 differentially skews the balance of T cells\nin a mouse model of arthritis. J Clin Invest 118: 205‑216, 2008.\n25.\tAizman E, Blacher E, Ben-Moshe O, Kogan T, Kloog Y and\nMor  A: Therapeutic effect of farnesylthiosalicylic acid on\nadjuvant-induced arthritis through suppressed release of inflam­\nmatory cytokines. Clin Exp Immunol 175: 458-467, 2014.\n26.\tSong SS, Huang B, Wang QT, Wu YJ, Fu JJ, Zhang YF, Chang Y,\nChen JY, Wu HX, Wang D, Zhang LL and Wei W: BF02, a\nrecombinant TNFR2 fusion protein, alleviates adjuvant arthritis\nby regulating T lymphocytes in rats. Acta Pharmacol Sin 34:\n414-423, 2013.\n27.\tLichtenberger LM, Barron M and Marathi U: Association of\nphosphatidylcholine and NSAIDs as a novel strategy to reduce\ngastrointestinal toxicity. Drugs Today (Barc) 45: 877-890,\n2009.\n28.\tHalf EE and Arber N: Chemoprevention of colorectal cancer:\ntwo steps forward, one step back? Future Oncol 2: 697-704,\n2006.\n29.\tBjarnason I, Macpherson A, Rotman H, Schupp J and Hayllar J:\nA randomized, double-blind, crossover comparative endoscopy\nstudy on the gastroduodenal tolerability of a highly specific\ncyclooxygenase-2 inhibitor, flosulide, and naproxen. Scand J\nGastroenterol 32: 126-130, 1997.\n30.\tGheorghe KR, Thurlings RM, Westman M, Boumans MJ,\nMalmström V, Trollmo C, Korotkova M, Jakobsson PJ and\nTak PP: Prostaglandin E2 synthesizing enzymes in rheumatoid\narthritis B cells and the effects of B cell depleting therapy on\nenzyme expression. PLoS One 6: e16378, 2011.\n31.\tBeavis PA, Gregory B, Green P, Cribbs AP, Kennedy A,\nAmjadi P, Palfreeman AC, Feldmann M and Brennan FM:\nResistance to regulatory T cell‑mediated suppression in rheu­\nmatoid arthritis can be bypassed by ectopic foxp3 expression\nin pathogenic synovial T cells. Proc Natl Acad Sci USA 108:\n16717‑16722, 2011.\n32.\tNakayama H, Yaguchi T, Yoshiya S and Nishizaki T: Resveratrol\ninduces apoptosis MH7A human rheumatoid arthritis synovial\ncells in a sirtuin 1‑dependent manner. Rheumatol Int 32: 151‑157,\n2007.",
+      "text": "17.\tYifan W, Dengming W, Zheng L, Yanping L and Junkan S:\nTriptolide inhibits CCR5 expressed in synovial tissue of rat\nadjuvant‑induced arthritis. Pharmacol Rep 59: 795‑799, 2007.\n18.\tBolon B, Morony S, Cheng Y, Hu YL and Feige U: Osteoclast\nnumbers in Lewis rats with adjuvant‑induced arthritis: identi­\nfication of preferred sites and parameters for rapid quantitative\nanalysis. Vet Pathol 41: 30‑36, 2004.\n19.\tLeech M, Xue JR, Dacumos A, Hall P, Santos L, Yang Y, Li M,\nKitching AR and Morand EF: The tumour suppressor gene\np53 modulates the severity of antigen‑induced arthritis and the\nsystemic immune response. Clin Exp Immunol 152: 345‑353,\n2008.\n20.\tChang Y, Wu Y, Wang D, Wei W, Qin Q, Xie G, Zhang L, Yan S,\nChen J, Wang Q, Wu H, Xiao F, Sun W, Jin J and Wang W:\nTherapeutic effects of TACI‑Ig on rats with adjuvant‑induced\narthritis via attenuating inflammatory responses. Rheumatology\n(Oxford) 50: 862‑870, 2011.\n21.\tZheng FL, Chang Y, Jia XY, Huang M and Wei W: Effects and\nmechanisms of Cryptotanshinone on rats with adjuvant arthritis.\nChin Med J (Engl) 124: 4293‑4298, 2011.\n22.\tXuzhu G, Komai‑Koma M, Leung BP, Howe HS, McSharry C,\nMcInnes IB and Xu D: Resveratrol modulates murine",
       "char_start": 27953,
+      "char_end": 29151,
+      "metadata": {
+        "page_number": 7,
+        "bbox": [
+          304.72,
+          53.0,
+          555.06,
+          671.29
+        ],
+        "is_table": true,
+        "is_caption": false,
+        "is_footnote": false
+      }
+    },
+    {
+      "chunk_id": "e83f6a4370b987528babf624baea2aa7ad13e4a9fba9a52665900cab1e3946fc",
+      "doi": "10.3892/mmr.2014.2070",
+      "title": "Anti-inflammatory effect of resveratrol on adjuvant arthritis rats with abnormal immunological function via the reduction of cyclooxygenase-2 and prostaglandin E2",
+      "section_title": "References",
+      "text": "collagen‑induced arthritis by inhibiting Th17 and B‑cell function.\nAnn Rheum Dis 71: 129‑135, 2012.\n23.\tBevaart L, Vervoordeldonk MJ and Tak PP: Evaluation of thera­\npeutic targets in animal models of arthritis: how does it relate to\nrheumatoid arthritis? Arthritis Rheum 62: 2192‑2205, 2010.\n24.\tAbdollahi‑Roodsaz S, Joosten LA, Koenders MI, Devesa I,\nRoelofs MF, Radstake TR, Heuvelmans‑Jacobs M, Akira S,\nNicklin MJ, Ribeiro‑Dias F and van den Berg WB: Stimulation\nof TLR2 and TLR4 differentially skews the balance of T cells\nin a mouse model of arthritis. J Clin Invest 118: 205‑216, 2008.\n25.\tAizman E, Blacher E, Ben-Moshe O, Kogan T, Kloog Y and\nMor  A: Therapeutic effect of farnesylthiosalicylic acid on\nadjuvant-induced arthritis through suppressed release of inflam­\nmatory cytokines. Clin Exp Immunol 175: 458-467, 2014.\n26.\tSong SS, Huang B, Wang QT, Wu YJ, Fu JJ, Zhang YF, Chang Y,\nChen JY, Wu HX, Wang D, Zhang LL and Wei W: BF02, a\nrecombinant TNFR2 fusion protein, alleviates adjuvant arthritis\nby regulating T lymphocytes in rats. Acta Pharmacol Sin 34:\n414-423, 2013.\n27.\tLichtenberger LM, Barron M and Marathi U: Association of",
+      "char_start": 29152,
+      "char_end": 30300,
+      "metadata": {
+        "page_number": 7,
+        "bbox": [
+          304.72,
+          53.0,
+          555.06,
+          671.29
+        ],
+        "is_table": true,
+        "is_caption": false,
+        "is_footnote": false
+      }
+    },
+    {
+      "chunk_id": "84677e4e1b12d40dc35426993e0e3ddfe9dcfb509a89db8e1c99429492ec1f9b",
+      "doi": "10.3892/mmr.2014.2070",
+      "title": "Anti-inflammatory effect of resveratrol on adjuvant arthritis rats with abnormal immunological function via the reduction of cyclooxygenase-2 and prostaglandin E2",
+      "section_title": "References",
+      "text": "phosphatidylcholine and NSAIDs as a novel strategy to reduce\ngastrointestinal toxicity. Drugs Today (Barc) 45: 877-890,\n2009.\n28.\tHalf EE and Arber N: Chemoprevention of colorectal cancer:\ntwo steps forward, one step back? Future Oncol 2: 697-704,\n2006.\n29.\tBjarnason I, Macpherson A, Rotman H, Schupp J and Hayllar J:\nA randomized, double-blind, crossover comparative endoscopy\nstudy on the gastroduodenal tolerability of a highly specific\ncyclooxygenase-2 inhibitor, flosulide, and naproxen. Scand J\nGastroenterol 32: 126-130, 1997.\n30.\tGheorghe KR, Thurlings RM, Westman M, Boumans MJ,\nMalmström V, Trollmo C, Korotkova M, Jakobsson PJ and\nTak PP: Prostaglandin E2 synthesizing enzymes in rheumatoid\narthritis B cells and the effects of B cell depleting therapy on\nenzyme expression. PLoS One 6: e16378, 2011.\n31.\tBeavis PA, Gregory B, Green P, Cribbs AP, Kennedy A,\nAmjadi P, Palfreeman AC, Feldmann M and Brennan FM:\nResistance to regulatory T cell‑mediated suppression in rheu­\nmatoid arthritis can be bypassed by ectopic foxp3 expression\nin pathogenic synovial T cells. Proc Natl Acad Sci USA 108:\n16717‑16722, 2011.\n32.\tNakayama H, Yaguchi T, Yoshiya S and Nishizaki T: Resveratrol",
+      "char_start": 30301,
+      "char_end": 31490,
+      "metadata": {
+        "page_number": 7,
+        "bbox": [
+          304.72,
+          53.0,
+          555.06,
+          671.29
+        ],
+        "is_table": true,
+        "is_caption": false,
+        "is_footnote": false
+      }
+    },
+    {
+      "chunk_id": "99515023ecbb42594bc2aecaad2ca063168160f45ca0280c9613ef020ade9c7e",
+      "doi": "10.3892/mmr.2014.2070",
+      "title": "Anti-inflammatory effect of resveratrol on adjuvant arthritis rats with abnormal immunological function via the reduction of cyclooxygenase-2 and prostaglandin E2",
+      "section_title": "References",
+      "text": "induces apoptosis MH7A human rheumatoid arthritis synovial\ncells in a sirtuin 1‑dependent manner. Rheumatol Int 32: 151‑157,\n2007.",
+      "char_start": 31491,
       "char_end": 31621,
       "metadata": {
         "page_number": 7,
