@@ -1,0 +1,56 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PassageChunk",
+  "type": "object",
+  "properties": {
+    "chunk_id": {
+      "type": "string",
+      "description": "Unique SHA-256 hash or composite key (doi_sha256 + section_index + chunk_index)"
+    },
+    "doi": {
+      "type": "string",
+      "description": "Digital Object Identifier of the source paper"
+    },
+    "title": {
+      "type": "string",
+      "description": "Title of the source paper"
+    },
+    "section_title": {
+      "type": "string",
+      "description": "Heading or section title where the chunk appears (e.g., 'Abstract', 'Methods', 'Results')"
+    },
+    "text": {
+      "type": "string",
+      "description": "Exact verbatim text content of the passage chunk"
+    },
+    "char_start": {
+      "type": "integer",
+      "description": "Character offset start index within the parsed raw text of the document"
+    },
+    "char_end": {
+      "type": "integer",
+      "description": "Character offset end index within the parsed raw text of the document"
+    },
+    "metadata": {
+      "type": "object",
+      "properties": {
+        "page_number": {
+          "type": "integer"
+        },
+        "bbox": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "description": "Bounding box coordinates [x0, y0, x1, y1] if available"
+        },
+        "is_table": {
+          "type": "boolean",
+          "default": false
+        }
+      },
+      "required": ["page_number"]
+    }
+  },
+  "required": ["chunk_id", "doi", "section_title", "text", "char_start", "char_end", "metadata"]
+}

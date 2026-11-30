@@ -1,0 +1,30 @@
+[
+  {
+    "doi": "10.1038/s41586-020-2649-2",
+    "title": "An accurate structure prediction for protein folding with AlphaFold",
+    "filename": "pilot_paper_1.pdf",
+    "status": "pending_download",
+    "sha256": ""
+  },
+  {
+    "doi": "10.1126/science.abj1541",
+    "title": "Highly accurate protein structure prediction with AlphaFold",
+    "filename": "pilot_paper_2.pdf",
+    "status": "pending_download",
+    "sha256": ""
+  },
+  {
+    "doi": "10.1016/j.cell.2021.05.021",
+    "title": "The AlphaFold Database: expansion and access",
+    "filename": "pilot_paper_3.pdf",
+    "status": "pending_download",
+    "sha256": ""
+  },
+  {
+    "doi": "10.1038/s41592-021-01265-x",
+    "title": "ColabFold: making protein folding accessible to all",
+    "filename": "pilot_paper_4.pdf",
+    "status": "pending_download",
+    "sha256": ""
+  }
+]
