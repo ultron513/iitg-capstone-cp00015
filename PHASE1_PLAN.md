@@ -1,44 +1,51 @@
 # Phase 1 Execution Plan & Status Tracker (CP00015 - Track A1)
 
-**Student:** Asish Kumar Patra (Roll No: 23035010036)  
-**Role:** Corpus Lead (Track A1)  
+**Student Developer:** Asish Kumar Patra (Roll No: `23035010036`)  
+**Assigned Role:** Corpus Lead (Track A1)  
+**Project Code:** CP00015 — *Building an AI That Cannot Lie*  
+**Academic Cohort:** IITG OES B.Sc. (Hons.) Data Science & AI (2026–2027)  
+**Assigned Branch:** `track-a1-asish`  
 **Target Completion Date:** December 20, 2026  
-**Repository Branch:** `track-a1-asish`  
 
 ---
 
-## Executive Summary
+## 1. Executive Summary & Sprint Strategy
 
-To compress the 12-week Phase I schedule into a high-intensity **20-day sprint ending December 20, 2026**, this execution plan establishes the foundational data architecture, parsing pipeline, and verification harness for **CP00015 (Building an AI That Cannot Lie)**.
+Originally structured as a 12-week Phase I rollout, allocation timing requires compressing deliverables into an intensive **20-day sprint ending December 20, 2026**. Track A1 establishes the rigorous foundational data extraction pipeline, converting raw scientific literature into immutable, verifiable passage chunks equipped with exact character offsets and cryptographic provenance hashes.
 
 ---
 
-## 20-Day Timeline & Milestone Breakdown
+## 2. 20-Day Accelerated Execution Timeline
 
-| Sprint | Dates | Focus Area | Deliverables & Status |
+| Sprint | Dates | Milestone Focus | Core Deliverables & Artifacts |
 | :--- | :--- | :--- | :--- |
-| **Sprint 1** | Nov 30 – Dec 6 | **Schema & Baseline Parser** | • `schema_v1.json` (PassageChunk contract)<br>• `doi_manifest.json` (4 pilot papers)<br>• `ingestion/parser.py` (PyMuPDF engine)<br>• Unit test suite (`tests/test_parser.py`) |
-| **Sprint 2** | Dec 7 – Dec 13 | **Parsing Fidelity & Layouts** | • Character offset indexing & SHA-256 verification<br>• Two-column layout & caption/footnote handling<br>• Mid-Audit 1: ≥ 99% span accuracy verification |
-| **Sprint 3** | Dec 14 – Dec 20 | **Freezing & Reporting** | • Batch ingestion runner for 4+ pilot papers<br>• Tag `v1.0-phase1` in Git<br>• Report I drafting & Viva 1 preparation |
+| **Sprint 1** | Nov 30 – Dec 6 | **Schema & Baseline Parser** | • `schema_v1.json` (`PassageChunk` contract)<br>• `doi_manifest.json` (4 pilot papers)<br>• `ingestion/parser.py` (PyMuPDF engine)<br>• Comprehensive test suite (`tests/`) |
+| **Sprint 2** | Dec 7 – Dec 13 | **Parsing Fidelity & Layouts** | • Absolute character offset index validation<br>• Section header & table detection heuristics<br>• Mid-Audit 1: $\ge 99\%$ span fidelity verification |
+| **Sprint 3** | Dec 14 – Dec 20 | **Freezing & Reporting** | • Batch corpus processing (4+ papers)<br>• Git tag `v1.0-phase1`<br>• Technical Report I & Viva 1 preparation |
 
 ---
 
-## Technical Specifications & Module Architecture
+## 3. Technical Specifications & Module Architecture
 
-### 1. Data Contract (`schema_v1.json`)
-The `PassageChunk` schema mandates:
-- Unique SHA-256 `chunk_id` derived from DOI, section index, and character spans.
-- Exact character offsets (`char_start`, `char_end`) for downstream citation verification.
-- Metadata including page numbers, bounding boxes, and table flags.
+### Data Contract (`schema_v1.json`)
+Every extracted passage chunk strictly conforms to the JSON schema, guaranteeing:
+- **`chunk_id`**: 64-character SHA-256 hash combining DOI, page number, and span indices.
+- **`doi` & `title`**: Cryptographic linkage to official registry entries.
+- **`char_start` & `char_end`**: Exact positional offsets within the source text for citation verification.
+- **`metadata`**: Page number, bounding box coordinates `[x0, y0, x1, y1]`, and table density flags.
 
-### 2. Ingestion Module (`ingestion/parser.py`)
-- Built on **PyMuPDF (`fitz`)**.
-- Extracts text blocks with positional bounding boxes.
-- Computes SHA-256 file hashes to guarantee provenance integrity.
+### Core Ingestion Module (`ingestion/parser.py`)
+- Engineered in Python using PyMuPDF (`fitz`).
+- Pre-extracts document text to anchor block searches with zero offset drift.
+- Incorporates robust heuristic classifiers for section title inference and table structure identification.
 
 ---
 
-## Next Steps for Execution
-1. Download or place the 4 pilot PDFs in `data/pilot_papers/`.
-2. Run parser batch processing over pilot papers.
-3. Conduct span accuracy audit against raw text.
+## 4. Verification & Quality Assurance Benchmarks
+
+- **Span Fidelity Target:** $\ge 99.0\%$ match between extracted chunk text and raw document strings.
+- **Test Coverage:** Automated unit test suite verifying hashing, schema validation, and heuristic accuracy.
+- **Zero-Hallucination Compliance:** Designed to seamlessly feed downstream retrieval (Track A2) and isolation verification gates (Track C1).
+
+---
+*Co-Authored-By: Claude Code <noreply@anthropic.com>*
