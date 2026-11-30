@@ -1,0 +1,13 @@
+CONTINUING PROJECTS ONLY: copy the entry below into references.bib, replace
+all sample details, and cite it in main.tex using \citep{previouscapstonereport}.
+Use the actual preceding course, title, phase, year and trimester. Add one
+entry for each earlier report you cite. Do not copy this explanatory text.
+
+@techreport{previouscapstonereport,
+  author      = {Your Full Name},
+  title       = {Your Main Project Title: Project Phase I},
+  institution = {Indian Institute of Technology Guwahati},
+  type        = {B.Sc. (Honours) Capstone Report, DA487},
+  year        = {2026},
+  note        = {Roll number: XXXXXXXXX; registration trimester: 10}
+}

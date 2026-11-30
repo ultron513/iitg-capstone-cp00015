@@ -46,6 +46,11 @@ cp00015/
 │   └── parsed_output/         # Structured JSON chunks with character offsets & SHA-256
 ├── ingestion/
 │   └── parser.py              # Core Corpus Ingestion module (Track A1 owner)
+├── report_phase1/
+│   ├── main.tex               # Official IITG B.Sc. (Hons.) DS&AI DA487 LaTeX report
+│   ├── student_details.tex    # Course, trimester, and mentor metadata
+│   ├── references.bib         # Verified BibTeX bibliography
+│   └── figures/               # Vector architecture and benchmark figures
 ├── tests/
 │   ├── test_parser.py         # Unit tests for SHA-256, chunking, and corpus span parity
 │   └── test_parser_robust.py  # Two-column, caption/footnote, table, and split/merge tests

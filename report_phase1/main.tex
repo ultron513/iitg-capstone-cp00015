@@ -1,0 +1,416 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% IIT Guwahati | Online B.Sc. (Honours) Data Science and Artificial Intelligence
+% Capstone report template: DA487, DA488 and DA489
+% Adapted from the supplied M.Tech. Data Science Phase I report template.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\documentclass{article}
+
+% Always use the "preprint" option: it shows your name and removes line numbers.
+% Do not use the default (anonymous) or "final" options.
+\usepackage[preprint]{neurips_2026}
+
+\usepackage[utf8]{inputenc} % allow utf-8 input
+\usepackage[T1]{fontenc}    % use 8-bit T1 fonts
+\usepackage{courier}        % scalable monospaced font for email/code text
+\usepackage{hyperref}       % hyperlinks
+\usepackage{url}            % simple URL typesetting
+\usepackage{booktabs}       % professional-quality tables
+\usepackage{amsmath}        % equations
+\usepackage{amssymb}        % blackboard math symbols
+\usepackage{nicefrac}       % compact symbols for 1/2, etc.
+\usepackage{microtype}      % microtypography
+\usepackage{xcolor}         % colors
+\usepackage{graphicx}       % figures
+
+% Student settings and submission metadata.
+\newif\ifshowguide
+\newif\ifwithmentor
+\input{student_details}
+
+% Course name and code are independent of the project's own stage.
+\ifnum\CourseNumber<1 \PackageError{capstone}{CourseNumber must be 1, 2 or 3}{}\fi
+\ifnum\CourseNumber>3 \PackageError{capstone}{CourseNumber must be 1, 2 or 3}{}\fi
+\ifnum\ProjectStages<1 \PackageError{capstone}{ProjectStages must be 1, 2 or 3}{}\fi
+\ifnum\ProjectStages>3 \PackageError{capstone}{ProjectStages must be 1, 2 or 3}{}\fi
+\ifnum\ProjectStage<1 \PackageError{capstone}{ProjectStage must be at least 1}{}\fi
+\ifnum\ProjectStage>\ProjectStages
+  \PackageError{capstone}{ProjectStage cannot exceed ProjectStages}{}\fi
+\newcommand{\CourseCode}{\ifcase\CourseNumber\or DA487\or DA488\or DA489\fi}
+\newcommand{\CoursePhase}{\ifcase\CourseNumber\or I\or II\or III\fi}
+\newcommand{\CourseName}{Capstone Project -- Phase~\CoursePhase}
+\newcommand{\ProjectPhase}{\ifcase\ProjectStage\or I\or II\or III\fi}
+\newcommand{\ProjectStageText}{%
+  \ifnum\ProjectStages=1 Standalone project\else
+  Phase~\ProjectPhase{} of a project covering \ProjectStages{} Capstone courses\fi}
+\hypersetup{hidelinks,
+  pdftitle={CP00015 Phase I Capstone Report - Asish Kumar Patra},
+  pdfauthor={Asish Kumar Patra, Indian Institute of Technology Guwahati}}
+
+% Replace the conference notice with a programme-specific footer.
+\makeatletter
+\def\@noticestring{B.Sc.\ (Honours) Data Science and Artificial Intelligence,
+  \CourseCode{} Capstone Report, IIT Guwahati.}
+\makeatother
+
+% ---------------------------------------------------------------------------
+% Guidance boxes. Set to \showguidefalse before submission.
+\newcommand{\guide}[1]{%
+  \ifshowguide
+    \par\medskip\noindent
+    \fcolorbox{blue!50}{blue!4}{%
+      \begin{minipage}{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}
+        \small\color{blue!55!black}\textbf{Guidance.} #1
+      \end{minipage}}%
+    \par\medskip
+  \fi}
+% ---------------------------------------------------------------------------
+
+\title{\ProjectTitle\ifnum\ProjectStages>1\\[0.25em]
+  {\large Project Phase~\ProjectPhase}\fi}
+
+\author{%
+  \StudentName{} (Roll Number: \RollNumber) \\
+  B.Sc.\ (Honours) Data Science and Artificial Intelligence \\
+  Indian Institute of Technology Guwahati, India \\
+  \texttt{\StudentEmail}
+  \ifwithmentor
+    \AND
+    Mentor: \MentorName \\
+    \MentorAffiliation \\
+    \texttt{\MentorEmail}
+  \fi
+}
+
+\begin{document}
+
+\maketitle
+
+\noindent\textbf{Course:} \CourseCode{} --- \CourseName\\
+\textbf{Registration trimester:} \RegistrationTrimester\quad
+\textbf{Academic session:} \AcademicSession\\
+\textbf{Project arrangement:} \ProjectStageText\\
+\textbf{Submission date:} \SubmissionDate
+
+\begin{abstract}
+  Large Language Models (LLMs) frequently generate fluent biomedical summaries that invent citations, transpose drug concentrations, or omit assay context because standard Retrieval-Augmented Generation (RAG) lacks deterministic grounding from raw source spans. Project CP00015 addresses this failure by decoupling literature synthesis into four isolated agents---Retriever, Extractor, Context-Isolated Verifier, and Survivors-Only Synthesizer---where every claimed field is checked against verbatim source sentences via a raw-source bypass. This DA487 (Phase~I) report presents the Track~A1 Corpus Lead foundation: frozen Week-1 Pydantic v2 and JSON Schema contracts (\texttt{contracts/v1.0/}), a column-aware and stateful section-splitting Portable Document Format (PDF) parser (\texttt{ingestion/parser.py}), Secure Hash Algorithm 256-bit (SHA-256) provenance manifests, and companion canonical raw-text exports (\texttt{*\_raw.txt}). Evaluated across 54 pages of four Class~[A] open-access Rheumatoid Arthritis (RA) phytochemical papers, Track~A1 extracts 354 coherent \texttt{PassageChunk} records with 100.00\% verbatim character-span parity (exceeding the $\ge 99\%$ target), eliminates all 30 oversized blocks ($>1200$ characters), reduces \texttt{Body Section} fallback labels from 92.29\% to 8.76\%, and passes all 12 automated unit and layout stress tests. Phase~II (DA488) will scale ingestion to 40+ disjoint papers with Geneal.\ Res.\ Open Bibliographic Data (GROBID) fallback and table linearization.
+\end{abstract}
+
+\noindent\textbf{Keywords:} Scientific literature ingestion, verbatim span provenance, multi-agent verification, Rheumatoid Arthritis phytochemicals, symbolic AI contracts.
+
+%===============================================================================
+\section{Introduction}
+\label{sec:intro}
+
+\paragraph{Motivation.}
+Rheumatoid Arthritis (RA) is a chronic systemic autoimmune disorder affecting roughly 0.5--1\% of adults globally, driven by shared-epitope human leukocyte antigen (HLA-DR1/DR4) alleles, anti-citrullinated protein antibodies (ACPA), and downstream inflammatory signaling via Janus kinase~1 / signal transducer and activator of transcription~3 (JAK1/STAT3), nuclear factor kappa-B (NF-$\kappa$B), cyclooxygenase-2 (COX-2), and 5-lipoxygenase (5-LOX). Because 30--40\% of treated patients fail to reach lasting remission, multi-target botanical compounds such as curcumin, triptolide, resveratrol, and berberine are actively investigated in preclinical RA literature \citep{ahn2015curcumin,fan2016triptolide,chen2014resveratrol,elkomy2022berberine}. Synthesizing quantitative dose--target--outcome evidence across this corpus with Large Language Models (LLMs) fails when upstream PDF parsing breaks two-column reading order, strips section hierarchy, or introduces character-offset drift, preventing downstream Natural Language Inference (NLI) verifiers from auditing extracted claims against raw sentences.
+
+\paragraph{Problem statement.}
+Standard block-level PDF extractors lack layout-aware reading order, stateful section propagation, and deterministic offset verification, causing silent character-span drift and fragmented passage retrieval. Track~A1 solves this by designing a deterministic, schema-enforced PDF ingestion engine that converts peer-reviewed biomedical papers into bounded, section-aware \texttt{PassageChunk} objects and canonical raw-text bundles with $\ge 99\%$ verbatim span parity and cryptographic SHA-256 provenance.
+
+\paragraph{Objectives.}
+Project CP00015 spans three sequential 12-credit Capstone courses (DA487, DA488, DA489). Each course owns a distinct measurable objective supporting the zero-fabrication pipeline, summarized in Table~\ref{tab:objectives}.
+
+\begin{table}[h]
+  \caption{Project objectives, course mapping, and verified Phase~I status for CP00015 Track~A1.}
+  \label{tab:objectives}
+  \centering
+  \begin{tabular}{p{0.05\linewidth}p{0.49\linewidth}p{0.11\linewidth}p{0.23\linewidth}}
+    \toprule
+    No. & Major objective & Course & Status \\
+    \midrule
+    O1 & Freeze Week-1 contracts (\texttt{schema\_v1.json}, Pydantic v2 \texttt{PassageChunk}), curate 4 Class~[A] RA pilot papers, and build a PyMuPDF section-aware parser achieving $\ge 99\%$ span parity with two-column/caption/footnote stress tests. & DA487 (Phase I) & Completed (100.00\% span parity; 12/12 tests pass; tag \texttt{v1.0-phase1}) \\
+    O2 & Scale corpus to 40+ document-disjoint papers with SHA-256 splits, add GROBID fallback for noisy scans, and linearize multi-row assay tables at $\ge 99\%$ span fidelity. & DA488 (Phase II) & Planned (Weeks 13--24) \\
+    O3 & Wire live streaming ingestion to Track~A2, run incremental SHA-256 fingerprinting, evaluate the locked 15-paper blind test split, and freeze Docker deployment. & DA489 (Phase III) & Planned (Weeks 25--36) \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\paragraph{Work completed for the current Capstone course.}
+For DA487 (Phase~I), the following deliverables were implemented and verified on branch \texttt{track-a1-asish}:
+\begin{itemize}
+  \item Frozen Week-1 data contracts in \texttt{contracts/v1.0/schema\_v1.json} (12 extraction fields with International System of Units [SI] concentration enums) and \texttt{contracts/v1.0/interfaces.py} (Pydantic v2 \texttt{PassageChunk}, \texttt{ExtractedRow}, \texttt{Verdict}, \texttt{EvidenceRecord}, and deterministic mock fixtures).
+  \item Curated four open-access, peer-reviewed Class~[A] RA phytochemical PDFs in \texttt{doi\_manifest.json} with verified Digital Object Identifiers (DOIs), PubMed Central identifiers (PMCIDs), and SHA-256 digests.
+  \item Engineered \texttt{ingestion/parser.py} (\texttt{PDFParser}) featuring span-level column-gutter splitting, column-aware ordering, stateful section tracking, PyMuPDF \texttt{find\_tables()} integration, bounded chunk merging/splitting ($\le 1200$ chars), and companion \texttt{*\_raw.txt} exports for zero-PyMuPDF downstream consumption.
+  \item Built an automated validation suite (\texttt{scripts/validate\_chunks.py}), baseline-vs.-upgraded benchmark runner (\texttt{scripts/benchmark\_phase1.py}), 12 \texttt{pytest} unit and stress tests, and GitHub Actions Continuous Integration (\texttt{.github/workflows/ci.yml}), achieving 100.00\% span parity across all 354 pilot chunks.
+\end{itemize}
+
+\paragraph{Progress beyond earlier reports.}
+First stage of this project: no prior Capstone report precedes DA487. All work reported here establishes the Phase~I baseline for subsequent DA488 and DA489 evaluation.
+
+%===============================================================================
+\section{Literature Review}
+\label{sec:lit}
+
+\paragraph{Information retrieval foundations and evaluation rigor.}
+Classical retrieval systems rely on exact term matching (such as Best Matching 25 [BM25]) paired with formal precision, recall, and harmonic $F_1$ metrics \citep{manning2008introduction,vanrijsbergen1979information}. While sparse lexical retrieval captures exact chemical names and numerical doses (e.g., ``20~$\mu$M'' or ``COX-2''), it misses biological paraphrases unless fused with dense transformer embeddings \citep{vaswani2017attention}. Crucially, retrieval effectiveness degrades sharply when upstream PDF ingestion emits fragmented 1-line equation tokens or mixes two-column sentences across column boundaries.
+
+\paragraph{Efficient LLM adaptation and grounded extraction.}
+Parameter-efficient fine-tuning via Low-Rank Adaptation (LoRA) \citep{hu2022lora} and 4-bit NormalFloat Quantized LoRA (QLoRA) \citep{dettmers2023qlora} enables 7B--8B language models to fit on 16--24~GB GPUs for structured biomedical JSON extraction. However, even constrained JSON decoding can still misbind a compound to the wrong assay concentration or hallucinate an unstated dose when fed noisy chunks lacking explicit section provenance (e.g., confusing \emph{Methods} cell-culture priming doses with \emph{Results} $\text{IC}_{50}$ outcomes).
+
+\paragraph{Dataset governance, annotation reliability, and RA botanical literature.}
+\citet{gebru2021datasheets} establish rigorous datasheet documentation standards—recording source URLs, licensing, collection protocols, and ethical constraints—to prevent silent data contamination, while \citet{cohen1960coefficient} formalizes inter-annotator agreement ($\kappa$) required before locking gold-standard extraction corpora. In Rheumatoid Arthritis phytochemical research, open-access peer-reviewed studies routinely report heterogeneous layouts: two-column PLOS~ONE articles with multi-page metabolite tables \citep{ahn2015curcumin}, MDPI journals with structured numbered subsections and ``$N$ of $M$'' page footers \citep{fan2016triptolide,elkomy2022berberine}, and condensed medical reports with dense statistical tables \citep{chen2014resveratrol}.
+
+\paragraph{Research gap.}
+Prior extraction pipelines either assume clean plain-text abstracts—ignoring complex PDF tables, running headers, and two-column layouts—or invoke heuristic block splitters with silent character-search fallbacks (\texttt{str.find()} returning \texttt{-1}) that corrupt offset provenance. As summarized in Table~\ref{tab:lit_comp}, Track~A1 closes this gap by combining symbolic layout ordering, stateful heading propagation, strict chunk-length bounds, and deterministic SHA-256 raw-text pairing so downstream NLI verification never relies on unverified offsets.
+
+\begin{table}[h]
+  \caption{Thematic comparison of prior literature ingestion approaches against Track~A1.}
+  \label{tab:lit_comp}
+  \centering
+  \begin{tabular}{p{0.26\linewidth}p{0.18\linewidth}p{0.19\linewidth}p{0.25\linewidth}}
+    \toprule
+    Approach & Column-Aware Order & Stateful Sectioning & Span \& SHA-256 Guarantee \\
+    \midrule
+    Plain-text / abstract RAG \citep{manning2008introduction} & Not applicable & None & None (loses full-text tables) \\
+    Naive block dump (Baseline~v0) & Partial (PyMuPDF) & Stateless (92.3\% fallback) & Fragile (\texttt{find()} drift risk) \\
+    Track~A1 Parser (Ours) & Yes (gutter-split) & Yes (8.76\% fallback) & 100\% asserted + \texttt{*\_raw.txt} \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+%===============================================================================
+\section{Problem Formulation}
+\label{sec:formulation}
+
+In accordance with the CP00015 governance architecture, symbolic Artificial Intelligence (AI) rules wrap statistical Machine Learning (ML) components ($\text{ML} \subset \text{AI}$). Track~A1 operates purely within the deterministic symbolic AI boundary: given a peer-reviewed PDF document $d$ with registered metadata $(\text{DOI}_d, \text{title}_d)$, the parser constructs a canonical reading-order raw text string $T_d$ and emits an ordered sequence of passage chunks $\mathcal{C}_d = \{c_1, c_2, \dots, c_N\}$. Each chunk $c_i$ is constrained by the frozen Pydantic v2 \texttt{PassageChunk} contract as a tuple $(id_i, \text{DOI}_d, s_i, t_i, a_i, b_i, m_i)$, where $s_i$ is the active section label, $t_i$ is the verbatim text ($1 \le |t_i| \le L_{\max}$ with $L_{\max}=1200$ characters), $[a_i, b_i)$ is the byte/character span in $T_d$, and $m_i$ records page number, bounding box, and boolean flags (\texttt{is\_table}, \texttt{is\_caption}, \texttt{is\_footnote}).
+
+\paragraph{Evaluation metrics.}
+To guarantee zero silent offset fabrication for downstream Track~C1 verification, primary acceptance is governed by exact \emph{verbatim span parity accuracy}:
+\begin{equation}
+  \label{eq:span_acc}
+  \text{Acc}_{\text{span}}(d) = \frac{1}{N} \sum_{i=1}^{N} \mathbb{I}\!\left(T_d[a_i : b_i] = t_i \;\land\; 0 \le a_i < b_i \;\land\; b_{i-1} \le a_i\right) \times 100\%,
+\end{equation}
+with acceptance criterion $\text{Acc}_{\text{span}} \ge 99.0\%$. Unlike fuzzy string similarity or token overlap, Eq.~\eqref{eq:span_acc} rejects any single-character drift, overlapping span, or empty chunk. Structural heading and table detection quality follows standard Precision ($P$), Recall ($R$), and $F_1$ \citep{vanrijsbergen1979information}:
+\begin{equation}
+  \label{eq:f1}
+  P = \frac{\text{TP}}{\text{TP}+\text{FP}}, \qquad
+  R = \frac{\text{TP}}{\text{TP}+\text{FN}}, \qquad
+  F_1 = \frac{2PR}{P+R}.
+\end{equation}
+Cryptographic provenance links each source PDF $f_d$, raw canonical text $T_d$, and chunk $c_i$ on zero-indexed page $p_i$ via SHA-256 digests:
+\begin{equation}
+  \label{eq:sha}
+  h_{\text{file}}(d) = \text{SHA-256}(\text{bytes}(f_d)), \qquad
+  id_i = \text{SHA-256}\!\left(\text{DOI}_d \parallel p_i \parallel a_i \parallel b_i\right).
+\end{equation}
+Auxiliary quality diagnostics track mean chunk length (characters), short-fragment rate ($|t_i| < 15$ characters), \texttt{Body Section} fallback rate ($s_i = \text{``Body Section''}$), and oversized-block count ($|t_i| > 1200$).
+
+%===============================================================================
+\section{Data}
+\label{sec:data}
+
+Following \citet{gebru2021datasheets} and CP00015 Four-Pillar Data Governance, all four pilot papers were sourced exclusively from open-access, peer-reviewed Class~[A] archives containing zero real patient records or Protected Health Information (PHI). Raw PDFs are stored immutably in \texttt{data/pilot\_papers/} and registered in \texttt{doi\_manifest.json} with SHA-256 checksums, physically segregated from parsed outputs in \texttt{data/parsed\_output/}. Because Track~A1 is a deterministic rule-based ingestion module (no learned weights), all four pilot papers serve as the Phase~I engineering and span-parity evaluation set, while Phase~II (40+ papers) and the locked 15-paper held-out blind evaluation split remain physically isolated for Phases~II and III to prevent metric leakage.
+
+\begin{table}[h]
+  \caption{Summary of the Class~[A] Rheumatoid Arthritis phytochemical pilot corpus (54 pages total).}
+  \label{tab:data}
+  \centering
+  \footnotesize
+  \setlength{\tabcolsep}{4pt}
+  \resizebox{\linewidth}{!}{%
+  \begin{tabular}{@{}lllll@{}}
+    \toprule
+    File & DOI & PMCID & Compound / Axis & Licence / Access \\
+    \midrule
+    \texttt{pilot\_paper\_1.pdf} \citep{ahn2015curcumin} & \texttt{10.1371/journal.pone.0145539} & PMC4696817 & Curcumin (RA-FLS; 17~pp.) & PLOS ONE (CC-BY~4.0) \\
+    \texttt{pilot\_paper\_2.pdf} \citep{fan2016triptolide} & \texttt{10.3390/ijms17040498} & PMC4848954 & Triptolide (TREM-1; 14~pp.) & MDPI IJMS (CC-BY~4.0) \\
+    \texttt{pilot\_paper\_3.pdf} \citep{chen2014resveratrol} & \texttt{10.3892/mmr.2014.2070} & --- & Resveratrol (COX-2; 7~pp.) & Spandidos MMR (OA) \\
+    \texttt{pilot\_paper\_4.pdf} \citep{elkomy2022berberine} & \texttt{10.3390/pharmaceutics14030563} & PMC8951435 & Berberine (nanogel; 16~pp.) & MDPI Pharm.\ (CC-BY~4.0) \\
+    \bottomrule
+  \end{tabular}}
+\end{table}
+
+Preprocessing preserves exact verbatim source characters (without lossy Unicode rewriting) so Track~C1's NLI verifier receives raw source text identical to the PDF text layer. A representative \texttt{PassageChunk} record contains a 64-character hex \texttt{chunk\_id}, \texttt{doi}, \texttt{title}, inferred \texttt{section\_title}, verbatim \texttt{text}, integer offsets \texttt{char\_start}/\texttt{char\_end}, and \texttt{metadata} (\texttt{page\_number}, 4-element \texttt{bbox}, \texttt{is\_table}, \texttt{is\_caption}, \texttt{is\_footnote}), which adapts directly to the Week-1 \texttt{PassageChunk(chunk\_id, paper\_id, section, text, span)} Pydantic v2 interface via \texttt{PassageChunk.from\_parser\_dict()}.
+
+%===============================================================================
+\section{Methodology}
+\label{sec:method}
+
+\paragraph{Baseline v0 (raw block extraction).}
+We compare against our initial Phase~I baseline (\texttt{Baseline~v0}), which extracts PyMuPDF \texttt{page.get\_text("blocks")}, locates each block in \texttt{page.get\_text()} via \texttt{str.find()} with a silent fallback (\texttt{char\_start = last\_end}), and applies a stateless substring keyword check on the current block alone. This baseline represents standard naive PDF chunking and directly exposes fragmentation, oversized bibliography blocks, and section-loss failures.
+
+\paragraph{Upgraded Track~A1 pipeline.}
+Figure~\ref{fig:pipeline} illustrates the upgraded deterministic architecture implemented in \texttt{ingestion/parser.py}:
+\begin{enumerate}
+  \item \textbf{Span-level gutter splitting \& column ordering:} Using PyMuPDF \texttt{page.get\_text("dict")} and \texttt{page.find\_tables()}, non-table lines whose spans cross a horizontal column gutter ($\ge 18$~pt gap across page midpoint) are split, and blocks are partitioned into mutually exclusive wide, left-column, and right-column sets (\texttt{\_order\_page\_columns}). This prevents duplicate-block span collisions and interleaved cross-column sentences.
+  \item \textbf{Canonical text assembly (\texttt{\_build\_canonical\_corpus}):} Ordered blocks are joined deterministically with newlines to construct $T_d$ in a single pass, assigning exact offsets $[a_i, b_i)$ during assembly rather than post-hoc \texttt{str.find()} searches. Both \texttt{*\_chunks.json} and companion \texttt{*\_raw.txt} are persisted atomically.
+  \item \textbf{Layout classification \& stateful section tracking:} Repeated top/bottom-margin running headers ($<8\%$ or $>92\%$ page height across $\ge 2$ pages), arXiv stamps, and journal page footers (\texttt{"1 / 17"}, \texttt{"2 of 14"}) are filtered from emitted chunks while preserving offset alignment in $T_d$. Section headings are identified via multi-line section-number merging (\texttt{"1\textbackslash nIntroduction"}), word-boundary section patterns, numbered heading regex, and font-size/boldness signals guarded against sentence starters (\texttt{\_SENTENCE\_STARTER\_RE}), author affiliations, and math expressions. Active headings propagate forward across body paragraphs.
+  \item \textbf{Bounded chunking \& strict span assertion:} Contiguous body blocks (or contiguous non-caption table rows) within the same page, column, and section are merged up to $L_{\max} = 1200$ characters, while oversized single blocks ($>1200$ characters) are split along newline/whitespace boundaries via \texttt{\_emit\_bounded\_spans}. Every emitted chunk undergoes an explicit \texttt{full\_doc\_text[a:b] == text} assertion before hashing \texttt{chunk\_id}.
+\end{enumerate}
+
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=0.98\linewidth]{figures/pipeline.pdf}
+  \caption{Track~A1 deterministic ingestion architecture (\texttt{ingestion/parser.py}). Raw Class~[A] PDFs pass through column-ordered layout parsing, stateful section propagation, and bounded span-safe chunking to produce schema-validated \texttt{PassageChunk} records and companion \texttt{*\_raw.txt} files for the Track~C1 raw-source bypass.}
+  \label{fig:pipeline}
+\end{figure}
+
+%===============================================================================
+\section{Experiments and Results}
+\label{sec:results}
+
+\subsection{Experimental setup}
+All experiments ran offline on Windows using Python~3.14.5, \texttt{pymupdf}~2.2, \texttt{pydantic}~2.14.4, and \texttt{pytest}~9.2.0. Track~A1 uses purely deterministic symbolic rules (no neural training, zero random seeds, and identical outputs across repeated invocations; hence, single deterministic pass metrics are reported per PDF rather than multi-seed variance). Thresholds ($L_{\max} = 1200$ characters, $8\%$ margin height, $18$~pt gutter gap, $1.15\times$ heading font ratio) were configured from document typography invariants without tuning against the locked Phase~III blind evaluation split.
+
+\subsection{Results}
+Across all four Class~[A] RA papers (54 pages), Table~\ref{tab:results} and Figure~\ref{fig:benchmark} compare \texttt{Baseline~v0} against \texttt{Upgraded Track~A1} (frozen in \texttt{benchmarks/phase1\_baseline\_vs\_upgraded.csv}), and Table~\ref{tab:perpaper} reports per-paper performance (\texttt{benchmarks/phase1\_corpus\_metrics.csv}).
+
+\begin{table}[h]
+  \caption{Aggregate Phase~I comparison on the 4-paper RA corpus (54 pages; deterministic execution).}
+  \label{tab:results}
+  \centering
+  \footnotesize
+  \setlength{\tabcolsep}{5pt}
+  \resizebox{\linewidth}{!}{%
+  \begin{tabular}{@{}lcccccc@{}}
+    \toprule
+    Method & Chunks &
+    \begin{tabular}{@{}c@{}}Span\\Parity ($\uparrow$)\end{tabular} &
+    \begin{tabular}{@{}c@{}}Avg.\\Chars ($\uparrow$)\end{tabular} &
+    \begin{tabular}{@{}c@{}}Short\\$<15$c ($\downarrow$)\end{tabular} &
+    \begin{tabular}{@{}c@{}}Body\\Fallback ($\downarrow$)\end{tabular} &
+    \begin{tabular}{@{}c@{}}Blocks\\$>1200$c ($\downarrow$)\end{tabular} \\
+    \midrule
+    Baseline~v0 (Raw Blocks) & 700 & 100.00\% & 257.5 & 6.86\% & 92.29\% & 30 \\
+    Upgraded Track~A1 (Ours) & \textbf{354} & \textbf{100.00\%} & \textbf{500.3} & \textbf{4.52\%} & \textbf{8.76\%} & \textbf{0} \\
+    \bottomrule
+  \end{tabular}}
+\end{table}
+
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=0.96\linewidth]{figures/benchmark_comparison.pdf}
+  \caption{Baseline~v0 versus Upgraded Track~A1 across all four RA pilot papers. Upgraded Track~A1 cuts \texttt{Body Section} fallback by $10.5\times$ (92.29\% to 8.76\%), eliminates all 30 oversized blocks, nearly doubles mean passage size (257.5 to 500.3 characters), and preserves 100.00\% verbatim span parity.}
+  \label{fig:benchmark}
+\end{figure}
+
+\begin{table}[h]
+  \caption{Per-paper frozen metrics from \texttt{benchmarks/phase1\_corpus\_metrics.csv} (\texttt{validate\_chunks.py} pass).}
+  \label{tab:perpaper}
+  \centering
+  \footnotesize
+  \setlength{\tabcolsep}{5pt}
+  \resizebox{\linewidth}{!}{%
+  \begin{tabular}{@{}lccccccc@{}}
+    \toprule
+    Paper & Base & Upgr. &
+    \begin{tabular}{@{}c@{}}Span\\Parity\end{tabular} &
+    \begin{tabular}{@{}c@{}}Avg.\ / Max\\Chars\end{tabular} &
+    \begin{tabular}{@{}c@{}}Body\\Fallback\end{tabular} &
+    \begin{tabular}{@{}c@{}}Tbl / Cap /\\Foot\end{tabular} &
+    \begin{tabular}{@{}c@{}}Time\\(s)\end{tabular} \\
+    \midrule
+    \texttt{pilot\_paper\_1.pdf} & 334 & 91 & 100.00\% & 499.4 / 1197 & 4.40\% & 19 / 5 / 0 & 11.86 \\
+    \texttt{pilot\_paper\_2.pdf} & 105 & 88 & 100.00\% & 518.0 / 1200 & 14.77\% & 1 / 8 / 3 & 6.02 \\
+    \texttt{pilot\_paper\_3.pdf} & 77 & 56 & 100.00\% & 563.6 / 1198 & 12.50\% & 10 / 6 / 2 & 3.93 \\
+    \texttt{pilot\_paper\_4.pdf} & 184 & 119 & 100.00\% & 458.0 / 1199 & 5.88\% & 17 / 14 / 11 & 10.20 \\
+    \bottomrule
+  \end{tabular}}
+\end{table}
+
+\subsection{Analysis}
+Upgraded Track~A1 improves every structural quality metric simultaneously while maintaining 100.00\% span parity (`91/91`, `88/88`, `56/56`, and `119/119` exact matches verified both against live PDFs and companion \texttt{*\_raw.txt} files). First, merging contiguous same-section body paragraphs and multi-page metabolite table rows (\texttt{pilot\_paper\_1.pdf}: 334 raw blocks $\rightarrow$ 91 chunks) raises mean chunk length from 257.5 to 500.3 characters, providing Track~A2's BM25 + dense retriever with coherent semantic passages. Second, splitting giant single-block bibliographies (\texttt{pilot\_paper\_4.pdf} had blocks up to 5,914 characters) caps every chunk at $\le 1200$ characters (0 oversized chunks vs.\ 30 in Baseline~v0). Third, filtering journal page-number formats (\texttt{"1 / 17"}, \texttt{"2 of 14"}) lowers short fragments from 6.86\% to 4.52\% (16/354 chunks), and manual inspection confirms the remaining short chunks are valid sub-headings (\texttt{"Results"}, \texttt{"2.1. Results"}) or figure axis labels (\texttt{"Levels\textbackslash n-1\textbackslash n0\textbackslash n1"}). All 12 unit and synthetic Week~7--9 stress tests (two-column reading order, captions, footnotes, duplicate-block collisions, bold-legend rejection, table grouping, oversized splitting, Pydantic validators, and raw-bundle loading) pass in 31.66~s under \texttt{pytest}.
+
+%===============================================================================
+\section{Discussion and Limitations}
+\label{sec:discussion}
+
+The Phase~I results fully satisfy Objective~O1 ($\ge 99\%$ span parity target exceeded at 100.00\%) and resolve four real engineering defects discovered during internal auditing: (i)~a mutual-exclusion overlap in column partitioning that previously caused a subscript block to emit out-of-order overlapping spans, (ii)~missing SHA-256 verification on stale parsed outputs, (iii)~bold PLOS~ONE figure legends falsely promoted to section headers, and (iv)~dot-named \texttt{contracts/v1.0/} import friction resolved via \texttt{contracts/\_\_init\_\_.py}.
+
+Three limitations remain honestly documented for Phase~II: (1)~runtime increased from 0.52~s (Baseline~v0) to 32.02~s across 54 pages because \texttt{page.find\_tables()} executes vector line-grid detection on every page; (2)~the residual 8.76\% \texttt{Body Section} rate reflects front-matter metadata on page~1 before \texttt{Abstract} or \texttt{Introduction} (intentional to avoid mislabeling author blocks as sections); and (3)~born-digital PDF parsing does not yet handle scanned image-only PDFs lacking embedded text layers, which requires Phase~II GROBID/OCR integration.
+
+%===============================================================================
+\section{Future Work and Next-Phase Plan}
+\label{sec:plan}
+
+Because CP00015 continues across DA488 (Phase~II) and DA489 (Phase~III), Table~\ref{tab:plan} maps the dated DA488 work plan directly to Objective~O2 from Table~\ref{tab:objectives}.
+
+\begin{table}[h]
+  \caption{Phase~II (DA488) execution plan linked to Objective~O2.}
+  \label{tab:plan}
+  \centering
+  \begin{tabular}{p{0.18\linewidth}p{0.06\linewidth}p{0.39\linewidth}p{0.25\linewidth}}
+    \toprule
+    Period & Obj. & Task & Deliverable \\
+    \midrule
+    Jan~2027 (W13--14) & O2 & Scale corpus to 40+ Class~[A] RA PDFs with document-disjoint SHA-256 train/val splits. & Frozen 40-paper manifest \& hash ledger \\
+    Jan--Feb~2027 (W15--18) & O2 & Integrate GROBID XML fallback for noisy/scanned PDFs and row/column table linearization; pass Mid-Audit~2. & GROBID fallback module; $\ge 99\%$ span fidelity \\
+    Feb~2027 (W19--21) & O2 & Resolve noisy scan boundary cases and optimize selective \texttt{find\_tables()} latency. & Edge-case regression tests; latency profile \\
+    Feb--Mar~2027 (W22--24) & --- & Quantify Phase~II vs.\ Phase~I deltas, tag \texttt{v2.0-phase2}, prepare Report~II, video, and Viva~2. & \texttt{v2.0-phase2} tag, Report~II, Viva~2 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\paragraph{Risks and mitigation.}
+\emph{Risk 1: GROBID container or noisy-scan OCR offset drift} --- Mitigated by gating all GROBID outputs through the same \texttt{\_make\_chunk} verbatim span assertion against canonical text and retaining PyMuPDF as deterministic primary path for born-digital PDFs. \emph{Risk 2: Downstream integration lag across Tracks A2/B1/C1} --- Mitigated by freezing Pydantic v2 contracts and deterministic mock fixtures in \texttt{contracts/v1.0/interfaces.py} with CI verification on every commit.
+
+%===============================================================================
+\section{Conclusion}
+\label{sec:conclusion}
+
+This Phase~I (DA487) report established the deterministic, schema-enforced ingestion foundation for Project CP00015 (\emph{Building an AI That Cannot Lie}). By replacing fragile block dumps and silent \texttt{str.find()} fallbacks with a column-aware, stateful section-splitting parser, Pydantic v2 contracts, and SHA-256 raw-text bundles, Track~A1 achieved Objective~O1 with 100.00\% verbatim character-span parity across all 354 chunks from four Class~[A] Rheumatoid Arthritis papers, 0 oversized blocks, a $10.5\times$ reduction in unheaded \texttt{Body Section} fallback, and 12/12 passing \texttt{pytest} checks. The next milestone under DA488 (Phase~II) is scaling ingestion to 40+ disjoint biomedical papers with GROBID fallback and table linearization while maintaining $\ge 99\%$ span fidelity.
+
+%===============================================================================
+\begin{ack}
+The author thanks project mentor Arpan Nishu (Ph.D.\ Scholar, Department of Biosciences and Bioengineering, IIT Guwahati) and doctoral supervisor Prof.\ Nanda Kishore (Department of Chemical Engineering, IIT Guwahati) for defining the CP00015 verification architecture and clinical Rheumatoid Arthritis scope, Dr.\ Nandani Rai and the OES Office at IIT Guwahati for programme governance, and the CP00015 student cohort across Tracks A2--D3 for interface alignment.
+\end{ack}
+
+\section*{Declaration on the use of AI tools}
+AI coding and writing assistants were used during development for code refactoring suggestions, unit/stress test scaffolding, and LaTeX formatting assistance. All algorithmic logic, mathematical equations, benchmark CSV numbers, software tests (\texttt{pytest} and \texttt{validate\_chunks.py}), and verified BibTeX references were executed, inspected, and validated directly by the author, who takes full responsibility for every statement and result in this report.
+
+\section*{Code and data availability}
+All Track~A1 source code, frozen Week-1 contracts, benchmark CSVs, and validation scripts are available at \url{https://github.com/ultron513/iitg-capstone-cp00015} on branch \texttt{track-a1-asish} (release tag \texttt{v1.0-phase1}). The four open-access Class~[A] pilot PDFs are publicly retrievable via the DOIs and PMCIDs listed in \texttt{doi\_manifest.json} and Table~\ref{tab:data}, and their extracted chunks and canonical raw-text files are included in \texttt{data/parsed\_output/}.\\
+\textbf{Presentation video (DA487):} \texttt{[INSERT DA487 PRESENTATION VIDEO LINK HERE BEFORE SUBMISSION]}.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+%===============================================================================
+\appendix
+
+\section{Additional contract and verification details}
+To eliminate Python package-import friction caused by the versioned \texttt{contracts/v1.0/} directory, \texttt{contracts/\_\_init\_\_.py} and \texttt{ingestion/\_\_init\_\_.py} expose standard imports (\texttt{from contracts import PassageChunk, get\_mock\_fixtures} and \texttt{from ingestion import PDFParser, load\_paper\_bundle}). Running \texttt{pytest -v} executes 12 automated tests in 31.66~s, and \texttt{python scripts/validate\_chunks.py} verifies JSON schema compliance, PDF \texttt{file\_sha256}, \texttt{raw\_text\_sha256}, Pydantic v2 \texttt{PassageChunk} validation, and 100.00\% verbatim span parity across all four parsed outputs.
+
+\clearpage
+\section{Report checklist}
+{\footnotesize
+\begin{enumerate}
+  \item The problem statement and objectives are stated clearly in
+        Section~\ref{sec:intro}, and each objective has a status in
+        Table~\ref{tab:objectives}. \textbf{[Yes]}
+  \item The literature review is organised by theme and ends with a stated
+        research gap. \textbf{[Yes]}
+  \item Every dataset's source, size, splits and licence/permission are
+        reported. \textbf{[Yes]}
+  \item At least one baseline is reported, or the absence of a baseline is
+        justified. \textbf{[Yes]}
+  \item Hyperparameters and model selection used only training/validation data;
+        the test set was not used for tuning. \textbf{[Yes]}
+  \item Results state the metric, the number of runs and their variation where
+        applicable. \textbf{[Yes]}
+  \item The next-phase plan has dated milestones and deliverables, or future
+        extensions are described for a standalone/final-stage project.
+        \textbf{[Yes]}
+  \item Every figure and table is referred to in the text and has an
+        informative caption. \textbf{[Yes]}
+  \item Every reference is cited in the text, and every cited work has been
+        checked to exist. \textbf{[Yes]}
+  \item All guidance boxes have been removed (\texttt{\textbackslash showguidefalse}
+        is set), and no template placeholder text remains. \textbf{[Yes]}
+  \item The Conclusion section ends within the first 10 pages. \textbf{[Yes]}
+  \item The AI-use declaration is filled in and the report complies with the
+        institute's plagiarism policy. \textbf{[Yes]}
+  \item For a continuing project, earlier reports are cited where applicable,
+        earlier work is identified, and the new contribution for this course
+        is clear; otherwise this item is marked [NA]. \textbf{[NA]} --- Stage~1 of~3 (DA487): no preceding Capstone report exists to cite.
+  \item This PDF covers one registered Capstone course, and the presentation
+        video link and code/data access statements are supplied.
+        \textbf{[No]} --- Code/data access is supplied, while the DA487 presentation video link is pending recording and must be inserted before final PDF submission.
+  \item The course code, course name, registration trimester and project stage
+        are correct. Mentor details are included only if applicable.
+        \textbf{[Yes]}
+\end{enumerate}
+}
+
+\end{document}
