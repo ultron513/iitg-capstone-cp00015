@@ -10,7 +10,7 @@ Verifies every parsed JSON file in data/parsed_output against:
 
 from __future__ import annotations
 
-import importlib.util
+import hashlib
 import json
 import os
 import re
@@ -21,15 +21,8 @@ ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 if ROOT_DIR not in sys.path:
     sys.path.insert(0, ROOT_DIR)
 
-from ingestion.parser import PDFParser, compute_sha256  # noqa: E402
-
-_INTERFACES_PATH = os.path.join(ROOT_DIR, "contracts", "v1.0", "interfaces.py")
-_SPEC = importlib.util.spec_from_file_location("cp00015_interfaces_v1", _INTERFACES_PATH)
-assert _SPEC is not None and _SPEC.loader is not None
-_INTERFACES_MOD = importlib.util.module_from_spec(_SPEC)
-sys.modules["cp00015_interfaces_v1"] = _INTERFACES_MOD
-_SPEC.loader.exec_module(_INTERFACES_MOD)
-PassageChunk = _INTERFACES_MOD.PassageChunk
+from contracts import PassageChunk  # noqa: E402
+from ingestion import PDFParser, compute_sha256, load_paper_bundle  # noqa: E402
 
 _HEX64_RE = re.compile(r"^[0-9a-f]{64}$")
 
@@ -43,9 +36,17 @@ def validate_parsed_file(
     with open(json_path, "r", encoding="utf-8") as f:
         data = json.load(f)
 
-    for req_top in ("doi", "title", "file_sha256", "total_chunks", "chunks"):
+    for req_top in ("doi", "title", "file_sha256", "raw_text_file", "raw_text_sha256", "total_chunks", "chunks"):
         if req_top not in data:
             raise ValueError(f"{json_path}: missing top-level key '{req_top}'")
+
+    # Verify companion canonical *_raw.txt for zero-PyMuPDF downstream tracks (C1/D3)
+    _, raw_text = load_paper_bundle(json_path)
+    actual_raw_sha = hashlib.sha256(raw_text.encode("utf-8")).hexdigest()
+    if data["raw_text_sha256"] != actual_raw_sha:
+        raise ValueError(
+            f"{json_path}: raw_text_sha256 mismatch ({data['raw_text_sha256']} != {actual_raw_sha})"
+        )
 
     chunks: List[Dict[str, Any]] = data["chunks"]
     if data["total_chunks"] != len(chunks):
@@ -111,6 +112,10 @@ def validate_parsed_file(
 
     with PDFParser(pdf_path, doi, data["title"]) as parser:
         full_text = parser.extract_full_text()
+
+    exact_raw = sum(1 for c in chunks if raw_text[c["char_start"] : c["char_end"]] == c["text"])
+    if exact_raw != len(chunks):
+        raise ValueError(f"{json_path}: raw_text span mismatch ({exact_raw}/{len(chunks)})")
 
     exact_matches = sum(1 for c in chunks if full_text[c["char_start"] : c["char_end"]] == c["text"])
     span_accuracy = exact_matches / len(chunks)

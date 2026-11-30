@@ -1,24 +1,28 @@
 """
 Frozen Week-1 Inter-Agent Interface Contracts for CP00015 (contracts/v1.0/interfaces.py).
 
-Defines PassageChunk, ExtractedRow, Verdict, and EvidenceRecord aligned with
-Charter Appendix A (Table 14). Uses Pydantic v2 BaseModel when installed,
-falling back cleanly to validated standard-library dataclasses in minimal offline
-environments.
+Defines PassageChunk, ExtractedRow, Verdict, EvidenceRecord, and deterministic
+Week-1 mock fixtures aligned with Charter Section 4.2 and Appendix A (Table 14).
+Uses Pydantic v2 BaseModel when installed, falling back cleanly to validated
+standard-library dataclasses in minimal offline environments.
 """
 
 from __future__ import annotations
 
+import hashlib
+import re
 from dataclasses import asdict, dataclass, field
-from typing import Any, Dict, List, Literal, Optional, Tuple, Union
+from typing import Any, Dict, List, Literal, Tuple, Union
 
 try:
-    from pydantic import BaseModel, Field, ConfigDict  # type: ignore
+    from pydantic import BaseModel, ConfigDict, Field, field_validator  # type: ignore
 
     HAS_PYDANTIC = True
 except ImportError:  # pragma: no cover
     HAS_PYDANTIC = False
 
+
+_HEX64_RE = re.compile(r"^[0-9a-f]{64}$")
 
 ValidDoseUnit = Literal[
     "nM",
@@ -33,6 +37,24 @@ ValidDoseUnit = Literal[
 VerdictLabel = Literal["SUPPORTED", "DELETE"]
 
 
+def _validate_hex64(value: str, field_name: str) -> str:
+    if not isinstance(value, str) or not _HEX64_RE.match(value):
+        raise ValueError(f"{field_name} must be a 64-character lowercase hex SHA-256 digest")
+    return value
+
+
+def _validate_span(span: Tuple[int, int]) -> Tuple[int, int]:
+    if len(span) != 2 or span[0] < 0 or span[0] >= span[1]:
+        raise ValueError(f"Invalid span {span}: expected 0 <= start < end")
+    return (int(span[0]), int(span[1]))
+
+
+def _validate_non_empty(value: str, field_name: str) -> str:
+    if not isinstance(value, str) or not value.strip():
+        raise ValueError(f"{field_name} must be non-empty")
+    return value
+
+
 if HAS_PYDANTIC:
 
     class PassageChunk(BaseModel):
@@ -45,6 +67,21 @@ if HAS_PYDANTIC:
         span: Tuple[int, int]
         title: str = ""
         metadata: Dict[str, Any] = Field(default_factory=dict)
+
+        @field_validator("chunk_id")
+        @classmethod
+        def _check_chunk_id(cls, v: str) -> str:
+            return _validate_hex64(v, "chunk_id")
+
+        @field_validator("text")
+        @classmethod
+        def _check_text(cls, v: str) -> str:
+            return _validate_non_empty(v, "PassageChunk.text")
+
+        @field_validator("span")
+        @classmethod
+        def _check_span(cls, v: Tuple[int, int]) -> Tuple[int, int]:
+            return _validate_span(v)
 
         @classmethod
         def from_parser_dict(cls, item: Dict[str, Any]) -> "PassageChunk":
@@ -73,6 +110,16 @@ if HAS_PYDANTIC:
         source_sentence: str
         span: Tuple[int, int]
 
+        @field_validator("source_sentence")
+        @classmethod
+        def _check_sentence(cls, v: str) -> str:
+            return _validate_non_empty(v, "ExtractedRow.source_sentence")
+
+        @field_validator("span")
+        @classmethod
+        def _check_span(cls, v: Tuple[int, int]) -> Tuple[int, int]:
+            return _validate_span(v)
+
     class Verdict(BaseModel):
         row_id: str
         field: str
@@ -83,6 +130,11 @@ if HAS_PYDANTIC:
         row: ExtractedRow
         flags: List[str] = Field(default_factory=list)
         sha256: str
+
+        @field_validator("sha256")
+        @classmethod
+        def _check_sha256(cls, v: str) -> str:
+            return _validate_hex64(v, "EvidenceRecord.sha256")
 
 else:
 
@@ -97,12 +149,9 @@ else:
         metadata: Dict[str, Any] = field(default_factory=dict)
 
         def __post_init__(self) -> None:
-            if len(self.chunk_id) != 64:
-                raise ValueError("chunk_id must be a 64-character SHA-256 hex digest")
-            if not self.text.strip():
-                raise ValueError("PassageChunk.text must be non-empty")
-            if self.span[0] < 0 or self.span[0] >= self.span[1]:
-                raise ValueError(f"Invalid span {self.span}: expected 0 <= start < end")
+            _validate_hex64(self.chunk_id, "chunk_id")
+            _validate_non_empty(self.text, "PassageChunk.text")
+            self.span = _validate_span(self.span)
 
         def model_dump(self) -> Dict[str, Any]:
             return asdict(self)
@@ -135,6 +184,10 @@ else:
         source_sentence: str
         span: Tuple[int, int]
 
+        def __post_init__(self) -> None:
+            _validate_non_empty(self.source_sentence, "ExtractedRow.source_sentence")
+            self.span = _validate_span(self.span)
+
         def model_dump(self) -> Dict[str, Any]:
             return asdict(self)
 
@@ -161,8 +214,65 @@ else:
         sha256: str
 
         def __post_init__(self) -> None:
-            if len(self.sha256) != 64:
-                raise ValueError("EvidenceRecord.sha256 must be 64-character hex digest")
+            _validate_hex64(self.sha256, "EvidenceRecord.sha256")
 
         def model_dump(self) -> Dict[str, Any]:
             return asdict(self)
+
+
+# Deterministic Week-1 Mock Fixtures for isolated cross-track CI (Charter Section 4.2 & Table 13)
+_MOCK_SENTENCE = "Curcumin (20 uM) significantly inhibited NF-kappaB activation in RA synovial fibroblasts."
+_MOCK_CHUNK_ID = hashlib.sha256(b"10.1371/journal.pone.0145539:0:0:87").hexdigest()
+_MOCK_RECORD_SHA = hashlib.sha256(_MOCK_SENTENCE.encode("utf-8")).hexdigest()
+
+MOCK_PASSAGE_CHUNK = PassageChunk(
+    chunk_id=_MOCK_CHUNK_ID,
+    paper_id="10.1371/journal.pone.0145539",
+    section="Results",
+    text=_MOCK_SENTENCE,
+    span=(0, len(_MOCK_SENTENCE)),
+    title="Metabolomic Elucidation of the Effects of Curcumin on Fibroblast-Like Synoviocytes in Rheumatoid Arthritis",
+    metadata={"page_number": 1, "bbox": [50.0, 100.0, 500.0, 140.0], "is_table": False},
+)
+
+MOCK_EXTRACTED_ROW = ExtractedRow(
+    row_id="mock-row-001",
+    paper_id="10.1371/journal.pone.0145539",
+    compound="curcumin",
+    plant_source="Curcuma longa",
+    target="NF-kappaB",
+    assay_type="in vitro RA-FLS assay",
+    outcome="inhibited",
+    dose_val=20.0,
+    unit="uM",
+    citation_id=_MOCK_CHUNK_ID,
+    source_sentence=_MOCK_SENTENCE,
+    span=(0, len(_MOCK_SENTENCE)),
+)
+
+MOCK_VERDICT = Verdict(
+    row_id="mock-row-001",
+    field="dose_val",
+    label="SUPPORTED",
+    conf=0.99,
+)
+
+MOCK_EVIDENCE_RECORD = EvidenceRecord(
+    row=MOCK_EXTRACTED_ROW,
+    flags=[],
+    sha256=_MOCK_RECORD_SHA,
+)
+
+
+def get_mock_fixtures() -> Dict[str, Any]:
+    """Return fresh deep copies of deterministic Week-1 contract fixtures."""
+    return {
+        "passage_chunk": PassageChunk(**MOCK_PASSAGE_CHUNK.model_dump()),
+        "extracted_row": ExtractedRow(**MOCK_EXTRACTED_ROW.model_dump()),
+        "verdict": Verdict(**MOCK_VERDICT.model_dump()),
+        "evidence_record": EvidenceRecord(
+            row=ExtractedRow(**MOCK_EXTRACTED_ROW.model_dump()),
+            flags=list(MOCK_EVIDENCE_RECORD.flags),
+            sha256=MOCK_EVIDENCE_RECORD.sha256,
+        ),
+    }

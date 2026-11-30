@@ -723,21 +723,52 @@ class PDFParser:
         return chunks
 
 
+def _derive_raw_text_path(output_path: str) -> str:
+    if output_path.endswith("_chunks.json"):
+        return output_path[: -len("_chunks.json")] + "_raw.txt"
+    return os.path.splitext(output_path)[0] + "_raw.txt"
+
+
 def parse_single_pdf(pdf_path: str, doi: str, title: str, output_path: str) -> Dict[str, Any]:
-    """Parse one PDF and write the output JSON file."""
+    """Parse one PDF and write both the structured JSON chunks and canonical raw text."""
     with PDFParser(pdf_path, doi, title) as pdf_parser:
+        raw_text = pdf_parser.extract_full_text()
         chunks = pdf_parser.parse_chunks()
+
+    out_abs = os.path.abspath(output_path)
+    os.makedirs(os.path.dirname(out_abs), exist_ok=True)
+
+    raw_text_path = _derive_raw_text_path(out_abs)
+    with open(raw_text_path, "w", encoding="utf-8", newline="\n") as rf:
+        rf.write(raw_text)
+    raw_text_sha256 = hashlib.sha256(raw_text.encode("utf-8")).hexdigest()
+
     output_data = {
         "doi": doi,
         "title": title,
         "file_sha256": compute_sha256(pdf_path),
+        "raw_text_file": os.path.basename(raw_text_path),
+        "raw_text_sha256": raw_text_sha256,
         "total_chunks": len(chunks),
         "chunks": chunks,
     }
-    os.makedirs(os.path.dirname(os.path.abspath(output_path)), exist_ok=True)
-    with open(output_path, "w", encoding="utf-8") as f:
+    with open(out_abs, "w", encoding="utf-8") as f:
         json.dump(output_data, f, indent=2, ensure_ascii=False)
     return output_data
+
+
+def load_paper_bundle(chunks_json_path: str) -> Tuple[Dict[str, Any], str]:
+    """Load parsed JSON metadata/chunks plus canonical raw text without requiring PyMuPDF."""
+    with open(chunks_json_path, "r", encoding="utf-8") as f:
+        data = json.load(f)
+    raw_name = data.get("raw_text_file")
+    if raw_name:
+        raw_path = os.path.join(os.path.dirname(os.path.abspath(chunks_json_path)), raw_name)
+    else:
+        raw_path = _derive_raw_text_path(os.path.abspath(chunks_json_path))
+    with open(raw_path, "r", encoding="utf-8") as rf:
+        raw_text = rf.read()
+    return data, raw_text
 
 
 def main() -> None:

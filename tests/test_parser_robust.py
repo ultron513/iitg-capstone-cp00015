@@ -1,22 +1,17 @@
-import importlib.util
 import os
 import tempfile
 import unittest
 
 import pymupdf as fitz
 
-from ingestion.parser import PDFParser
-
-_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-_SPEC = importlib.util.spec_from_file_location(
-    "cp00015_interfaces_v1", os.path.join(_ROOT, "contracts", "v1.0", "interfaces.py")
+from contracts import (
+    EvidenceRecord,
+    ExtractedRow,
+    PassageChunk,
+    Verdict,
+    get_mock_fixtures,
 )
-assert _SPEC is not None and _SPEC.loader is not None
-_MOD = importlib.util.module_from_spec(_SPEC)
-import sys
-sys.modules["cp00015_interfaces_v1"] = _MOD
-_SPEC.loader.exec_module(_MOD)
-PassageChunk = _MOD.PassageChunk
+from ingestion import PDFParser, load_paper_bundle, parse_single_pdf
 
 
 class TestPDFParserRobust(unittest.TestCase):
@@ -199,6 +194,57 @@ class TestPDFParserRobust(unittest.TestCase):
         self.assertEqual(len(tbl_chunks), 1)
         self.assertIn("Curcumin", tbl_chunks[0]["text"])
         self.assertIn("Berberine", tbl_chunks[0]["text"])
+
+    def test_contracts_validators_and_mock_fixtures(self):
+        fixtures = get_mock_fixtures()
+        self.assertIsInstance(fixtures["passage_chunk"], PassageChunk)
+        self.assertIsInstance(fixtures["extracted_row"], ExtractedRow)
+        self.assertIsInstance(fixtures["verdict"], Verdict)
+        self.assertIsInstance(fixtures["evidence_record"], EvidenceRecord)
+
+        # Invalid chunk_id, empty text, inverted span, and bad sha256 must raise
+        with self.assertRaises(Exception):
+            PassageChunk(
+                chunk_id="short",
+                paper_id="10.1/test",
+                section="Results",
+                text="Valid text",
+                span=(0, 10),
+            )
+        with self.assertRaises(Exception):
+            PassageChunk(
+                chunk_id="a" * 64,
+                paper_id="10.1/test",
+                section="Results",
+                text="   ",
+                span=(0, 3),
+            )
+        with self.assertRaises(Exception):
+            PassageChunk(
+                chunk_id="a" * 64,
+                paper_id="10.1/test",
+                section="Results",
+                text="Valid text",
+                span=(10, 5),
+            )
+        with self.assertRaises(Exception):
+            EvidenceRecord(row=fixtures["extracted_row"], flags=[], sha256="bad")
+
+    def test_raw_text_bundle_export_without_pymupdf(self):
+        path = self._make_pdf(lambda d: d.new_page().insert_text((50, 72), "Abstract\nCurcumin inhibited COX-2."))
+        out_dir = tempfile.mkdtemp(prefix="cp00015_bundle_")
+        try:
+            out_json = os.path.join(out_dir, "sample_chunks.json")
+            parse_single_pdf(path, "10.1234/bundle", "Bundle Test", out_json)
+            data, raw_text = load_paper_bundle(out_json)
+            self.assertTrue(os.path.exists(os.path.join(out_dir, data["raw_text_file"])))
+            self.assertGreater(len(data["chunks"]), 0)
+            for c in data["chunks"]:
+                self.assertEqual(raw_text[c["char_start"] : c["char_end"]], c["text"])
+        finally:
+            for fn in os.listdir(out_dir):
+                os.remove(os.path.join(out_dir, fn))
+            os.rmdir(out_dir)
 
 
 if __name__ == "__main__":
